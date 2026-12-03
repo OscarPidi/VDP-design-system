@@ -30,6 +30,9 @@ Design System del equipo, construido a partir del kit de Figma **VDP System**, u
 ├── preview/             Comportamiento de las vistas previas + visor local
 ├── artifact/            Espejo de los archivos que genera el artefacto de claude.ai
 ├── source/figma/        Archivo .fig original, datos extraídos y scripts de extracción
+├── scripts/             Generar css/tokens.css y sincronizar con claude.ai (Node, sin dependencias)
+├── .claude/commands/    Comandos de Claude Code: /publicar-cambios, /fusionar-cambios, /actualizar
+├── .github/             Plantilla de pull request
 └── archive/             Instantánea completa del sistema tal como estaba publicado (2026-12-02)
 ```
 
@@ -65,6 +68,10 @@ Abre Claude Code en la raíz del repositorio: lee `CLAUDE.md` automáticamente. 
 - «¿Cómo construyo un modal de confirmación?»
 - «Arma un formulario de registro con validación.»
 - «Diseña un layout de chat con mensajes y adjuntos.»
+
+### Para hacer cambios
+
+Diseña y previsualiza en Cowork (claude.ai), con esta carpeta conectada, y publica desde Claude Code con `/publicar-cambios`. El flujo completo está en [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ### En código
 

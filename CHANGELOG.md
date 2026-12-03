@@ -10,7 +10,11 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 ## [Sin publicar]
 
 ### Añadido
-- _(registra aquí los cambios antes de publicar una versión)_
+- `scripts/build-tokens-css.mjs`: genera `css/tokens.css` desde `tokens/tokens.json` (resultado idéntico al del artefacto de claude.ai); `--check` para verificar.
+- `scripts/build-artifact.mjs`: arma los archivos del Design System de claude.ai a partir del repositorio, para mantener sincronizada la vista publicada.
+- Comandos de Claude Code: `/publicar-cambios`, `/fusionar-cambios` y `/actualizar`.
+- Plantilla de pull request en `.github/pull_request_template.md`.
+- Flujo de trabajo diario en `CONTRIBUTING.md`.
 
 ## [1.0.0] — 2026-12-02
 

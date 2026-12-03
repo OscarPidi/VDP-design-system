@@ -5,7 +5,7 @@ Qué archivo manda para cada tipo de información, de dónde salió y quién pue
 | Categoría | Fuente oficial | Derivados (no editar a mano) | Origen | Cambios |
 |---|---|---|---|---|
 | Design tokens (color, tipografía, espaciado, radio, sombra, alturas, bordes) | `tokens/tokens.json` | `css/tokens.css`, `artifact/api/tokens.md` | Variables y estilos del archivo de Figma | PR aprobado |
-| Variables CSS | `css/tokens.css` | — | Generado a partir de `tokens.json` por el artefacto de claude.ai | Se regenera; no editar a mano |
+| Variables CSS | `css/tokens.css` | — | Generado a partir de `tokens.json` con `node scripts/build-tokens-css.mjs` (mismo formato que el artefacto de claude.ai) | Se regenera; no editar a mano |
 | Foundations (reglas de color, tipo, espaciado, estados, iconografía, contenido) | `foundations/*.md` | — | Guía de marca del sistema | PR aprobado |
 | Guías de construcción y límites | `guidelines/*.md` | — | Guía de marca del sistema | PR |
 | Componentes: reglas, propiedades, ejemplos, enlaces a Figma | `components/<Nombre>/README.md` | `artifact/api/components/*.md`, `artifact/manifest.json` | Propiedades y notas del archivo de Figma | PR |

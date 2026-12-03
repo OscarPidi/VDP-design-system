@@ -33,3 +33,6 @@ source/figma/**/images/
 tmp/
 test-results/
 *.png.tmp
+
+# Construcción local para sincronizar con claude.ai
+.artifact-build/
