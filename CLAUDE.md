@@ -35,6 +35,12 @@ Sigue `guidelines/building-ui.md`. En resumen:
 
 Detalle completo en `SOURCES.md`.
 
+## Al terminar un cambio
+
+- Si cambiaste `tokens/tokens.json`, regenera `css/tokens.css` con `node scripts/build-tokens-css.mjs`.
+- Anota el cambio en `CHANGELOG.md`, en «[Sin publicar]».
+- Para subirlo a GitHub usa `/publicar-cambios`: nunca hagas push directo a `main`.
+
 ## Límites
 
 - `preview/` y `css/components.css` son **recreaciones** para ver los componentes, no el código fuente del kit. No los copies como implementación de producción.
