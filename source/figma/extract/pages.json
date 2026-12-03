@@ -1,0 +1,7459 @@
+[
+ {
+  "page": "Accordion",
+  "id": "72:2591",
+  "title": "Accordion",
+  "desc": "A vertically stacked set of interactive headings that each reveal a section of content.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Accordion Trigger",
+     "Default",
+     "Hover",
+     "Focus",
+     "Destructive",
+     "LTR",
+     "RTL",
+     "Is it accessible?",
+     "Is it accessible?",
+     "Is it accessible?",
+     "Is it accessible?",
+     "Is it accessible?",
+     "Is it accessible?",
+     "Is it accessible?",
+     "Is it accessible?",
+     "Accordion Content",
+     "LTR",
+     "RTL",
+     "Yes. It adheres to the WAI-ARIA design pattern.",
+     "Yes. It adheres to the WAI-ARIA design pattern.",
+     "Accordion Item",
+     "LTR",
+     "RTL"
+    ],
+    "id": "1743:762"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A basic accordion that shows one item at a time. The first item is open by default.",
+    "id": "1738:329",
+    "preview": "2456:7568"
+   },
+   {
+    "kind": "example",
+    "heading": "Multiple",
+    "desc": "Use type=\"multiple\" to allow multiple items to be open at the same time.",
+    "id": "1743:692",
+    "preview": "2456:7569"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Use the disabled prop on AccordionItem to disable individual items.",
+    "id": "1743:697",
+    "preview": "2456:7570"
+   },
+   {
+    "kind": "example",
+    "heading": "Borders",
+    "desc": "Add border to the Accordion and border-b last:border-b-0 to the AccordionItem to add borders to the items.",
+    "id": "1743:702",
+    "preview": "2456:7571"
+   },
+   {
+    "kind": "example",
+    "heading": "Card",
+    "desc": "Wrap the Accordion in a Card component.",
+    "id": "1743:813",
+    "preview": "2456:7589"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1743:883",
+    "preview": "2456:7590"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1827:3337",
+    "name": "AccordionTrigger",
+    "page": "Accordion",
+    "parent": "Wrapper",
+    "variants": 8,
+    "axes": {
+     "State": [
+      "Default",
+      "Focus",
+      "Disabled",
+      "Hover"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2179:558",
+    "name": "AccordionContent",
+    "page": "Accordion",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2182:521",
+    "name": "AccordionItem",
+    "page": "Accordion",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ],
+     "Data State": [
+      "Closed",
+      "Open"
+     ]
+    },
+    "props": [
+     {
+      "name": "Divider",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Alert",
+  "id": "72:2633",
+  "title": "Alert",
+  "desc": "",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Alert",
+    "desc": "Displays a callout for user attention. View in Shadcn",
+    "id": "1759:1941"
+   },
+   {
+    "kind": "elements",
+    "items": [
+     "Alert",
+     "Default",
+     "Destructive",
+     "LTR",
+     "RTL",
+     "Account updated successfully",
+     "Your profile information has been saved. Changes will be reflected immediately.",
+     "Enable",
+     "Enable",
+     "Account updated successfully",
+     "Your profile information has been saved. Changes will be reflected immediately.",
+     "Account updated successfully",
+     "Your profile information has been saved. Changes will be reflected immediately.",
+     "Enable",
+     "Enable",
+     "Account updated successfully",
+     "Your profile information has been saved. Changes will be reflected immediately."
+    ],
+    "id": "2187:529"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A basic alert with an icon, title and description.",
+    "id": "1774:2230",
+    "preview": "2459:7693"
+   },
+   {
+    "kind": "example",
+    "heading": "Destructive",
+    "desc": "Use variant=\"destructive\" to create a destructive alert.",
+    "id": "1759:1764",
+    "preview": "2459:7697"
+   },
+   {
+    "kind": "example",
+    "heading": "Action",
+    "desc": "Use AlertAction to add a button or other action element to the alert.",
+    "id": "1759:1769",
+    "preview": "2459:7699"
+   },
+   {
+    "kind": "example",
+    "heading": "Custom Colors",
+    "desc": "You can customize the alert colors by adding custom classes such as bg-amber-50 dark:bg-amber-950 to the Alert component.",
+    "id": "1759:1774",
+    "preview": "2459:7703"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1759:1779",
+    "preview": "2459:7707"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1774:1994",
+    "name": "Alert",
+    "page": "Alert",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "State": [
+      "Default",
+      "Destructive"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Button",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Alert description",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Alert Dialog",
+  "id": "72:2675",
+  "title": "Alert Dialog",
+  "desc": "A modal dialog that interrupts the user with important content and expects a response.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Alert Dialog Header",
+     "None",
+     "LTR",
+     "RTL",
+     "Share this project?",
+     "Anyone with the link will be able to view and edit this project.",
+     "Share this project?",
+     "Anyone with the link will be able to view and edit this project.",
+     "Share this project?",
+     "Anyone with the link will be able to view and edit this project.",
+     "Alert Dialog Footer",
+     "None",
+     "LTR",
+     "RTL",
+     "Alert Dialog"
+    ],
+    "id": "2188:507"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A basic alert dialog with a title, description, and cancel and continue buttons.",
+    "id": "1827:3975",
+    "preview": "2459:7955"
+   },
+   {
+    "kind": "example",
+    "heading": "Small",
+    "desc": "Use the size=\"sm\" prop to make the alert dialog smaller.",
+    "id": "1827:3985",
+    "preview": "2459:7983"
+   },
+   {
+    "kind": "example",
+    "heading": "Media",
+    "desc": "Use the AlertDialogMedia component to add a media element such as an icon or image to the alert dialog.",
+    "id": "1827:3993",
+    "preview": "2459:7992"
+   },
+   {
+    "kind": "example",
+    "heading": "Small with Media",
+    "desc": "Use the size=\"sm\" prop to make the alert dialog smaller and the AlertDialogMedia component to add a media element such as an icon or image to the alert dialog.",
+    "id": "1827:4001",
+    "preview": "2459:8001"
+   },
+   {
+    "kind": "example",
+    "heading": "Destructive",
+    "desc": "Use the AlertDialogAction component to add a destructive action button to the alert dialog.",
+    "id": "1827:4014",
+    "preview": "2459:8014"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1827:4033",
+    "preview": "2459:8034"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2192:484",
+    "name": "AlertDialogHeader",
+    "page": "Alert Dialog",
+    "parent": "Wrapper",
+    "variants": 3,
+    "axes": {
+     "Dir": [
+      "None",
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Media",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "AlertDialogDescription",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2192:908",
+    "name": "Alertdialogfooter",
+    "page": "Alert Dialog",
+    "parent": "Wrapper",
+    "variants": 3,
+    "axes": {
+     "Dir": [
+      "None",
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": [
+   {
+    "id": "1861:670",
+    "name": "Alert Dialog",
+    "props": [
+     "Icon:BOOL"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "Aspect Ratio",
+  "id": "1098:924",
+  "title": "Aspect Ratio",
+  "desc": "Displays content within a desired ratio.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Square",
+    "desc": "A square aspect ratio component using the ratio={1 / 1} prop. This is useful for displaying images in a square format.",
+    "id": "1862:849",
+    "preview": "2459:8074"
+   },
+   {
+    "kind": "example",
+    "heading": "Portrait",
+    "desc": "A portrait aspect ratio component using the ratio={9 / 16} prop. This is useful for displaying images in a portrait format.",
+    "id": "1862:856",
+    "preview": "2459:8073"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1862:861",
+    "preview": "2459:8072"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Attachment",
+  "id": "2360:4588",
+  "title": "Attachment",
+  "desc": "",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Attachment",
+    "desc": "Displays a file or image attachment with media, metadata, upload state, and actions. View in Shadcn",
+    "id": "2374:293"
+   },
+   {
+    "kind": "elements",
+    "items": [
+     "Attachment Media",
+     "Default",
+     "Destructive",
+     "Large",
+     "Medium",
+     "Small",
+     "Attachment",
+     "Horizontal",
+     "Vertical",
+     "LTR",
+     "RTL",
+     "Attachment title",
+     "Attachment description",
+     "Attachment title",
+     "Attachment description",
+     "Attachment title",
+     "Attachment description",
+     "Attachment title",
+     "Attachment description"
+    ],
+    "id": "2374:301"
+   },
+   {
+    "kind": "example",
+    "heading": "Image",
+    "desc": "Set variant=\"image\" on AttachmentMedia and render an <img> inside it. Use orientation=\"vertical\" to stack the media above the content.",
+    "id": "2374:376",
+    "preview": "2462:8356"
+   },
+   {
+    "kind": "example",
+    "heading": "States",
+    "desc": "Set state to reflect the upload lifecycle. uploading and processing shimmer the title, and error switches to a destructive treatment.",
+    "id": "2374:383",
+    "preview": "2462:8365"
+   },
+   {
+    "kind": "example",
+    "heading": "Sizes",
+    "desc": "Use size to switch between default, sm, and xs.",
+    "id": "2374:388",
+    "preview": "2462:8379"
+   },
+   {
+    "kind": "example",
+    "heading": "Group",
+    "desc": "Wrap attachments in AttachmentGroup to lay them out in a horizontally scrollable, snapping row with an edge fade.",
+    "id": "2374:393",
+    "preview": "2462:8389"
+   },
+   {
+    "kind": "example",
+    "heading": "Trigger",
+    "desc": "Add an AttachmentTrigger to make the whole card open a link or dialog. It fills the card behind the actions, so the actions stay clickable.",
+    "id": "2376:1799",
+    "preview": "2462:8390"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2376:1161",
+    "name": "Attachment Media",
+    "page": "Attachment",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "Size": [
+      "Large",
+      "Medium",
+      "Small"
+     ],
+     "State": [
+      "Default",
+      "Destructive"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2376:1343",
+    "name": "Attachment",
+    "page": "Attachment",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ],
+     "Data orientation": [
+      "Horizontal",
+      "Vertical"
+     ]
+    },
+    "props": [
+     {
+      "name": "Attachment description",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Icon ",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Icon ",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Attachment content",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Button",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Avatar",
+  "id": "72:2717",
+  "title": "Avatar",
+  "desc": "An image element with a fallback for representing the user.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Avatar Badge",
+     "Icon",
+     "Status",
+     "Extra small",
+     "Default",
+     "Large",
+     "Avatar",
+     "Small",
+     "Default",
+     "Large",
+     "LTR",
+     "RTL",
+     "Avatar Group Count",
+     "Small",
+     "Default",
+     "Large",
+     "Icon",
+     "Count",
+     "+3",
+     "+3",
+     "+3",
+     "AvatarGroup",
+     "LTR",
+     "RTL"
+    ],
+    "id": "2192:1978"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A basic avatar component with an image and a fallback.",
+    "id": "1863:260",
+    "preview": "2462:8544"
+   },
+   {
+    "kind": "example",
+    "heading": "Badge",
+    "desc": "Use the AvatarBadge component to add a badge to the avatar. The badge is positioned at the bottom right of the avatar.",
+    "id": "1863:267",
+    "preview": "2462:8545"
+   },
+   {
+    "kind": "example",
+    "heading": "Badge with Icon",
+    "desc": "You can also use an icon inside <AvatarBadge>.",
+    "id": "1863:272",
+    "preview": "2462:8546"
+   },
+   {
+    "kind": "example",
+    "heading": "Avatar Group",
+    "desc": "Use the AvatarGroup component to add a group of avatars.",
+    "id": "1867:590",
+    "preview": "2462:8554"
+   },
+   {
+    "kind": "example",
+    "heading": "Avatar Group Count",
+    "desc": "Use <AvatarGroupCount> to add a count to the group.",
+    "id": "1867:615",
+    "preview": "2462:8558"
+   },
+   {
+    "kind": "example",
+    "heading": "Avatar Group with Icon",
+    "desc": "You can also use an icon inside <AvatarGroupCount>.",
+    "id": "1867:637",
+    "preview": "2462:8562"
+   },
+   {
+    "kind": "example",
+    "heading": "Sizes",
+    "desc": "Use the size prop to change the size of the avatar.",
+    "id": "1867:656",
+    "preview": "2462:8566"
+   },
+   {
+    "kind": "example",
+    "heading": "Dropdown",
+    "desc": "Use the size prop to change the size of the avatar.",
+    "id": "1867:704",
+    "preview": "2462:8567"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1867:709",
+    "preview": "2462:8575"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2118:11510",
+    "name": "AvatarGroup",
+    "page": "Avatar",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Count",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2192:2532",
+    "name": "AvatarBadge",
+    "page": "Avatar",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "Type": [
+      "Icon",
+      "Status"
+     ],
+     "Size": [
+      "xs",
+      "default",
+      "lg"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2192:2550",
+    "name": "Avatar",
+    "page": "Avatar",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "Size": [
+      "sm",
+      "default",
+      "lg"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Badge",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2197:696",
+    "name": "Avatar",
+    "page": "Avatar",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "Size": [
+      "sm",
+      "default",
+      "lg"
+     ],
+     "Type": [
+      "Icon",
+      "Count"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Badge",
+  "id": "72:2718",
+  "title": "Badge",
+  "desc": "Displays a badge or a component that looks like a badge.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Badge",
+     "Default",
+     "Secondary",
+     "Destructive",
+     "Outline",
+     "Ghost",
+     "Default",
+     "Secondary",
+     "Destructive",
+     "Outline",
+     "Ghost"
+    ],
+    "id": "1867:928"
+   },
+   {
+    "kind": "example",
+    "heading": "With Icon",
+    "desc": "You can render an icon inside the badge. Use data-icon=\"inline-start\" to render the icon on the left and data-icon=\"inline-end\" to render the icon on the right.",
+    "id": "1867:981",
+    "preview": "2462:8697"
+   },
+   {
+    "kind": "example",
+    "heading": "With Spinner",
+    "desc": "You can render a spinner inside the badge. Remember to add the data-icon=\"inline-start\" or data-icon=\"inline-end\" prop to the spinner.",
+    "id": "1867:988",
+    "preview": "2462:8701"
+   },
+   {
+    "kind": "example",
+    "heading": "Link",
+    "desc": "Use the asChild prop to render a link as a badge.",
+    "id": "1867:993",
+    "preview": "2462:8703"
+   },
+   {
+    "kind": "example",
+    "heading": "Custom Colors",
+    "desc": "You can customize the colors of a badge by adding custom classes such as bg-green-50 dark:bg-green-800 to the Badge component.",
+    "id": "1867:998",
+    "preview": "2462:8714"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1868:869",
+    "preview": "2462:8729"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1868:495",
+    "name": "Badge",
+    "page": "Badge",
+    "parent": "Wrapper",
+    "variants": 5,
+    "axes": {
+     "State": [
+      "Default",
+      "Secondary",
+      "Destructive",
+      "Outline",
+      "Ghost"
+     ]
+    },
+    "props": [
+     {
+      "name": "Left icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right icon",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Breadcrumb",
+  "id": "101:2",
+  "title": "Breadcrumb",
+  "desc": "Displays the path to the current resource using a hierarchy of links.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Breadcrumb Item",
+     "Default",
+     "Hover/Active",
+     "LTR",
+     "RTL",
+     "Home",
+     "Home",
+     "Home",
+     "Home",
+     "Breadcrumb Separator",
+     "Chevron",
+     "Dot"
+    ],
+    "id": "1870:195"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A basic breadcrumb with a home link and a components link.",
+    "id": "1870:238",
+    "preview": "2462:8850"
+   },
+   {
+    "kind": "example",
+    "heading": "Custom separator",
+    "desc": "Use a custom component as children for <BreadcrumbSeparator /> to create a custom separator.",
+    "id": "1870:247",
+    "preview": "2462:8857"
+   },
+   {
+    "kind": "example",
+    "heading": "Dropdown",
+    "desc": "You can compose <BreadcrumbItem /> with a <DropdownMenu /> to create a dropdown in the breadcrumb.",
+    "id": "1870:254",
+    "preview": "2462:8863"
+   },
+   {
+    "kind": "example",
+    "heading": "Collapsed",
+    "desc": "We provide a <BreadcrumbEllipsis /> component to show a collapsed state when the breadcrumb is too long.",
+    "id": "1870:259",
+    "preview": "2462:8871"
+   },
+   {
+    "kind": "example",
+    "heading": "Link component",
+    "desc": "To use a custom link component from your routing library, you can use the asChild prop on <BreadcrumbLink />.",
+    "id": "1871:862",
+    "preview": "2462:8878"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1870:269",
+    "preview": "2462:8886"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1871:361",
+    "name": "BreadcrumbItem",
+    "page": "Breadcrumb",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover/Active"
+     ],
+     "Dir": [
+      "RTL",
+      "LTR"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "BreadcrumbLink",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2198:2610",
+    "name": "Breadcrumb separator",
+    "page": "Breadcrumb",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Type": [
+      "chevron-right",
+      "dot"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Bubble",
+  "id": "2360:4701",
+  "title": "Bubble",
+  "desc": "Displays conversational content in a message bubble. Supports variants, alignment, grouping, reactions, and collapsible content.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Bubble",
+     "Primary",
+     "Secondary",
+     "Muted",
+     "Tinted",
+     "Outline",
+     "Destructive",
+     "This is the default primary bubble.",
+     "The accessibility review found two focus \nstates that were visually too subtle in dark \nmode.\n\nI checked the dialog, menu, and drawer \npaths because each one renders focusable \ncontrols inside a layered surface.\n\nThe dialog and drawer are fine. The menu \nneeds the hover and focus tokens split so \nkeyboard focus stays visible when the \npointer is not involved.\n\nI also recommend keeping the change \nin the style file instead of the primitive so \nthe other themes can choose their own focus \ntreatment later.",
+     "This is the secondary variant.",
+     "The accessibility review found two focus \nstates that were visually too subtle in dark \nmode.\n\nI checked the dialog, menu, and drawer \npaths because each one renders focusable \ncontrols inside a layered surface.\n\nThe dialog and drawer are fine. The menu \nneeds the hover and focus tokens split so \nkeyboard focus stays visible when the \npointer is not involved.\n\nI also recommend keeping the change \nin the style file instead of the primitive so \nthe other themes can choose their own focus \ntreatment later.",
+     "This one is muted. It uses a lower emphasis \ncolor for the chat bubble.",
+     "The accessibility review found two focus \nstates that were visually too subtle in dark \nmode.\n\nI checked the dialog, menu, and drawer \npaths because each one renders focusable \ncontrols inside a layered surface.\n\nThe dialog and drawer are fine. The menu \nneeds the hover and focus tokens split so \nkeyboard focus stays visible when the \npointer is not involved.\n\nI also recommend keeping the change \nin the style file instead of the primitive so \nthe other themes can choose their own focus \ntreatment later.",
+     "This one is tinted. The tint is a softer \ncolor derived from the primary color.",
+     "The accessibility review found two focus \nstates that were visually too subtle in dark \nmode.\n\nI checked the dialog, menu, and drawer \npaths because each one renders focusable \ncontrols inside a layered surface.\n\nThe dialog and drawer are fine. The menu \nneeds the hover and focus tokens split so \nkeyboard focus stays visible when the \npointer is not involved.\n\nI also recommend keeping the change \nin the style file instead of the primitive so \nthe other themes can choose their own focus \ntreatment later.",
+     "We can also use an outlined variant.",
+     "The accessibility review found two focus \nstates that were visually too subtle in dark \nmode.\n\nI checked the dialog, menu, and drawer \npaths because each one renders focusable \ncontrols inside a layered surface.\n\nThe dialog and drawer are fine. The menu \nneeds the hover and focus tokens split so \nkeyboard focus stays visible when the \npointer is not involved.\n\nI also recommend keeping the change \nin the style file instead of the primitive so \nthe other themes can choose their own focus \ntreatment later.",
+     "Or a destructive variant with a reaction.",
+     "The accessibility review found two focus \nstates that were visually too subtle in dark \nmode.\n\nI checked the dialog, menu, and drawer \npaths because each one renders focusable \ncontrols inside a layered surface.\n\nThe dialog and drawer are fine. The menu \nneeds the hover and focus tokens split so \nkeyboard focus stays visible when the \npointer is not involved.\n\nI also recommend keeping the change \nin the style file instead of the primitive so \nthe other themes can choose their own focus \ntreatment later.",
+     "Bubble Reaction",
+     "👍",
+     "😮",
+     "+2"
+    ],
+    "id": "2377:451"
+   },
+   {
+    "kind": "example",
+    "heading": "Variants",
+    "desc": "Use variant to change the visual treatment of the bubble.",
+    "id": "2377:577",
+    "preview": "2462:9162"
+   },
+   {
+    "kind": "example",
+    "heading": "Alignment",
+    "desc": "Use align on Bubble to align the bubble to the start or end of the conversation.",
+    "id": "2377:584",
+    "preview": "2462:9163"
+   },
+   {
+    "kind": "example",
+    "heading": "Bubble Group",
+    "desc": "Use BubbleGroup to group consecutive bubbles from the same sender. Note the align prop should be set on the Bubble component itself, not the BubbleGroup component.",
+    "id": "2377:589",
+    "preview": "2462:9164"
+   },
+   {
+    "kind": "example",
+    "heading": "Links and Buttons",
+    "desc": "You can turn a bubble into a link or button by using the asChild prop on BubbleContent.",
+    "id": "2388:528",
+    "preview": "2462:9165"
+   },
+   {
+    "kind": "example",
+    "heading": "Reactions",
+    "desc": "Use BubbleReactions for bubble reactions. You can use it to display reactions or quick action buttons. Use side and align to position the row — side=\"top\" anchors it to the upper edge. Reactions overlap the bubble edge, so leave vertical space between rows — the examples below use a larger gap for this reason.",
+    "id": "2388:568",
+    "preview": "2462:9166"
+   },
+   {
+    "kind": "example",
+    "heading": "Show More / Collapsible",
+    "desc": "Long bubble content can be composed with Collapsible to allow for a show more or show less interaction. Use the CollapsibleTrigger component to trigger the collapsible content.",
+    "id": "2388:1445",
+    "preview": "2462:9167"
+   },
+   {
+    "kind": "example",
+    "heading": "Tooltip",
+    "desc": "Wrap a bubble in a Tooltip to reveal metadata on hover, such as when a message was read.",
+    "id": "2388:1998",
+    "preview": "2462:9168"
+   },
+   {
+    "kind": "example",
+    "heading": "Popover",
+    "desc": "Pair a bubble with a Popover to surface more information on demand, such as the full error message for a failed action.",
+    "id": "2388:2239",
+    "preview": "2462:9169"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2377:825",
+    "name": "Bubble",
+    "page": "Bubble",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "State": [
+      "Primary",
+      "Secondary",
+      "Muted",
+      "Tinted",
+      "Outline",
+      "Destructive"
+     ]
+    },
+    "props": [
+     {
+      "name": "Button",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Collapsible",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": [
+   {
+    "id": "2387:391",
+    "name": "Bubble reaction",
+    "props": []
+   }
+  ]
+ },
+ {
+  "page": "Button",
+  "id": "72:2719",
+  "title": "Button",
+  "desc": "Displays a button or a component that looks like a button.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Button",
+     "Default",
+     "Outline",
+     "Secondary",
+     "Ghost",
+     "Destructive",
+     "Link",
+     "Extra Small",
+     "Small",
+     "Default",
+     "Large",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Icon Button",
+     "Default",
+     "Outline",
+     "Secondary",
+     "Ghost",
+     "Destructive",
+     "Extra Small",
+     "Small",
+     "Default",
+     "Large",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled"
+    ],
+    "id": "1879:1167"
+   },
+   {
+    "kind": "example",
+    "heading": "Size",
+    "desc": "Use the size prop to change the size of the button.",
+    "id": "1879:1189",
+    "preview": "1881:425"
+   },
+   {
+    "kind": "example",
+    "heading": "Default",
+    "desc": "",
+    "id": "1879:1201",
+    "preview": "2462:9491"
+   },
+   {
+    "kind": "example",
+    "heading": "Outline",
+    "desc": "",
+    "id": "1879:1211",
+    "preview": "2462:9500"
+   },
+   {
+    "kind": "example",
+    "heading": "Secondary",
+    "desc": "",
+    "id": "1879:1221",
+    "preview": "2462:9509"
+   },
+   {
+    "kind": "example",
+    "heading": "Ghost",
+    "desc": "",
+    "id": "1879:1233",
+    "preview": "2462:9518"
+   },
+   {
+    "kind": "example",
+    "heading": "Destructive",
+    "desc": "",
+    "id": "1879:1243",
+    "preview": "2462:9527"
+   },
+   {
+    "kind": "example",
+    "heading": "Link",
+    "desc": "",
+    "id": "1881:485",
+    "preview": "2462:9532"
+   },
+   {
+    "kind": "example",
+    "heading": "Icon",
+    "desc": "",
+    "id": "1881:495",
+    "preview": "2462:9533"
+   },
+   {
+    "kind": "example",
+    "heading": "With Icon",
+    "desc": "Remember to add the data-icon=\"inline-start\" or data-icon=\"inline-end\" attribute to the icon for the correct spacing.",
+    "id": "1881:529",
+    "preview": "2462:9537"
+   },
+   {
+    "kind": "example",
+    "heading": "Rounded",
+    "desc": "Use the rounded-full class to make the button rounded.",
+    "id": "1881:534",
+    "preview": "2462:9538"
+   },
+   {
+    "kind": "example",
+    "heading": "Spinner",
+    "desc": "Render a <Spinner /> component inside the button to show a loading state. Remember to add the data-icon=\"inline-start\" or data-icon=\"inline-end\" attribute to the spinner for the correct spacing.",
+    "id": "1881:544",
+    "preview": "2462:9551"
+   },
+   {
+    "kind": "example",
+    "heading": "Button Group",
+    "desc": "To create a button group, use the ButtonGroup component. See the Button Group documentation for more details.",
+    "id": "1881:614",
+    "preview": "2462:9552"
+   },
+   {
+    "kind": "example",
+    "heading": "As Child",
+    "desc": "You can use the asChild prop on <Button /> to make another component look like a button. Here's an example of a link that looks like a button.",
+    "id": "1881:692",
+    "preview": "2462:9557"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1881:716",
+    "preview": "2462:9573"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1872:3230",
+    "name": "Button",
+    "page": "Button",
+    "parent": "Wrapper",
+    "variants": 192,
+    "axes": {
+     "Variant": [
+      "Default",
+      "Outline",
+      "Secondary",
+      "Ghost",
+      "Destructive",
+      "Link"
+     ],
+     "Size": [
+      "xs",
+      "sm",
+      "default",
+      "lg"
+     ],
+     "State": [
+      "Default",
+      "Hover",
+      "Focus",
+      "Disabled"
+     ],
+     "Roudness": [
+      "Default",
+      "Rounded"
+     ]
+    },
+    "props": [
+     {
+      "name": "Left icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Kbd",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "1892:615",
+    "name": "Icon Button",
+    "page": "Button",
+    "parent": "Wrapper",
+    "variants": 160,
+    "axes": {
+     "Variant": [
+      "Default",
+      "Outline",
+      "Secondary",
+      "Ghost",
+      "Destructive"
+     ],
+     "Size": [
+      "xs",
+      "sm",
+      "default",
+      "lg"
+     ],
+     "State": [
+      "Focused",
+      "Disabled",
+      "Default",
+      "Hover"
+     ],
+     "Roundness": [
+      "Default",
+      "Rounded"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Button Group",
+  "id": "1185:1979",
+  "title": "Button Group",
+  "desc": "A container that groups related buttons together with consistent styling.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Button Group Button",
+     "Outline",
+     "Secondary",
+     "Ghost",
+     "Small",
+     "Default",
+     "Large",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button",
+     "Button Group Icon Button",
+     "Outline",
+     "Secondary",
+     "Ghost",
+     "Small",
+     "Default",
+     "Large",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled",
+     "Default",
+     "Hover",
+     "Focus",
+     "Disabled"
+    ],
+    "id": "1881:1039"
+   },
+   {
+    "kind": "example",
+    "heading": "Orientation",
+    "desc": "Set the orientation prop to change the button group layout.",
+    "id": "1881:1082",
+    "preview": "2462:10000"
+   },
+   {
+    "kind": "example",
+    "heading": "Size",
+    "desc": "Control the size of buttons using the size prop on individual buttons.",
+    "id": "1881:1091",
+    "preview": "2462:10001"
+   },
+   {
+    "kind": "example",
+    "heading": "Nested",
+    "desc": "Nest <ButtonGroup> components to create button groups with spacing.",
+    "id": "1881:1098",
+    "preview": "2462:10193"
+   },
+   {
+    "kind": "example",
+    "heading": "Separator",
+    "desc": "The ButtonGroupSeparator component visually divides buttons within a group.\n\nButtons with variant outline do not need a separator since they have a border. For other variants, a separator is recommended to improve the visual hierarchy.",
+    "id": "1881:1103",
+    "preview": "2462:10202"
+   },
+   {
+    "kind": "example",
+    "heading": "Split",
+    "desc": "Create a split button group by adding two buttons separated by a ButtonGroupSeparator.",
+    "id": "1888:814",
+    "preview": "2462:10207"
+   },
+   {
+    "kind": "example",
+    "heading": "Input",
+    "desc": "Wrap an Input component with buttons.",
+    "id": "1888:835",
+    "preview": "2462:10213"
+   },
+   {
+    "kind": "example",
+    "heading": "Input Group",
+    "desc": "Wrap an InputGroup component to create complex input layouts.",
+    "id": "1891:884",
+    "preview": "2462:10354"
+   },
+   {
+    "kind": "example",
+    "heading": "Dropdown Menu",
+    "desc": "Create a split button group with a DropdownMenu component.",
+    "id": "1891:1443",
+    "preview": "2462:10355"
+   },
+   {
+    "kind": "example",
+    "heading": "Select",
+    "desc": "Pair with a Select component.",
+    "id": "1891:1490",
+    "preview": "2462:10356"
+   },
+   {
+    "kind": "example",
+    "heading": "Popover",
+    "desc": "Use with a Popover component.",
+    "id": "1891:2152",
+    "preview": "2462:10357"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1881:1113",
+    "preview": "2462:10358"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1882:4083",
+    "name": "ButtonGroupButton",
+    "page": "Button Group",
+    "parent": "Wrapper",
+    "variants": 144,
+    "axes": {
+     "Variant": [
+      "Outline",
+      "Secondary",
+      "Ghost"
+     ],
+     "Size": [
+      "sm",
+      "default",
+      "large"
+     ],
+     "State": [
+      "Default",
+      "Hover",
+      "Focus",
+      "Disabled"
+     ],
+     "Position": [
+      "Left",
+      "Middle",
+      "Single",
+      "Right"
+     ],
+     "Roundness": [
+      "Default",
+      "Rounded"
+     ]
+    },
+    "props": [
+     {
+      "name": "Left icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right icon",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2201:6503",
+    "name": "ButtonGroupIconButton",
+    "page": "Button Group",
+    "parent": "Wrapper",
+    "variants": 168,
+    "axes": {
+     "Variant": [
+      "Outline",
+      "Secondary",
+      "Ghost"
+     ],
+     "Size": [
+      "sm",
+      "default",
+      "large"
+     ],
+     "State": [
+      "Default",
+      "Hover",
+      "Focus",
+      "Disabled"
+     ],
+     "Position": [
+      "Single",
+      "Left",
+      "Right",
+      "Top",
+      "Bottom"
+     ],
+     "Roundness": [
+      "Default",
+      "Rounded"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Calendar",
+  "id": "72:2720",
+  "title": "Calendar",
+  "desc": "A calendar component that allows users to select a date or a range of dates.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Calendar",
+     "Calendar Header",
+     "MonthYear",
+     "Month",
+     "Year",
+     "LTR",
+     "RTL",
+     "February",
+     "2026",
+     "2026",
+     "February",
+     "February",
+     "February",
+     "2026",
+     "2026",
+     "Accordion Content",
+     "Small",
+     "Default",
+     "Large",
+     "Default",
+     "Hover",
+     "Selected",
+     "Focus",
+     "Disabled",
+     "Booked",
+     "Default",
+     "Hover",
+     "Selected",
+     "Focus",
+     "Disabled",
+     "Booked",
+     "Default",
+     "Hover",
+     "Selected",
+     "Focus",
+     "Disabled",
+     "Booked",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100",
+     "1",
+     "$100"
+    ],
+    "id": "1891:4163"
+   },
+   {
+    "kind": "example",
+    "heading": "Persian / Hijri / Jalali Calendar",
+    "desc": "To use the Persian calendar, edit components/ui/calendar.tsx and replace react-day-picker with react-day-picker/persian.",
+    "id": "1891:5414",
+    "preview": "2463:11085"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A basic calendar component. We used className=\"rounded-lg border\" to style the calendar.",
+    "id": "1891:5423",
+    "preview": "2463:11088"
+   },
+   {
+    "kind": "example",
+    "heading": "Range Calendar",
+    "desc": "Use the mode=\"range\" prop to enable range selection.",
+    "id": "1903:1758",
+    "preview": "2463:11089"
+   },
+   {
+    "kind": "example",
+    "heading": "Month and Year Selector",
+    "desc": "Use captionLayout=\"dropdown\" to show month and year dropdowns.",
+    "id": "1903:2084",
+    "preview": "2463:11094"
+   },
+   {
+    "kind": "example",
+    "heading": "Presets",
+    "desc": "",
+    "id": "1903:2436",
+    "preview": "2463:11095"
+   },
+   {
+    "kind": "example",
+    "heading": "Date and Time Picker",
+    "desc": "",
+    "id": "1911:1557",
+    "preview": "2463:11096"
+   },
+   {
+    "kind": "example",
+    "heading": "Booked dates",
+    "desc": "",
+    "id": "1912:1730",
+    "preview": "2463:11099"
+   },
+   {
+    "kind": "example",
+    "heading": "Custom Cell Size",
+    "desc": "",
+    "id": "1912:1964",
+    "preview": "2463:11102"
+   },
+   {
+    "kind": "example",
+    "heading": "Week Numbers",
+    "desc": "Use showWeekNumber to show week numbers.",
+    "id": "1920:2422",
+    "preview": "2463:11105"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.\nSee also the Hijri Guide for enabling the Persian / Hijri / Jalali calendar.\n",
+    "id": "1920:2466",
+    "preview": "2463:11110"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1901:1739",
+    "name": "Date",
+    "page": "Calendar",
+    "parent": "Wrapper",
+    "variants": 72,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover/Current",
+      "Selected",
+      "Disabled",
+      "Focused",
+      "Booked"
+     ],
+     "Position": [
+      "Single",
+      "Left",
+      "Right",
+      "Middle"
+     ],
+     "Size": [
+      "sm",
+      "default",
+      "lg"
+     ]
+    },
+    "props": [
+     {
+      "name": "Subtext",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2203:2505",
+    "name": "Calendar header",
+    "page": "Calendar",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ],
+     "Type": [
+      "MonthYear",
+      "Month",
+      "Year"
+     ]
+    },
+    "props": [
+     {
+      "name": "Navigation left",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Navigation right",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Selector",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Card",
+  "id": "72:2721",
+  "title": "Card",
+  "desc": "Displays a card with header, content, and footer.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Card Header",
+     "Button",
+     "Badge",
+     "LTR",
+     "RTL",
+     "Middle",
+     "None",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Card Content",
+     "Button",
+     "Badge",
+     "LTR",
+     "RTL",
+     "None",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Card Footer",
+     "Footer text"
+    ],
+    "id": "1932:1667"
+   },
+   {
+    "kind": "example",
+    "heading": "Size",
+    "desc": "Use the size=\"sm\" prop to set the size of the card to small. The small size variant uses smaller spacing.",
+    "id": "1932:1948",
+    "preview": "2463:11293"
+   },
+   {
+    "kind": "example",
+    "heading": "Image",
+    "desc": "Add an image before the card header to create a card with an image.",
+    "id": "1932:2006",
+    "preview": "2463:11316"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1932:4047",
+    "preview": "2463:11334"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1932:860",
+    "name": "Card header",
+    "page": "Card",
+    "parent": "Wrapper",
+    "variants": 7,
+    "axes": {
+     "Type": [
+      "Button",
+      "Badge",
+      "Image"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL",
+      "None",
+      "Middle"
+     ]
+    },
+    "props": [
+     {
+      "name": "Button",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Badge",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2203:7511",
+    "name": "Card header",
+    "page": "Card",
+    "parent": "Wrapper",
+    "variants": 5,
+    "axes": {
+     "Type": [
+      "Image",
+      "Button",
+      "Badge"
+     ],
+     "Dir": [
+      "None",
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Button",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Badge",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": [
+   {
+    "id": "1932:931",
+    "name": "Card footer",
+    "props": [
+     "Double button:BOOL",
+     "Footer text:BOOL"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "Carousel",
+  "id": "72:2722",
+  "title": "Carousel",
+  "desc": "A carousel with motion and swipe built using Embla.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Card",
+     "Vertical",
+     "Horizontal",
+     "1",
+     "1"
+    ],
+    "id": "1932:4274"
+   },
+   {
+    "kind": "example",
+    "heading": "Sizes",
+    "desc": "To set the size of the items, you can use the basis utility class on the <CarouselItem />.",
+    "id": "1932:4319",
+    "preview": "2463:11420"
+   },
+   {
+    "kind": "example",
+    "heading": "Spacing",
+    "desc": "To set the spacing between the items, we use a pl-[VALUE] utility on the <CarouselItem /> and a negative -ml-[VALUE] on the <CarouselContent />.",
+    "id": "1932:4329",
+    "preview": "2463:11421"
+   },
+   {
+    "kind": "example",
+    "heading": "Orientation",
+    "desc": "Use the orientation prop to set the orientation of the carousel.",
+    "id": "1936:654",
+    "preview": "2463:11422"
+   },
+   {
+    "kind": "example",
+    "heading": "API",
+    "desc": "Use a state and the setApi props to get an instance of the carousel API.",
+    "id": "1936:727",
+    "preview": "2463:11423"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1936:552",
+    "name": "Card",
+    "page": "Carousel",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Layout": [
+      "Vertical",
+      "Horizontal"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Chart",
+  "id": "296:42",
+  "title": "Chart",
+  "desc": "Beautiful charts. Built using Recharts. Copy and paste into your apps.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Bar Chart - Interactive",
+    "desc": "Showing total visitors for the last 3 months Desktop 24,828 Mobile 25,010 Apr 9 Apr 19 Apr 29 May 9 May 19 May 29 Jun9 Jun 19 Jun 30",
+    "id": "2122:116"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Checkbox",
+  "id": "72:2723",
+  "title": "Checkbox",
+  "desc": "A control that allows the user to toggle between checked and not checked.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Checkbox",
+     "Unchecked",
+     "Checked",
+     "Default",
+     "Focus",
+     "Invalid",
+     "Disabled",
+     "Default",
+     "Disabled",
+     "Invalid",
+     "LTR",
+     "RTL"
+    ],
+    "id": "1937:1972"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "Pair the checkbox with Field and FieldLabel for proper layout and labeling.",
+    "id": "1937:1983",
+    "preview": "2463:11750"
+   },
+   {
+    "kind": "example",
+    "heading": "Description",
+    "desc": "Use FieldContent and FieldDescription for helper text.",
+    "id": "1937:2002",
+    "preview": "2463:11759"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Use the disabled prop to prevent interaction and add the data-disabled attribute to the <Field> component for disabled styles.",
+    "id": "1937:2020",
+    "preview": "2463:11779"
+   },
+   {
+    "kind": "example",
+    "heading": "Group",
+    "desc": "Use multiple fields to create a checkbox list.",
+    "id": "1937:2035",
+    "preview": "2463:11780"
+   },
+   {
+    "kind": "example",
+    "heading": "Table",
+    "desc": "",
+    "id": "1945:682",
+    "preview": "2463:11781"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1945:722",
+    "preview": "2463:11828"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1939:2183",
+    "name": "Checkbox",
+    "page": "Checkbox",
+    "parent": "Wrapper",
+    "variants": 9,
+    "axes": {
+     "Interaction": [
+      "Default",
+      "Focus",
+      "Disabled",
+      "Invalid"
+     ],
+     "Data state": [
+      "Unchecked",
+      "Checked",
+      "Invalid-unchecked",
+      "Invalid-checked"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "1944:482",
+    "name": "Checkbox",
+    "page": "Checkbox",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "State": [
+      "Default",
+      "Disabled",
+      "Invalid"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Field description",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Code Block",
+  "id": "2712:2",
+  "title": "Code Block",
+  "desc": "Displays code, terminal output and diffs with an optional header, line numbers and a copy button.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Code block header",
+     "LTR",
+     "RTL",
+     "app/api/chat/route.ts",
+     "app/api/chat/route.ts",
+     "Code block line",
+     "Default",
+     "Highlighted",
+     "LTR",
+     "RTL",
+     "1",
+     "import { streamText } from \"ai\"",
+     "import { streamText } from \"ai\"",
+     "1",
+     "1",
+     "import { streamText } from \"ai\"",
+     "import { streamText } from \"ai\"",
+     "1",
+     "Code block footer",
+     "LTR",
+     "RTL"
+    ],
+    "id": "2712:13"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "Pass a string to CodeBlockContent. It renders as one text node, so it stays cheap while output streams.",
+    "id": "2712:116",
+    "preview": "2712:122"
+   },
+   {
+    "kind": "example",
+    "heading": "Header",
+    "desc": "CodeBlockHeader holds a CodeBlockTitle and CodeBlockActions. CodeBlockCopyButton copies its value.",
+    "id": "2712:124",
+    "preview": "2718:634"
+   },
+   {
+    "kind": "example",
+    "heading": "Actions",
+    "desc": "CodeBlockActions holds any number of buttons. For a wrap toggle, keep the state yourself and pass it to wrap.",
+    "id": "2712:130",
+    "preview": "2718:694"
+   },
+   {
+    "kind": "example",
+    "heading": "Floating Actions",
+    "desc": "Without a header, put CodeBlockActions directly inside CodeBlock. The actions float at the top end and stay hidden until the block is hovered or focused. They always show on touch screens.",
+    "id": "2712:136",
+    "preview": "2718:664"
+   },
+   {
+    "kind": "example",
+    "heading": "Line Numbers",
+    "desc": "Add lineNumbers to CodeBlockContent. A string child is split into lines, and the numbers are not copied with a selection.",
+    "id": "2720:938",
+    "preview": "2718:724"
+   },
+   {
+    "kind": "example",
+    "heading": "Start Line",
+    "desc": "Set startLine to number lines from a given line, for a snippet from the middle of a file. The gutter grows to fit the widest number.",
+    "id": "2720:984",
+    "preview": "2720:988"
+   },
+   {
+    "kind": "example",
+    "heading": "Wrap",
+    "desc": "Long lines scroll by default. Add wrap to wrap them, which suits tool output and error messages. To let the reader toggle it, see Actions.",
+    "id": "2720:1151",
+    "preview": "2720:1155"
+   },
+   {
+    "kind": "example",
+    "heading": "Highlighted Lines",
+    "desc": "Render each line as a CodeBlockLine and set variant=\"highlighted\" on the lines to call out.",
+    "id": "2720:1232",
+    "preview": "2720:1236"
+   },
+   {
+    "kind": "example",
+    "heading": "Diff",
+    "desc": "Set variant=\"added\" or variant=\"removed\" on a CodeBlockLine. Each one adds a + or − marker.",
+    "id": "2722:1579",
+    "preview": "2722:1583"
+   },
+   {
+    "kind": "example",
+    "heading": "Height",
+    "desc": "Cap the height with a max-h-* class on CodeBlockContent. The content scrolls inside the block.",
+    "id": "2722:1695",
+    "preview": "2722:1699"
+   },
+   {
+    "kind": "example",
+    "heading": "Show More",
+    "desc": "CodeBlockFooter is a slot below the content. For Show More, cap the content while it is collapsed and put a ghost xs Button in the footer.",
+    "id": "2722:2011",
+    "preview": "2722:2015"
+   },
+   {
+    "kind": "example",
+    "heading": "Max Height",
+    "desc": "To keep a long block from taking over the page, raise the cap instead of removing it. The expanded content scrolls, and the edges fade as you scroll.",
+    "id": "2727:2408",
+    "preview": "2727:2478"
+   },
+   {
+    "kind": "example",
+    "heading": "Size",
+    "desc": "Use size=\"sm\" for tool and Trace output. It has tighter padding and text-xs text.",
+    "id": "2727:2544",
+    "preview": "2727:2548"
+   },
+   {
+    "kind": "example",
+    "heading": "Destructive",
+    "desc": "Use variant=\"destructive\" for errors and failed output.",
+    "id": "2727:2646",
+    "preview": "2727:2650"
+   },
+   {
+    "kind": "example",
+    "heading": "Trace",
+    "desc": "Put a CodeBlock with size=\"sm\" in TraceCollapsibleContent for tool and terminal output. Add wrap and a max-h-64 class to CodeBlockContent so long output wraps and scrolls inside the trace. The block sets its own text color, so TraceCollapsibleContent does not mute it.",
+    "id": "2727:2686",
+    "preview": "2727:2690"
+   },
+   {
+    "kind": "example",
+    "heading": "Tabs",
+    "desc": "Show several files with Tabs, one CodeBlock in each TabsContent.",
+    "id": "2727:2784",
+    "preview": "2727:2788"
+   },
+   {
+    "kind": "example",
+    "heading": "Message",
+    "desc": "Put a CodeBlock between paragraphs inside a Message.",
+    "id": "2727:2854",
+    "preview": "2727:2858"
+   },
+   {
+    "kind": "example",
+    "heading": "Typeset",
+    "desc": "A CodeBlock inside a typeset container keeps its own styles and gets the same space above as a paragraph.",
+    "id": "2727:2999",
+    "preview": "2727:3003"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide. Code always reads left to right. The header follows the page direction.",
+    "id": "2727:3085",
+    "preview": "2727:3089"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2718:578",
+    "name": "Code block line",
+    "page": "Code Block",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "State": [
+      "Default",
+      "Highlighted"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Empty line",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Block line number",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2727:3145",
+    "name": "Code block header",
+    "page": "Code Block",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Code block title",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "showActions",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "action1",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2727:3208",
+    "name": "Code block footer",
+    "page": "Code Block",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Collapsible",
+  "id": "72:2724",
+  "title": "Collapsible",
+  "desc": "A control that allows the user to toggle between checked and not checked.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Collapsible LTR RTL Header Header Key-value Title-description LTR RTL Label Value Value Description Value Label Value Description",
+    "id": "1947:1208"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "",
+    "id": "1947:1280",
+    "preview": "2463:12074"
+   },
+   {
+    "kind": "example",
+    "heading": "Settings Panel",
+    "desc": "Use a trigger button to reveal additional settings.",
+    "id": "1947:1287",
+    "preview": "2463:12075"
+   },
+   {
+    "kind": "example",
+    "heading": "File Tree",
+    "desc": "Use nested collapsibles to build a file tree.",
+    "id": "2124:3129",
+    "preview": "2463:12076"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2124:3731",
+    "preview": "2463:12077"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2124:440",
+    "name": "Collapsible",
+    "page": "Collapsible",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2124:2672",
+    "name": "CollapsibleContent",
+    "page": "Collapsible",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ],
+     "Variant": [
+      "Key-value",
+      "Title-description"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Combobox",
+  "id": "73:187",
+  "title": "Combobox",
+  "desc": "Autocomplete input and command palette with a list of suggestions.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Combobox Chip",
+     "Default",
+     "Disabled",
+     "LTR",
+     "RTL",
+     "Sveltekit",
+     "Sveltekit",
+     "Sveltekit",
+     "Sveltekit",
+     "Combobox Label",
+     "LTR",
+     "RTL",
+     "Combobox label",
+     "Combobox label",
+     "Combobox Label",
+     "LTR",
+     "RTL",
+     "Combobox label",
+     "Combobox label",
+     "Combobox Item",
+     "Default",
+     "Hover",
+     "Disabled",
+     "LTR",
+     "RTL",
+     "Item title",
+     "Item description",
+     "Item title",
+     "Item description",
+     "Item title",
+     "Item description",
+     "Item title",
+     "Item description",
+     "Item title",
+     "Item description",
+     "Item title",
+     "Item description",
+     "Combobox List",
+     "Default",
+     "Seperator",
+     "Search",
+     "Label"
+    ],
+    "id": "1954:2628"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A simple combobox with a list of frameworks.",
+    "id": "1954:2700",
+    "preview": "2463:13015"
+   },
+   {
+    "kind": "example",
+    "heading": "Multiple",
+    "desc": "A combobox with multiple selection using multiple and ComboboxChips.",
+    "id": "1954:2707",
+    "preview": "2463:13026"
+   },
+   {
+    "kind": "example",
+    "heading": "Clear Button",
+    "desc": "Use the showClear prop to show a clear button.",
+    "id": "1964:1228",
+    "preview": "2463:13109"
+   },
+   {
+    "kind": "example",
+    "heading": "Groups",
+    "desc": "Use ComboboxGroup and ComboboxSeparator to group items.",
+    "id": "1964:1269",
+    "preview": "2463:13232"
+   },
+   {
+    "kind": "example",
+    "heading": "Custom Items",
+    "desc": "You can render custom component inside ComboboxItem.",
+    "id": "1964:1386",
+    "preview": "2463:13311"
+   },
+   {
+    "kind": "example",
+    "heading": "Invalid",
+    "desc": "You can render custom component inside ComboboxItem.",
+    "id": "1964:1460",
+    "preview": "2463:13466"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Use the disabled prop to disable the combobox.",
+    "id": "1964:1546",
+    "preview": "2463:13609"
+   },
+   {
+    "kind": "example",
+    "heading": "Auto Highlight",
+    "desc": "Use the autoHighlight prop automatically highlight the first item on filter.",
+    "id": "1964:1743",
+    "preview": "2463:13692"
+   },
+   {
+    "kind": "example",
+    "heading": "Popup",
+    "desc": "You can trigger the combobox from a button or any other component by using the render prop. Move the ComboboxInput inside the ComboboxContent.",
+    "id": "1964:1814",
+    "preview": "2463:13802"
+   },
+   {
+    "kind": "example",
+    "heading": "Input Group",
+    "desc": "You can add an addon to the combobox by using the InputGroupAddon component inside the ComboboxInput.",
+    "id": "1965:1943",
+    "preview": "2463:13889"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1965:2163",
+    "preview": "2463:13898"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1952:1633",
+    "name": "ComboboxChip",
+    "page": "Combobox",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ],
+     "State": [
+      "Default",
+      "Disabled"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "1953:2539",
+    "name": "ComboboxItem",
+    "page": "Combobox",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover",
+      "Disabled"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "ItemDescription",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "1961:1118",
+    "name": "ComboboxList",
+    "page": "Combobox",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "Type": [
+      "Default",
+      "Seperator",
+      "Search",
+      "Label"
+     ]
+    },
+    "props": [
+     {
+      "name": "ScrollButton",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "1970:1343",
+    "name": "ComboboxLabel",
+    "page": "Combobox",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2215:1320",
+    "name": "ComboboxLabel",
+    "page": "Combobox",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Command",
+  "id": "73:223",
+  "title": "Command",
+  "desc": "Fast, composable, unstyled command menu for React.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Command Item",
+     "Default",
+     "Hover",
+     "LTR",
+     "RTL",
+     "Profile",
+     "⌘P",
+     "Profile",
+     "⌘P",
+     "⌘P",
+     "Profile",
+     "⌘P",
+     "Profile",
+     "CMDK Group Heading",
+     "LTR",
+     "RTL",
+     "Suggestions",
+     "Suggestions"
+    ],
+    "id": "1965:2415"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A simple command menu in a dialog.",
+    "id": "1965:2487",
+    "preview": "2463:14292"
+   },
+   {
+    "kind": "example",
+    "heading": "Shortcuts",
+    "desc": "",
+    "id": "1965:2494",
+    "preview": "2463:14293"
+   },
+   {
+    "kind": "example",
+    "heading": "Groups",
+    "desc": "A command menu with groups, icons and separators.",
+    "id": "2124:4449",
+    "preview": "2463:14294"
+   },
+   {
+    "kind": "example",
+    "heading": "Scrollable",
+    "desc": "Scrollable command menu with multiple items.",
+    "id": "2124:4613",
+    "preview": "2463:14295"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2125:564",
+    "preview": "2463:14296"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1970:1232",
+    "name": "CommandItem",
+    "page": "Command",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Command shortcut",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "1970:1400",
+    "name": "CMDKGroupHeading",
+    "page": "Command",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Contex Menu",
+  "id": "73:224",
+  "title": "Context Menu",
+  "desc": "Displays a menu to the user — such as a set of actions or functions — triggered by a button.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Context Menu",
+     "Default",
+     "Default",
+     "Disabled",
+     "Destructive",
+     "Hover",
+     "Default",
+     "Disabled",
+     "Destructive",
+     "LTR",
+     "RTL",
+     "Label",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "Label",
+     "⌘L",
+     "Label",
+     "LTR",
+     "RTL",
+     "Back",
+     "Back"
+    ],
+    "id": "2125:1392"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A simple context menu with a few actions.",
+    "id": "2125:1426",
+    "preview": "2463:15389"
+   },
+   {
+    "kind": "example",
+    "heading": "Submenu",
+    "desc": "Use ContextMenuSub to nest secondary actions.",
+    "id": "2125:1452",
+    "preview": "2463:15390"
+   },
+   {
+    "kind": "example",
+    "heading": "Shortcuts",
+    "desc": "Add ContextMenuShortcut to show keyboard hints.",
+    "id": "2125:1472",
+    "preview": "2463:15391"
+   },
+   {
+    "kind": "example",
+    "heading": "Groups",
+    "desc": "Group related actions and separate them with dividers.",
+    "id": "2128:2478",
+    "preview": "2463:15392"
+   },
+   {
+    "kind": "example",
+    "heading": "Icons",
+    "desc": "Combine icons with labels for quick scanning.",
+    "id": "2128:2620",
+    "preview": "2463:15393"
+   },
+   {
+    "kind": "example",
+    "heading": "Checkboxes",
+    "desc": "Use ContextMenuCheckboxItem for toggles.",
+    "id": "2129:708",
+    "preview": "2463:15394"
+   },
+   {
+    "kind": "example",
+    "heading": "Radio",
+    "desc": "Use ContextMenuRadioItem for exclusive choices.",
+    "id": "2129:739",
+    "preview": "2463:15395"
+   },
+   {
+    "kind": "example",
+    "heading": "Destructive",
+    "desc": "Use variant=\"destructive\" to style the menu item as destructive.",
+    "id": "2129:843",
+    "preview": "2463:15396"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2125:1522",
+    "preview": "2463:15397"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2127:1965",
+    "name": "Menuitem",
+    "page": "Contex Menu",
+    "parent": "Wrapper",
+    "variants": 12,
+    "axes": {
+     "Variant": [
+      "Default",
+      "Hover"
+     ],
+     "State": [
+      "Default",
+      "Disabled",
+      "Destructive"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Kbd",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Left icon",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Right icon",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2128:2308",
+    "name": "Context-menu-label",
+    "page": "Contex Menu",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Data Table",
+  "id": "73:225",
+  "title": "Data Table",
+  "desc": "Powerful table and datagrids built using TanStack Table.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "0 of 5 row(s) selected.",
+    "desc": "",
+    "id": "2131:504"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Date Picker",
+  "id": "73:226",
+  "title": "Date Picker",
+  "desc": "A date picker component with range and presets.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A basic date picker component.",
+    "id": "2132:2718",
+    "preview": "2463:15401"
+   },
+   {
+    "kind": "example",
+    "heading": "Range Picker",
+    "desc": "A date picker component for selecting a range of dates.",
+    "id": "2132:2729",
+    "preview": "2463:15402"
+   },
+   {
+    "kind": "example",
+    "heading": "Date of Birth",
+    "desc": "A date picker component for selecting a date of birth. This component includes a dropdown caption layout for date and month selection.",
+    "id": "2132:2738",
+    "preview": "2463:15403"
+   },
+   {
+    "kind": "example",
+    "heading": "Input",
+    "desc": "A date picker component with an input field for selecting a date.",
+    "id": "2132:2751",
+    "preview": "2463:15404"
+   },
+   {
+    "kind": "example",
+    "heading": "Time Picker",
+    "desc": "A date picker component with a time input field for selecting a time.",
+    "id": "2132:2774",
+    "preview": "2463:15405"
+   },
+   {
+    "kind": "example",
+    "heading": "Natural Language Picker",
+    "desc": "This component uses the chrono-node library to parse natural language dates.",
+    "id": "2132:2786",
+    "preview": "2463:15406"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2132:2821",
+    "preview": "2463:15409"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Dialog",
+  "id": "73:227",
+  "title": "Dialog",
+  "desc": "A window overlaid on either the primary window or another dialog window, rendering the content underneath inert.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Dialog Header",
+     "LTR",
+     "RTL",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Login to your account",
+     "Enter your email below to login to your account",
+     "Dialog Footer",
+     "LTR",
+     "RTL"
+    ],
+    "id": "2136:6721"
+   },
+   {
+    "kind": "example",
+    "heading": "Custom Close Button",
+    "desc": "Replace the default close control with your own button.",
+    "id": "2136:6766",
+    "preview": "2463:15579"
+   },
+   {
+    "kind": "example",
+    "heading": "No Close Button",
+    "desc": "Use showCloseButton={false} to hide the close button.",
+    "id": "2136:6776",
+    "preview": "2463:15581"
+   },
+   {
+    "kind": "example",
+    "heading": "Sticky Footer",
+    "desc": "Keep actions visible while the content scrolls.",
+    "id": "2137:408",
+    "preview": "2463:15603"
+   },
+   {
+    "kind": "example",
+    "heading": "Scrollable Content",
+    "desc": "Long content can scroll while the header stays in view.",
+    "id": "2137:548",
+    "preview": "2463:15604"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2136:6784",
+    "preview": "2463:15617"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2136:6736",
+    "name": "Dialog header",
+    "page": "Dialog",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "RTL",
+      "LTR"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2136:7033",
+    "name": "DialogFooter",
+    "page": "Dialog",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "One button",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Drawer",
+  "id": "73:228",
+  "title": "Drawer",
+  "desc": "A drawer component for React.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Drawer Header LTR RTL None Edit profile Make changes to your profile here. Click save when you're done. Edit profile Make changes to your profile here. Click save when you're done. Edit profile Make changes to your profile here. Click save when you're done.",
+    "id": "2138:1340"
+   },
+   {
+    "kind": "example",
+    "heading": "Scrollable Content",
+    "desc": "Keep actions visible while the content scrolls.",
+    "id": "2138:1356",
+    "preview": "2463:15777"
+   },
+   {
+    "kind": "example",
+    "heading": "Sides",
+    "desc": "Use the direction prop to set the side of the drawer. Available options are top, right, bottom, and left.",
+    "id": "2138:1383"
+   },
+   {
+    "kind": "example",
+    "heading": "Top",
+    "desc": "",
+    "id": "2138:2119",
+    "preview": "2463:15778"
+   },
+   {
+    "kind": "example",
+    "heading": "Bottom",
+    "desc": "",
+    "id": "2138:2144",
+    "preview": "2463:15780"
+   },
+   {
+    "kind": "example",
+    "heading": "Responsive Dialog",
+    "desc": "You can combine the Dialog and Drawer components to create a responsive dialog. This renders a Dialog component on desktop and a Drawer on mobile.",
+    "id": "2138:2258",
+    "preview": "2463:15781"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2138:1390",
+    "preview": "2463:15782"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2138:1342",
+    "name": "DrawerHeader",
+    "page": "Drawer",
+    "parent": "Wrapper",
+    "variants": 3,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL",
+      "None"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Dropdown Menu",
+  "id": "73:229",
+  "title": "Dropdown Menu",
+  "desc": "Displays a menu to the user - such as a set of actions or functions - triggered by a button.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Dropdown Menu Label",
+     "LTR",
+     "RTL",
+     "Dropdown menu label",
+     "Dropdown menu label",
+     "Menu Item",
+     "Default",
+     "Hover",
+     "Disabled",
+     "LTR",
+     "RTL",
+     "Menuitem",
+     "⌘+T",
+     "Menuitem",
+     "⌘+T",
+     "Menuitem",
+     "⌘+T",
+     "⌘+T",
+     "Menuitem",
+     "⌘+T",
+     "Menuitem",
+     "⌘+T",
+     "Menuitem",
+     "Dropdown"
+    ],
+    "id": "2140:2969"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A basic dropdown menu with labels and separators.",
+    "id": "2140:3104"
+   },
+   {
+    "kind": "example",
+    "heading": "Submenu",
+    "desc": "Use DropdownMenuSub to nest secondary actions.",
+    "id": "2140:3119"
+   },
+   {
+    "kind": "example",
+    "heading": "Shortcuts",
+    "desc": "Add DropdownMenuShortcut to show keyboard hints.",
+    "id": "2140:3126"
+   },
+   {
+    "kind": "example",
+    "heading": "Icons",
+    "desc": "Combine icons with labels for quick scanning.",
+    "id": "2142:1280"
+   },
+   {
+    "kind": "example",
+    "heading": "Checkboxes",
+    "desc": "Use DropdownMenuCheckboxItem for toggles.",
+    "id": "2140:3136"
+   },
+   {
+    "kind": "example",
+    "heading": "Checkboxes Icons",
+    "desc": "Add icons to checkbox items.",
+    "id": "2143:384"
+   },
+   {
+    "kind": "example",
+    "heading": "Radio Group",
+    "desc": "Use DropdownMenuRadioGroup for exclusive choices.",
+    "id": "2143:476"
+   },
+   {
+    "kind": "example",
+    "heading": "Radio Icons",
+    "desc": "Show radio options with icons.",
+    "id": "2143:511"
+   },
+   {
+    "kind": "example",
+    "heading": "Destructive",
+    "desc": "Use variant=\"destructive\" for irreversible actions.",
+    "id": "2143:548"
+   },
+   {
+    "kind": "example",
+    "heading": "Avatar",
+    "desc": "An account switcher dropdown triggered by an avatar.",
+    "id": "2144:596"
+   },
+   {
+    "kind": "example",
+    "heading": "Complex",
+    "desc": "A richer example combining groups, icons, and submenus.",
+    "id": "2145:869"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2140:3146"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2140:2971",
+    "name": "DropdownMenuLabel",
+    "page": "Dropdown Menu",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2140:3026",
+    "name": "MenuItem",
+    "page": "Dropdown Menu",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover",
+      "Disabled"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Left icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Shortcut",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2140:3045",
+    "name": "Dropdown",
+    "page": "Dropdown Menu",
+    "parent": "Component elements",
+    "variants": 1,
+    "axes": {
+     "Type": [
+      "Default"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Empty",
+  "id": "1186:3809",
+  "title": "Empty",
+  "desc": "Use the Empty component to display a empty state.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Outline",
+    "desc": "Use the border utility class to create an outline empty state.",
+    "id": "2146:985",
+    "preview": "2463:16637"
+   },
+   {
+    "kind": "example",
+    "heading": "Background",
+    "desc": "Use the bg-* and bg-gradient-* utilities to add a background to the empty state.",
+    "id": "2146:996",
+    "preview": "2463:16641"
+   },
+   {
+    "kind": "example",
+    "heading": "Avatar",
+    "desc": "Use the EmptyMedia component to display an avatar in the empty state.",
+    "id": "2146:1002",
+    "preview": "2463:16650"
+   },
+   {
+    "kind": "example",
+    "heading": "Avatar Group",
+    "desc": "Use the EmptyMedia component to display an avatar group in the empty state.",
+    "id": "2146:1029",
+    "preview": "2463:16654"
+   },
+   {
+    "kind": "example",
+    "heading": "InputGroup",
+    "desc": "You can add an InputGroup component to the EmptyContent component.",
+    "id": "2152:1802",
+    "preview": "2463:16655"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2146:1055",
+    "preview": "2463:16662"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Field",
+  "id": "1188:4205",
+  "title": "Field",
+  "desc": "Combine labels, controls, and help text to compose accessible form fields and grouped inputs.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Input",
+    "desc": "",
+    "id": "2075:1318",
+    "preview": "2463:17089"
+   },
+   {
+    "kind": "example",
+    "heading": "Textarea",
+    "desc": "",
+    "id": "2075:1327",
+    "preview": "2463:17098"
+   },
+   {
+    "kind": "example",
+    "heading": "Select",
+    "desc": "",
+    "id": "2075:1334",
+    "preview": "2463:17173"
+   },
+   {
+    "kind": "example",
+    "heading": "Slider",
+    "desc": "",
+    "id": "2075:1341",
+    "preview": "2463:17182"
+   },
+   {
+    "kind": "example",
+    "heading": "Fieldset",
+    "desc": "",
+    "id": "2075:1348",
+    "preview": "2463:17183"
+   },
+   {
+    "kind": "example",
+    "heading": "Checkbox",
+    "desc": "",
+    "id": "2075:1355",
+    "preview": "2463:17192"
+   },
+   {
+    "kind": "example",
+    "heading": "Radio",
+    "desc": "",
+    "id": "2075:1362",
+    "preview": "2463:17193"
+   },
+   {
+    "kind": "example",
+    "heading": "Switch",
+    "desc": "",
+    "id": "2075:1368",
+    "preview": "2463:17202"
+   },
+   {
+    "kind": "example",
+    "heading": "Choice card",
+    "desc": "Wrap Field components inside FieldLabel to create selectable field groups. This works with RadioItem, Checkbox and Switch components.",
+    "id": "2075:1375",
+    "preview": "2463:17203"
+   },
+   {
+    "kind": "example",
+    "heading": "Field Group",
+    "desc": "Stack Field components with FieldGroup. Add FieldSeparator to divide them.",
+    "id": "2075:1382",
+    "preview": "2463:17204"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2075:1389",
+    "preview": "2463:17205"
+   },
+   {
+    "kind": "example",
+    "heading": "Responsive Layout",
+    "desc": "Vertical fields: Default orientation stacks label, control, and helper text—ideal for mobile-first layouts.\nHorizontal fields: Set orientation=\"horizontal\" on Field to align the label and control side-by-side. Pair with FieldContent to keep descriptions aligned.\nResponsive fields: Set orientation=\"responsive\" for automatic column layouts inside container-aware parents. Apply @container/field-group classes on FieldGroup to switch orientations at specific breakpoints.",
+    "id": "2082:491",
+    "preview": "2463:17206"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Hover Card",
+  "id": "73:231",
+  "title": "Hover Card",
+  "desc": "For sighted users to preview content available behind a link.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Hover Card LTR RTL Hover card title Hover card description Metadata Hover card title Hover card description Metadata",
+    "id": "2156:386"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "",
+    "id": "2156:407",
+    "preview": "2463:17351"
+   },
+   {
+    "kind": "example",
+    "heading": "Sides",
+    "desc": "",
+    "id": "2156:426",
+    "preview": "2463:17352"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2156:493",
+    "preview": "2463:17353"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2156:1226",
+    "name": "HoverCard",
+    "page": "Hover Card",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Metadata",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "HoverCardDescription",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "HoverCardTitle",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Input",
+  "id": "73:1977",
+  "title": "Input",
+  "desc": "A text input component for forms and user data entry with built-in styling and accessibility features.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "FieldLabel Default Destructive Disabled LTR RTL Field label * Action Field label * Action Field label * Action * Action Field label * Action Field label * Action Field label Field Description LTR RTL Field description Field description Input Default Focus/Active Destructive Disabled LTR Placeholder Active RTL Placeholder Active Input group addon Input group control Input group addon Input group control Input group control Input group addon Input group control Input group addon Input group addon Input group control Input group addon Input group control Input group control Input group addon Input group control Input group addon Input group addon Input group control Input group addon Input group control Input group control Input group addon Input group control Input group addon Input group addon Input group control Input group addon Input group control Input group control Input group addon Input group control Input group addon Input group addon Input group control Input group addon Input group control Input group control Input group addon Input group control Input group addon Input group addon Input group control Input group addon Input group control Input group control Input group addon Input group control Input group addon Input group addon Input group control Input group addon Input group control Input group control Input group addon Input group control Input group addon Input group addon Input group control Input group addon Input group control Input group control Input group addon Input group control Input group addon",
+    "id": "1926:2115"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "Set the orientation prop to change the button group layout.",
+    "id": "1926:3366",
+    "preview": "2463:17671"
+   },
+   {
+    "kind": "example",
+    "heading": "Field",
+    "desc": "Use Field, FieldLabel, and FieldDescription to create an input with a label and description.",
+    "id": "1926:3375",
+    "preview": "2463:17683"
+   },
+   {
+    "kind": "example",
+    "heading": "Field Group",
+    "desc": "Use FieldGroup to show multiple Field blocks and to build forms.",
+    "id": "1928:4153",
+    "preview": "2463:17684"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Use the disabled prop to disable the input. To style the disabled state, add the data-disabled attribute to the Field component.",
+    "id": "1929:4278",
+    "preview": "2463:17704"
+   },
+   {
+    "kind": "example",
+    "heading": "Invalid",
+    "desc": "Use the aria-invalid prop to mark the input as invalid. To style the invalid state, add the data-invalid attribute to the Field component.",
+    "id": "1929:4338",
+    "preview": "2463:17724"
+   },
+   {
+    "kind": "example",
+    "heading": "File",
+    "desc": "Use the type=\"file\" prop to create a file input.",
+    "id": "1929:4367",
+    "preview": "2463:17735"
+   },
+   {
+    "kind": "example",
+    "heading": "Inline",
+    "desc": "Use Field with orientation=\"horizontal\" to create an inline input. Pair with Button to create a search input with a button.",
+    "id": "1929:4403",
+    "preview": "2463:17743"
+   },
+   {
+    "kind": "example",
+    "heading": "Grid",
+    "desc": "Use a grid layout to place multiple inputs side by side.",
+    "id": "1929:4429",
+    "preview": "2463:17744"
+   },
+   {
+    "kind": "example",
+    "heading": "Required",
+    "desc": "Use the required attribute to indicate required inputs.",
+    "id": "1929:4474",
+    "preview": "2463:17755"
+   },
+   {
+    "kind": "example",
+    "heading": "Badge",
+    "desc": "Use Badge in the label to highlight a recommended field.",
+    "id": "1929:4495",
+    "preview": "2463:17763"
+   },
+   {
+    "kind": "example",
+    "heading": "Input Group",
+    "desc": "To add icons, text, or buttons inside an input, use the InputGroup component. See the Input Group component for more examples.",
+    "id": "1929:4518",
+    "preview": "2463:17832"
+   },
+   {
+    "kind": "example",
+    "heading": "Button Group",
+    "desc": "To add buttons to an input, use the ButtonGroup component. See the Button Group component for more examples.",
+    "id": "1929:4540",
+    "preview": "2463:17841"
+   },
+   {
+    "kind": "example",
+    "heading": "Form",
+    "desc": "A full form example with multiple inputs, a select, and a button.",
+    "id": "1929:4586",
+    "preview": "2463:17842"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1930:563",
+    "preview": "2463:17856"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1928:3990",
+    "name": "Input",
+    "page": "Input",
+    "parent": "Wrapper",
+    "variants": 32,
+    "axes": {
+     "State": [
+      "Default",
+      "Destructive",
+      "Disabled",
+      "Focus/Active"
+     ],
+     "Text": [
+      "Placeholder",
+      "Active"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ],
+     "Roudness": [
+      "Default",
+      "Rounded"
+     ]
+    },
+    "props": [
+     {
+      "name": "Input group addon",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Input group control",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Right icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Placeholder",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Left icon",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "1928:3999",
+    "name": "FieldLabel",
+    "page": "Input",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "State": [
+      "Default",
+      "Destructive",
+      "Disabled"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Asterisk",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Badge",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Action",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "1930:445",
+    "name": "FieldDescription",
+    "page": "Input",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Alignment": [
+      "Left",
+      "Right"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Input Group",
+  "id": "1188:5363",
+  "title": "Input Group",
+  "desc": "Display additional information or actions to an input or textarea.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Input Group Addon LTR RTL Input group addon Input group addon Input Group Control LTR RTL Input group control Input group control Input Group Default Focus Destructive Disabled LTR RTL",
+    "id": "1973:1401"
+   },
+   {
+    "kind": "example",
+    "heading": "inline-start",
+    "desc": "Use align=\"inline-start\" to position the addon at the start of the input. This is the default.",
+    "id": "1973:1618",
+    "preview": "2463:18646"
+   },
+   {
+    "kind": "example",
+    "heading": "inline-end",
+    "desc": "Use align=\"inline-end\" to position the addon at the end of the input.",
+    "id": "1973:1623",
+    "preview": "2463:18726"
+   },
+   {
+    "kind": "example",
+    "heading": "block-start",
+    "desc": "Use align=\"block-start\" to position the addon above the input.",
+    "id": "1979:4198",
+    "preview": "2463:18744"
+   },
+   {
+    "kind": "example",
+    "heading": "block-end",
+    "desc": "Use align=\"block-end\" to position the addon below the input.",
+    "id": "2160:1929",
+    "preview": "2463:18762"
+   },
+   {
+    "kind": "example",
+    "heading": "Icon",
+    "desc": "",
+    "id": "2160:2012",
+    "preview": "2463:19035"
+   },
+   {
+    "kind": "example",
+    "heading": "Text",
+    "desc": "",
+    "id": "2160:3196",
+    "preview": "2463:19227"
+   },
+   {
+    "kind": "example",
+    "heading": "Button",
+    "desc": "",
+    "id": "2160:3306",
+    "preview": "2463:19405"
+   },
+   {
+    "kind": "example",
+    "heading": "KBD",
+    "desc": "",
+    "id": "2160:3487",
+    "preview": "2463:19465"
+   },
+   {
+    "kind": "example",
+    "heading": "Dropdown",
+    "desc": "",
+    "id": "2160:3589",
+    "preview": "2463:19599"
+   },
+   {
+    "kind": "example",
+    "heading": "Spinner",
+    "desc": "",
+    "id": "2160:4261",
+    "preview": "2463:19851"
+   },
+   {
+    "kind": "example",
+    "heading": "Textarea",
+    "desc": "",
+    "id": "2160:4397",
+    "preview": "2463:19905"
+   },
+   {
+    "kind": "example",
+    "heading": "Custom Input",
+    "desc": "Add the data-slot=\"input-group-control\" attribute to your custom input for automatic focus state handling.\n\nHere's an example of a custom resizable textarea from a third-party library.",
+    "id": "2160:4432",
+    "preview": "2463:19934"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2160:4596",
+    "preview": "2463:20152"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2159:1928",
+    "name": "InputGroupAddon",
+    "page": "Input Group",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Left icon ",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Left icon ",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right icon ",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right icon ",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Text",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Left Button",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Left Kbd",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right Button",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right Kbd",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Combobox Chip",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2159:2541",
+    "name": "InputGroup",
+    "page": "Input Group",
+    "parent": "Wrapper",
+    "variants": 16,
+    "axes": {
+     "State": [
+      "Default",
+      "Focus",
+      "Destructive",
+      "Disabled"
+     ],
+     "Roudness": [
+      "Default",
+      "Rounded"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Left InputGroupAddon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right InputGroupAddon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "InputGroupControl",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2261:2396",
+    "name": "InputGroupControl",
+    "page": "Input Group",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Text",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Input OPT",
+  "id": "101:698",
+  "title": "Input OPT",
+  "desc": "Accessible one-time password component with copy paste functionality.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Input OPT",
+     "Default",
+     "Focus",
+     "Destructive",
+     "Disabled",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "id": "2160:7681"
+   },
+   {
+    "kind": "example",
+    "heading": "Separator",
+    "desc": "Use the disabled prop to disable the input.",
+    "id": "2160:7741",
+    "preview": "2463:20328"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Use FieldContent and FieldDescription for helper text.",
+    "id": "2160:7748",
+    "preview": "2463:20329"
+   },
+   {
+    "kind": "example",
+    "heading": "Controlled",
+    "desc": "Use the value and onChange props to control the input value.",
+    "id": "2160:7753",
+    "preview": "2463:20330"
+   },
+   {
+    "kind": "example",
+    "heading": "Invalid",
+    "desc": "Use aria-invalid on the slots to show an error state.",
+    "id": "2160:7758",
+    "preview": "2463:20331"
+   },
+   {
+    "kind": "example",
+    "heading": "Four Digits",
+    "desc": "A common pattern for PIN codes. This uses the pattern={REGEXP_ONLY_DIGITS} prop.",
+    "id": "2161:1819",
+    "preview": "2463:20332"
+   },
+   {
+    "kind": "example",
+    "heading": "Alphanumeric",
+    "desc": "Use REGEXP_ONLY_DIGITS_AND_CHARS to accept both letters and numbers.",
+    "id": "2161:1874",
+    "preview": "2463:20333"
+   },
+   {
+    "kind": "example",
+    "heading": "Form",
+    "desc": "",
+    "id": "2161:2089",
+    "preview": "2463:20356"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2160:7799",
+    "preview": "2463:20365"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2160:8026",
+    "name": "InputOPT",
+    "page": "Input OPT",
+    "parent": "Wrapper",
+    "variants": 12,
+    "axes": {
+     "Position": [
+      "Left",
+      "Middle",
+      "Right"
+     ],
+     "State": [
+      "Default",
+      "Disabled",
+      "Focus",
+      "Destructive"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Item",
+  "id": "1196:923",
+  "title": "Item",
+  "desc": "A versatile component that you can use to display any content.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Item Default Default Hover Default Hover Outline Default Hover Default Hover Muted Default Hover Default Hover LTR RTL Item title Item description Item description Item description Item title Item description Item description Item title Item description Item title Item description Item description Item title Item description Item description Item description Item title Item description Item title Item description Item description Item description Item title Item description Item title Item description Item description Item description Item title Item description Item title Item description Item description Item description Item title Item description Item title Item description Item description Item description Item title Item description Item title Item description Item description Item description Item title Item description Item title Item description Item description Item description Item title Item description Item title Item description Item description Item description Item title Item description Item title Item description Item description Item description Item title Item description Item title Item description Item description Item description Item title Item description Item Header v0-1.5-sm Everyday tasks and UI generation. Item description",
+    "id": "2266:3056"
+   },
+   {
+    "kind": "example",
+    "heading": "Variant",
+    "desc": "Use the variant prop to change the visual style of the item.",
+    "id": "2118:9118",
+    "preview": "2463:20758"
+   },
+   {
+    "kind": "example",
+    "heading": "Size",
+    "desc": "Use the size prop to change the size of the item. Available sizes are default, sm, and xs.",
+    "id": "2118:9007",
+    "preview": "2463:20813"
+   },
+   {
+    "kind": "example",
+    "heading": "Icon",
+    "desc": "Use ItemMedia with variant=\"icon\" to display an icon.",
+    "id": "2118:10206",
+    "preview": "2463:20822"
+   },
+   {
+    "kind": "example",
+    "heading": "Avatar",
+    "desc": "You can use ItemMedia with variant=\"avatar\" to display an avatar.",
+    "id": "2118:10509",
+    "preview": "2463:20837"
+   },
+   {
+    "kind": "example",
+    "heading": "Image",
+    "desc": "Use ItemMedia with variant=\"image\" to display an image.",
+    "id": "2118:11707",
+    "preview": "2463:20859"
+   },
+   {
+    "kind": "example",
+    "heading": "Group",
+    "desc": "Use ItemGroup to group related items together.",
+    "id": "2118:11788",
+    "preview": "2463:20869"
+   },
+   {
+    "kind": "example",
+    "heading": "Header",
+    "desc": "Use ItemHeader to add a header above the item content.",
+    "id": "2118:12036",
+    "preview": "2463:20928"
+   },
+   {
+    "kind": "example",
+    "heading": "Link",
+    "desc": "Use the asChild prop to render the item as a link. The hover and focus states will be applied to the anchor element.",
+    "id": "2118:11878",
+    "preview": "2463:20944"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2118:8884",
+    "name": "Item",
+    "page": "Item",
+    "parent": "Wrapper",
+    "variants": 24,
+    "axes": {
+     "Type": [
+      "Outline",
+      "Default",
+      "Muted"
+     ],
+     "State": [
+      "Default",
+      "Hover"
+     ],
+     "Size": [
+      "Default",
+      "Extra small"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Avatar",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Image",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Left icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Button",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Item description ",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Item description ",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": [
+   {
+    "id": "2118:12022",
+    "name": "ItemHeader",
+    "props": []
+   }
+  ]
+ },
+ {
+  "page": "Kbd",
+  "id": "1196:1097",
+  "title": "KBD",
+  "desc": "Used to display textual user input from keyboard.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "KBD",
+     "⇧"
+    ],
+    "id": "1986:1383"
+   },
+   {
+    "kind": "example",
+    "heading": "Group",
+    "desc": "Use the KbdGroup component to group keyboard keys together.",
+    "id": "1986:1419",
+    "preview": "2463:21049"
+   },
+   {
+    "kind": "example",
+    "heading": "Button",
+    "desc": "Use the Kbd component inside a Button component to display a keyboard key inside a button.",
+    "id": "1986:1451",
+    "preview": "2463:21052"
+   },
+   {
+    "kind": "example",
+    "heading": "Tooltip",
+    "desc": "You can use the Kbd component inside a Tooltip component to display a tooltip with a keyboard key.",
+    "id": "2103:125",
+    "preview": "2463:21057"
+   },
+   {
+    "kind": "example",
+    "heading": "Input Group",
+    "desc": "You can use the Kbd component inside a InputGroupAddon component to display a keyboard key inside an input group.",
+    "id": "2103:130",
+    "preview": "2463:21115"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1986:1472",
+    "preview": "2463:21116"
+   }
+  ],
+  "sets": [],
+  "singles": [
+   {
+    "id": "1986:1863",
+    "name": "Kbd",
+    "props": []
+   }
+  ]
+ },
+ {
+  "page": "Label",
+  "id": "73:1978",
+  "title": "Label",
+  "desc": "Renders an accessible label associated with controls.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Label in Field",
+    "desc": "For form fields, use the Field component which includes built-in FieldLabel, FieldDescription, and FieldError components.\n",
+    "id": "2084:964",
+    "preview": "2463:21259"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2084:988",
+    "preview": "2463:21268"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Marker",
+  "id": "2360:4844",
+  "title": "Marker",
+  "desc": "Displays an inline status, system note, bordered row, or labeled separator in a conversation.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Marker",
+     "Marker content"
+    ],
+    "id": "2388:3027"
+   },
+   {
+    "kind": "example",
+    "heading": "Variants",
+    "desc": "Use variant to switch between an inline marker, bordered row, and labeled separator.",
+    "id": "2388:2630",
+    "preview": "2463:21491"
+   },
+   {
+    "kind": "example",
+    "heading": "Status",
+    "desc": "Set role=\"status\" and include a Spinner for streaming or in-progress markers so updates are announced.",
+    "id": "2388:3375",
+    "preview": "2463:21496"
+   },
+   {
+    "kind": "example",
+    "heading": "Shimmer",
+    "desc": "Add the shimmer utility class to MarkerContent for an animated streaming-text effect. The utility ships with the shadcn package — see the shimmer docs for installation.",
+    "id": "2388:3424",
+    "preview": "2463:21505"
+   },
+   {
+    "kind": "example",
+    "heading": "Separator",
+    "desc": "Use the separator variant for labeled dividers, such as dates or section breaks, in a conversation.",
+    "id": "2388:3452",
+    "preview": "2463:21518"
+   },
+   {
+    "kind": "example",
+    "heading": "Border",
+    "desc": "Use the border variant for status rows that should keep the default marker alignment while separating the next row.",
+    "id": "2390:3504",
+    "preview": "2463:21525"
+   },
+   {
+    "kind": "example",
+    "heading": "With Icon",
+    "desc": "Use MarkerIcon to render an icon alongside the content. Use flex-col to stack the icon above the content.",
+    "id": "2393:608",
+    "preview": "2463:21532"
+   },
+   {
+    "kind": "example",
+    "heading": "Links and Buttons",
+    "desc": "Turn a marker into a link or button with the asChild prop on Marker.",
+    "id": "2393:650",
+    "preview": "2463:21537"
+   }
+  ],
+  "sets": [],
+  "singles": [
+   {
+    "id": "2388:3047",
+    "name": "Marker",
+    "props": [
+     "Border:BOOL",
+     "Divider:BOOL",
+     "Marker Icon Horizontal:BOOL",
+     "Marker Icon Vertical:BOOL"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "Menubar",
+  "id": "73:1979",
+  "title": "Menubar",
+  "desc": "A visually persistent menu common in desktop applications that provides quick access to a consistent set of commands.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Menubar Item",
+     "Default",
+     "Hover",
+     "Disabled",
+     "LTR",
+     "RTL",
+     "Menubar Item",
+     "⌘+T",
+     "Menubar Item",
+     "⌘+T",
+     "Menubar Item",
+     "⌘+T",
+     "⌘+T",
+     "Menubar Item",
+     "⌘+T",
+     "Menubar Item",
+     "⌘+T",
+     "Menubar Item",
+     "Menubar Group"
+    ],
+    "id": "2162:779"
+   },
+   {
+    "kind": "example",
+    "heading": "Checkbox",
+    "desc": "Use MenubarCheckboxItem for toggleable options.",
+    "id": "2162:836",
+    "preview": "2463:21827"
+   },
+   {
+    "kind": "example",
+    "heading": "Radio",
+    "desc": "Use MenubarRadioGroup and MenubarRadioItem for single-select options.",
+    "id": "2162:850",
+    "preview": "2463:21828"
+   },
+   {
+    "kind": "example",
+    "heading": "Submenu",
+    "desc": "Use MenubarSub, MenubarSubTrigger, and MenubarSubContent for nested menus.",
+    "id": "2162:864",
+    "preview": "2463:21829"
+   },
+   {
+    "kind": "example",
+    "heading": "With Icons",
+    "desc": "",
+    "id": "2162:876",
+    "preview": "2463:21830"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2162:969",
+    "preview": "2463:21831"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2162:786",
+    "name": "MenubarItem",
+    "page": "Menubar",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover",
+      "Disabled"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Left icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Shortcut",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2162:829",
+    "name": "MenubarGroup",
+    "page": "Menubar",
+    "parent": "Component elements",
+    "variants": 1,
+    "axes": {
+     "Type": [
+      "Default"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Message",
+  "id": "2360:5131",
+  "title": "Message",
+  "desc": "Displays a message in a conversation, with optional avatar, header, footer, and alignment.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Message header",
+     "Message header",
+     "Message footer",
+     "Message footer"
+    ],
+    "id": "2394:1598"
+   },
+   {
+    "kind": "example",
+    "heading": "Avatar",
+    "desc": "Use MessageAvatar to render an avatar next to the message. Set align=\"end\" on the message to align the avatar to the end of the message.",
+    "id": "2393:715"
+   },
+   {
+    "kind": "example",
+    "heading": "Group",
+    "desc": "Use MessageGroup to stack consecutive messages from the same sender. Render an empty MessageAvatar on the earlier messages to keep them aligned with the avatar on the last one.",
+    "id": "2393:726"
+   },
+   {
+    "kind": "example",
+    "heading": "Header and Footer",
+    "desc": "Use MessageHeader for a sender name and MessageFooter for metadata such as a delivery or read status.",
+    "id": "2393:733"
+   },
+   {
+    "kind": "example",
+    "heading": "Actions",
+    "desc": "Place message-level actions in MessageFooter, such as copy, retry, or feedback buttons.",
+    "id": "2394:1679"
+   },
+   {
+    "kind": "example",
+    "heading": "Attachment",
+    "desc": "",
+    "id": "2394:2086"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2394:2053",
+    "name": "Message footer",
+    "page": "Message",
+    "parent": "Component elements",
+    "variants": 2,
+    "axes": {
+     "Type": [
+      "Text",
+      "Actions"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": [
+   {
+    "id": "2394:1608",
+    "name": "Message header",
+    "props": []
+   }
+  ]
+ },
+ {
+  "page": "Message Scroller",
+  "id": "2360:5132",
+  "title": "Message Scroller",
+  "desc": "A chat scroll container that anchors turns, opens saved transcripts, follows streamed responses, loads history without jumping, and jumps to any message.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Anchoring Turns",
+    "desc": "A turn is the part of the conversation that starts a new exchange. In a simple AI chat, that is usually the user's message and the assistant reply that follows.\n\nAn anchor is the row the viewport should treat as the start of that turn. Mark that row with scrollAnchor. When a new anchor is appended, the viewport moves it near the top and keeps a peek of the previous item above it, so the new turn does not feel detached from its context.\n\nScroll anchors are not tied to message role. You can turn any row into an anchor: a user message, a system marker, a handoff event, or anything else that starts a meaningful turn. MessageScroller only needs to know which row should anchor the viewport.\n\nIn the following example, the user's message is anchored. When you send a new message, the viewport anchors it near the top and appends the assistant reply below it. Toggle the anchor to the assistant's message to see the difference.",
+    "id": "2395:2364",
+    "preview": "2463:22552"
+   },
+   {
+    "kind": "example",
+    "heading": "Group Chat",
+    "desc": "In a group chat, the turn boundary is more specific than \"the user message\". It is often the message that asks the model to respond, or a marker like \"Marcus joined the chat\". Typing indicators and history controls usually should not anchor.\n\nBecause anchoring is role-independent, you can anchor a marker just as easily as a message.",
+    "id": "2395:2373",
+    "preview": "2463:22553"
+   },
+   {
+    "kind": "example",
+    "heading": "Keeping Context Visible",
+    "desc": "When a new turn starts, it should still feel like part of the same continuous thread. scrollPreviousItemPeek keeps a slice of the previous item visible above the anchor, so the reader keeps their context instead of feeling like the conversation restarted on a blank page.\n\nAdjust the peek amount in the example below to see how it affects the conversation.",
+    "id": "2395:6263",
+    "preview": "2463:22554"
+   },
+   {
+    "kind": "example",
+    "heading": "Following the Live Edge",
+    "desc": "When the reader is at the live edge, either because they stayed there or returned there, autoScroll keeps streamed replies in view as they grow. Scrolling away from the live edge releases the view, whether by wheel, touch, keyboard scroll keys, or dragging the scrollbar. An explicit message jump releases it too. New chunks can then arrive without moving the reader.",
+    "id": "2395:6379",
+    "preview": "2463:22555"
+   },
+   {
+    "kind": "example",
+    "heading": "Opening Saved Threads",
+    "desc": "It can seem reasonable to reopen a saved thread at the absolute end of the transcript, but that often drops the reader into the conversation without enough context. A better default is \"last-anchor\": show the last meaningful turn, like the user's latest message, with the reply below it.\n\nThat gives the reader an immediate place in the thread. They can see what they asked, where the answer starts, and continue from there without reconstructing the conversation from the bottom edge.",
+    "id": "2395:6452",
+    "preview": "2463:22558"
+   },
+   {
+    "kind": "example",
+    "heading": "Loading Earlier Messages",
+    "desc": "Loading earlier messages should not move the conversation the reader is already looking at. When older rows are prepended above the current transcript, MessageScrollerViewport preserves the visible row so the reader stays in the same place while history loads above them.\n\nThis is enabled by default through preserveScrollOnPrepend.",
+    "id": "2395:6600",
+    "preview": "2463:22559"
+   },
+   {
+    "kind": "example",
+    "heading": "Animating New Messages",
+    "desc": "MessageScrollerItem can be animated directly. Create a motion version of the item, keep messageId and scrollAnchor on it, and use transform and opacity for the entrance.\n\nA common chat pattern is to animate the user's message when it is sent, then let the assistant reply stream into a regular row below it. Start the user row below its final position so it feels like it rises from the live edge of the viewport.",
+    "id": "2395:6776",
+    "preview": "2463:22560"
+   },
+   {
+    "kind": "example",
+    "heading": "Jumping to Messages",
+    "desc": "Search results, permalinks, outline items, and toolbar buttons often need to drive the transcript from outside the message list. Use useMessageScroller for those controls. Because the hooks read from MessageScrollerProvider, they work in any component inside the provider, including controls rendered outside the MessageScroller frame.",
+    "id": "2395:6910",
+    "preview": "2463:22568"
+   },
+   {
+    "kind": "example",
+    "heading": "Tracking the Reader's Position",
+    "desc": "Use useMessageScrollerVisibility to track the reader's position in the conversation. A common example is a table-of-contents or a jump menu that highlights the current anchored turn.",
+    "id": "2395:7105",
+    "preview": "2463:22569"
+   },
+   {
+    "kind": "example",
+    "heading": "Reading Scroll State",
+    "desc": "Use useMessageScrollerScrollable when you need scroll state in JavaScript, such as a status indicator or a custom \"jump to latest\" control. It reports which edges the viewport can still scroll toward; \"at the start/end\" is the negation (!start / !end), and \"scrollable at all\" is start || end. For styling the scroller itself, prefer the data-scrollable attribute.",
+    "id": "2395:7275",
+    "preview": "2463:22579"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Native Select",
+  "id": "1254:65",
+  "title": "Native Select",
+  "desc": "A styled native HTML select element with consistent design system integration.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Native Select",
+     "Default",
+     "Focus",
+     "Destructive",
+     "Disabled",
+     "LTR",
+     "RTL",
+     "Native Select",
+     "Native Select",
+     "Native Select",
+     "Native Select",
+     "Native Select",
+     "Native Select",
+     "Native Select",
+     "Native Select",
+     "Native Select Label",
+     "LTR",
+     "RTL",
+     "Native Select label",
+     "Native Select label",
+     "Native Select Option",
+     "LTR",
+     "RTL",
+     "Native select option",
+     "Native select option"
+    ],
+    "id": "2170:2833"
+   },
+   {
+    "kind": "example",
+    "heading": "Groups",
+    "desc": "Use NativeSelectOptGroup to organize options into categories.",
+    "id": "2170:2968",
+    "preview": "2463:22580"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Add the disabled prop to the NativeSelect component to disable the select.",
+    "id": "2170:2983",
+    "preview": "2463:22581"
+   },
+   {
+    "kind": "example",
+    "heading": "Invalid",
+    "desc": "Use aria-invalid to show validation errors and the data-invalid attribute to the Field component for styling.",
+    "id": "2170:2990",
+    "preview": "2463:22582"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2170:3010",
+    "preview": "2463:22583"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2171:3408",
+    "name": "NativeSelectLabel",
+    "page": "Native Select",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Text alignment": [
+      "Left",
+      "Right"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2172:728",
+    "name": "NativeSelectOption",
+    "page": "Native Select",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Text alignment": [
+      "Left",
+      "Right"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2172:937",
+    "name": "NativeSelect",
+    "page": "Native Select",
+    "parent": "Wrapper",
+    "variants": 8,
+    "axes": {
+     "State": [
+      "Default",
+      "Focus",
+      "Disabled",
+      "Destructive"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Navigation Menu",
+  "id": "73:1980",
+  "title": "Navigation Menu",
+  "desc": "A collection of links for navigating websites.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Navigation Menu",
+     "Default",
+     "Focus",
+     "LTR",
+     "RTL",
+     "Menu item trigger",
+     "Menu item content",
+     "Menu item trigger",
+     "Menu item content",
+     "Menu item trigger",
+     "Menu item content",
+     "Menu item trigger",
+     "Menu item content"
+    ],
+    "id": "2269:454"
+   },
+   {
+    "kind": "example",
+    "heading": "Examples",
+    "desc": "",
+    "id": "2111:7155",
+    "preview": "2463:22686"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2111:6719",
+    "preview": "2463:22694"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2111:6527",
+    "name": "NavigationMenuItem",
+    "page": "Navigation Menu",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Item content",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Pagination",
+  "id": "73:1981",
+  "title": "Pagination",
+  "desc": "Pagination with page navigation, next and previous links.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Simple",
+    "desc": "A simple pagination with only page numbers.",
+    "id": "2073:1631",
+    "preview": "2463:22811"
+   },
+   {
+    "kind": "example",
+    "heading": "Icons Only",
+    "desc": "Use just the previous and next buttons without page numbers. This is useful for data tables with a rows per page selector.",
+    "id": "2073:1645",
+    "preview": "2463:22812"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2073:1657",
+    "preview": "2463:22822"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Popover",
+  "id": "73:1982",
+  "title": "Popover",
+  "desc": "Displays rich content in a portal, triggered by a button.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Popover Header",
+     "LTR",
+     "RTL",
+     "Dimensions",
+     "Set the dimensions for the layer.",
+     "Dimensions",
+     "Set the dimensions for the layer."
+    ],
+    "id": "2269:815"
+   },
+   {
+    "kind": "example",
+    "heading": "Basic",
+    "desc": "A simple popover with a header, title, and description.",
+    "id": "2075:284",
+    "preview": "2463:22960"
+   },
+   {
+    "kind": "example",
+    "heading": "Align",
+    "desc": "Use the align prop on PopoverContent to control the horizontal alignment.",
+    "id": "2075:298",
+    "preview": "2463:22961"
+   },
+   {
+    "kind": "example",
+    "heading": "With Form",
+    "desc": "A popover with form fields inside.",
+    "id": "2174:1085",
+    "preview": "2463:22966"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2075:310",
+    "preview": "2463:22967"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2174:552",
+    "name": "PopoverHeader",
+    "page": "Popover",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Popover Header",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Popover Description",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Progress",
+  "id": "73:1983",
+  "title": "Progress",
+  "desc": "Displays an indicator showing the completion progress of a task, typically displayed as a progress bar.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Label",
+    "desc": "Use a Field component to add a label to the progress bar.",
+    "id": "2066:2355",
+    "preview": "2463:23028"
+   },
+   {
+    "kind": "example",
+    "heading": "Controlled",
+    "desc": "A progress bar that can be controlled by a slider.",
+    "id": "2066:2367",
+    "preview": "2463:23029"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2066:2409",
+    "preview": "2463:23030"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Questionnaire",
+  "id": "2484:76",
+  "title": "Questionnaire",
+  "desc": "A multi-step questionnaire with single-choice, multiple-choice, freeform, and skippable questions.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Questionnaire choice Default Hover Checked LTR RTL Questionnaire choice label Questionnaire choice label A A Questionnaire choice label Questionnaire choice label Questionnaire choice label Questionnaire choice label A A Questionnaire choice label Questionnaire choice label Questionnaire choice label Questionnaire choice label A A Questionnaire choice label Questionnaire choice label",
+    "id": "2484:855"
+   },
+   {
+    "kind": "example",
+    "heading": "Multiple Selection",
+    "desc": "Use multiple for an item that accepts more than one fixed answer.",
+    "id": "2484:87",
+    "preview": "2484:106"
+   },
+   {
+    "kind": "example",
+    "heading": "Freeform Answer",
+    "desc": "Compose QuestionnaireInput with fixed choices when the user can provide another answer.",
+    "id": "2484:115",
+    "preview": "2491:11599"
+   },
+   {
+    "kind": "example",
+    "heading": "Explicit Skip",
+    "desc": "Add QuestionnaireSkip when an optional item may be intentionally left unanswered.",
+    "id": "2491:11651",
+    "preview": "2491:11655"
+   },
+   {
+    "kind": "example",
+    "heading": "Shortcuts",
+    "desc": "Assign a letter or number key to each answer with shortcuts.",
+    "id": "2491:11722",
+    "preview": "2491:11726"
+   },
+   {
+    "kind": "example",
+    "heading": "Custom Validation",
+    "desc": "Combine controlled navigation with an external schema such as Zod to return to an invalid item and present its error.",
+    "id": "2492:11982",
+    "preview": "2492:11986"
+   },
+   {
+    "kind": "example",
+    "heading": "Controlled",
+    "desc": "Control the active item from host state, such as returning to an invalid step.",
+    "id": "2492:12133",
+    "preview": "2492:12137"
+   },
+   {
+    "kind": "example",
+    "heading": "Resume",
+    "desc": "Restore a saved active item and default answers, then reset changes back to that saved state.",
+    "id": "2492:12220",
+    "preview": "2492:12224"
+   },
+   {
+    "kind": "example",
+    "heading": "Conditional Items",
+    "desc": "Disable items that do not apply to the user's earlier answers.",
+    "id": "2492:12310",
+    "preview": "2492:12314"
+   },
+   {
+    "kind": "example",
+    "heading": "Navigation State",
+    "desc": "Read item status to opt into disabled navigation and custom action styling.",
+    "id": "2492:12358",
+    "preview": "2492:12362"
+   },
+   {
+    "kind": "example",
+    "heading": "Custom Progress",
+    "desc": "Use the Progress render state to build a custom progress indicator.",
+    "id": "2492:12421",
+    "preview": "2492:12425"
+   },
+   {
+    "kind": "example",
+    "heading": "Animated Items",
+    "desc": "Animate the active item while keeping progress and navigation stationary.",
+    "id": "2492:12491",
+    "preview": "2492:12495"
+   },
+   {
+    "kind": "example",
+    "heading": "Card",
+    "desc": "Compose Questionnaire with Card slots while keeping the question title and description semantic.",
+    "id": "2492:12542",
+    "preview": "2492:12546"
+   },
+   {
+    "kind": "example",
+    "heading": "Dialog",
+    "desc": "Compose Questionnaire inside a Dialog while keeping cancellation and dismissal host-owned.",
+    "id": "2492:12593",
+    "preview": "2492:12597"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2486:1542",
+    "name": "Questionnaire choice",
+    "page": "Questionnaire",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover",
+      "Data checked"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Data shortcut",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Choice description",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Choice label",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Radio Group",
+  "id": "73:1984",
+  "title": "Radio Group",
+  "desc": "A set of checkable buttons—known as radio buttons—where no more than one of the buttons can be checked at a time.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Radio",
+     "Unchecked",
+     "Checked",
+     "Default",
+     "Focus",
+     "Disabled",
+     "Error",
+     "Error dis.",
+     "Radio Group",
+     "Default",
+     "Invalid",
+     "Disabled",
+     "LTR",
+     "RTL",
+     "Field description",
+     "Field description",
+     "Field description",
+     "Field description",
+     "Field description",
+     "Field description"
+    ],
+    "id": "2063:237"
+   },
+   {
+    "kind": "example",
+    "heading": "Description",
+    "desc": "Radio group items with a description using the Field component.",
+    "id": "2063:309",
+    "preview": "2454:7240"
+   },
+   {
+    "kind": "example",
+    "heading": "Choice Card",
+    "desc": "Use FieldLabel to wrap the entire Field for a clickable card-style selection.",
+    "id": "2269:1406",
+    "preview": "2454:7241"
+   },
+   {
+    "kind": "example",
+    "heading": "Fieldset",
+    "desc": "Use FieldSet and FieldLegend to group radio items with a label and description.",
+    "id": "2063:316",
+    "preview": "2454:7242"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Use the disabled prop on RadioGroupItem to disable individual items.",
+    "id": "2063:321",
+    "preview": "2454:7287"
+   },
+   {
+    "kind": "example",
+    "heading": "Invalid",
+    "desc": "Use aria-invalid on RadioGroupItem and data-invalid on Field to show validation errors.",
+    "id": "2063:326",
+    "preview": "2454:7288"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2063:369",
+    "preview": "2454:7327"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2064:573",
+    "name": "Radio",
+    "page": "Radio Group",
+    "parent": "Wrapper",
+    "variants": 10,
+    "axes": {
+     "Interaction": [
+      "Default",
+      "Focus",
+      "Disabled",
+      "Error",
+      "Error disabled"
+     ],
+     "Data state": [
+      "Unchecked",
+      "Invalid-unchecked",
+      "Checked",
+      "Invalid-checked"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2066:286",
+    "name": "RadioGroup",
+    "page": "Radio Group",
+    "parent": "Wrapper",
+    "variants": 6,
+    "axes": {
+     "State": [
+      "Default",
+      "Disabled",
+      "Invalid"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Field description",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Left Radio",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right Radio",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Scroll-area",
+  "id": "73:1985",
+  "title": "Scroll-area",
+  "desc": "Augments native scroll functionality for custom, cross-browser styling.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Scroll-area",
+     "Vertical",
+     "Horizontal"
+    ],
+    "id": "2067:354"
+   },
+   {
+    "kind": "example",
+    "heading": "Horizontal",
+    "desc": "Use ScrollBar with orientation=\"horizontal\" for horizontal scrolling.",
+    "id": "2067:427",
+    "preview": "2463:23040"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2067:485",
+    "preview": "2463:23041"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2070:219",
+    "name": "Scrollbar",
+    "page": "Scroll-area",
+    "parent": "Wrapper",
+    "variants": 3,
+    "axes": {
+     "Orientation": [
+      "Vertical",
+      "Horizontal",
+      "Orientation3"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Select",
+  "id": "73:1986",
+  "title": "Select",
+  "desc": "Autocomplete input and command palette with a list of suggestions.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Align Item With Trigger",
+    "desc": "Use the position prop on SelectContent to control alignment. When position=\"item-aligned\" (default), the popup positions so the selected item appears over the trigger. When position=\"popper\", the popup aligns to the trigger edge.",
+    "id": "2058:1186",
+    "preview": "2463:23042"
+   },
+   {
+    "kind": "example",
+    "heading": "Groups",
+    "desc": "Use SelectGroup, SelectLabel, and SelectSeparator to organize items.",
+    "id": "2058:1195",
+    "preview": "2463:23161"
+   },
+   {
+    "kind": "example",
+    "heading": "Scrollable",
+    "desc": "A select with many items that scrolls.",
+    "id": "2058:1202",
+    "preview": "2463:23162"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "",
+    "id": "2058:1209",
+    "preview": "2463:23167"
+   },
+   {
+    "kind": "example",
+    "heading": "Invalid",
+    "desc": "Add the data-invalid attribute to the Field component and the aria-invalid attribute to the SelectTrigger component to show an error state.",
+    "id": "2058:1223",
+    "preview": "2463:23256"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2058:1257",
+    "preview": "2463:23257"
+   }
+  ],
+  "sets": [],
+  "singles": []
+ },
+ {
+  "page": "Seperator",
+  "id": "73:1987",
+  "title": "Separator",
+  "desc": "Visually or semantically separates content.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Separator Vertical Horizontal",
+    "id": "2056:1094"
+   },
+   {
+    "kind": "example",
+    "heading": "Vertical",
+    "desc": "Use orientation=\"vertical\" for a vertical separator.",
+    "id": "2056:1397",
+    "preview": "2463:23265"
+   },
+   {
+    "kind": "example",
+    "heading": "Menu",
+    "desc": "Vertical separators between menu items with descriptions.",
+    "id": "2056:1458",
+    "preview": "2463:23266"
+   },
+   {
+    "kind": "example",
+    "heading": "List",
+    "desc": "Horizontal separators between list items.",
+    "id": "2056:1506",
+    "preview": "2463:23267"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2057:132",
+    "preview": "2463:23268"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2056:1084",
+    "name": "Seperator",
+    "page": "Seperator",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Direction": [
+      "Vertical",
+      "Horizontal"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Sheet",
+  "id": "73:1988",
+  "title": "Sheet",
+  "desc": "Extends the Dialog component to display content that complements the main content of the screen.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Sheet Header LTR RTL Edit profile Make changes to your profile here. Click save when you're done. Edit profile Make changes to your profile here. Click save when you're done. Sheet Footer",
+    "id": "2052:230"
+   },
+   {
+    "kind": "example",
+    "heading": "Side",
+    "desc": "Use the side prop on SheetContent to set the edge of the screen where the sheet appears. Values are top, right, bottom, or left.",
+    "id": "2052:293",
+    "preview": "2463:23297"
+   },
+   {
+    "kind": "example",
+    "heading": "No Close Button",
+    "desc": "Use showCloseButton={false} on SheetContent to hide the close button.",
+    "id": "2056:572",
+    "preview": "2463:23300"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2056:603",
+    "preview": "2463:23301"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2055:1040",
+    "name": "SheetHeader",
+    "page": "Sheet",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": [
+   {
+    "id": "2055:1051",
+    "name": "SheetFooter",
+    "props": []
+   }
+  ]
+ },
+ {
+  "page": "Sidebar",
+  "id": "269:32",
+  "title": "Sidebar",
+  "desc": "A composable, themeable and customizable sidebar component.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Leading Visual Icon Avatar Sidebar Header Default Hover Collapsed Expanded Acme Inc Enterprise Acme Inc Enterprise Menu Button Default Hover Focus Disabled Collapsed Expanded Playground Playground Playground Playground Sidebar Group Label Default Focus Platform Platform Sidebar Menu Sub Button Default Hover Focus Disabled History History History History",
+    "id": "2020:385"
+   },
+   {
+    "kind": "example",
+    "heading": "Sidebar",
+    "desc": "",
+    "id": "2020:391",
+    "preview": "2463:23308"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2018:365",
+    "name": "SidebarHeader",
+    "page": "Sidebar",
+    "parent": "Wrapper",
+    "variants": 3,
+    "axes": {
+     "Collapsed": [
+      "True",
+      "False"
+     ],
+     "State": [
+      "Default",
+      "Hover"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Subtext",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2022:205",
+    "name": "LeadingVisual",
+    "page": "Sidebar",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Type": [
+      "Icon",
+      "Avatar"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2023:271",
+    "name": "MenuButton",
+    "page": "Sidebar",
+    "parent": "Wrapper",
+    "variants": 8,
+    "axes": {
+     "Menu button": [
+      "True",
+      "False"
+     ],
+     "State": [
+      "Default",
+      "Hover",
+      "Focus",
+      "Disabled"
+     ]
+    },
+    "props": [
+     {
+      "name": "Right Trigger Icon ",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Menu Icon",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Badge",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Checkbox",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Left Trigger Icon",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2026:283",
+    "name": "SidebarGroupLabel",
+    "page": "Sidebar",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "State": [
+      "Default",
+      "Focus"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2026:300",
+    "name": "SidebarMenuSubButton",
+    "page": "Sidebar",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover",
+      "Focus",
+      "Disabled"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Skeleton",
+  "id": "73:1989",
+  "title": "Skeleton",
+  "desc": "Use to show a placeholder while content is loading.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Skeleton Avatar Text Card",
+    "id": "2015:955"
+   },
+   {
+    "kind": "example",
+    "heading": "Avatar",
+    "desc": "",
+    "id": "2015:966",
+    "preview": "2463:23316"
+   },
+   {
+    "kind": "example",
+    "heading": "Card",
+    "desc": "",
+    "id": "2015:978",
+    "preview": "2463:23317"
+   },
+   {
+    "kind": "example",
+    "heading": "Text",
+    "desc": "",
+    "id": "2015:1221",
+    "preview": "2463:23318"
+   },
+   {
+    "kind": "example",
+    "heading": "Form",
+    "desc": "",
+    "id": "2015:1232",
+    "preview": "2463:23319"
+   },
+   {
+    "kind": "example",
+    "heading": "Table",
+    "desc": "",
+    "id": "2016:198",
+    "preview": "2463:23320"
+   },
+   {
+    "kind": "example",
+    "heading": "Table",
+    "desc": "",
+    "id": "2016:232",
+    "preview": "2463:23321"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2015:1045",
+    "name": "Skeleton",
+    "page": "Skeleton",
+    "parent": "Wrapper",
+    "variants": 3,
+    "axes": {
+     "Skeleton": [
+      "Avatar",
+      "Text",
+      "Card"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Slider",
+  "id": "73:2895",
+  "title": "Slider",
+  "desc": "An input where the user selects a value from within a given range.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Slider Thumb Default Hover Slider Range Horizontal Vertical Slider Track Horizontal Vertical",
+    "id": "2013:322"
+   },
+   {
+    "kind": "example",
+    "heading": "Range",
+    "desc": "Use an array with two values for a range slider.",
+    "id": "2013:325",
+    "preview": "2463:23327"
+   },
+   {
+    "kind": "example",
+    "heading": "Multiple Thumbs",
+    "desc": "Use an array with multiple values for multiple thumbs.",
+    "id": "2013:338",
+    "preview": "2463:23328"
+   },
+   {
+    "kind": "example",
+    "heading": "Vertical",
+    "desc": "Use orientation=\"vertical\" for a vertical slider.",
+    "id": "2015:462",
+    "preview": "2463:23329"
+   },
+   {
+    "kind": "example",
+    "heading": "Controlled",
+    "desc": "",
+    "id": "2015:501",
+    "preview": "2463:23330"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Use the disabled prop to disable the slider.",
+    "id": "2015:882",
+    "preview": "2463:23331"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2015:899",
+    "preview": "2463:23332"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2013:282",
+    "name": "SliderThumb",
+    "page": "Slider",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover/Focus"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2015:429",
+    "name": "SliderTrack",
+    "page": "Slider",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Orientation": [
+      "Horizontal",
+      "Vertical"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   },
+   {
+    "id": "2015:434",
+    "name": "SliderRange",
+    "page": "Slider",
+    "parent": "Wrapper",
+    "variants": 2,
+    "axes": {
+     "Orientation": [
+      "Horizontal",
+      "Vertical"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Spinner",
+  "id": "1196:1174",
+  "title": "Spinner",
+  "desc": "An indicator that can be used to show a loading state.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Spinner size-3 size-4 size-5 size-6",
+    "id": "2008:155"
+   },
+   {
+    "kind": "example",
+    "heading": "Customization",
+    "desc": "Use the <TableFooter /> component to add a footer to the table.",
+    "id": "2009:1254",
+    "preview": "2463:23643"
+   },
+   {
+    "kind": "example",
+    "heading": "Size",
+    "desc": "Use the size-* utility class to change the size of the spinner.",
+    "id": "2008:199",
+    "preview": "2463:23644"
+   },
+   {
+    "kind": "example",
+    "heading": "Button",
+    "desc": "Add a spinner to a button to indicate a loading state. Remember to use the data-icon=\"inline-start\" prop to add the spinner to the start of the button and the data-icon=\"inline-end\" prop to add the spinner to the end of the button.",
+    "id": "2008:214",
+    "preview": "2463:23663"
+   },
+   {
+    "kind": "example",
+    "heading": "Badge",
+    "desc": "Add a spinner to a badge to indicate a loading state. Remember to use the data-icon=\"inline-start\" prop to add the spinner to the start of the badge and the data-icon=\"inline-end\" prop to add the spinner to the end of the badge.",
+    "id": "2008:222",
+    "preview": "2463:23668"
+   },
+   {
+    "kind": "example",
+    "heading": "Input Group",
+    "desc": "",
+    "id": "2008:231",
+    "preview": "2463:23755"
+   },
+   {
+    "kind": "example",
+    "heading": "Empty",
+    "desc": "",
+    "id": "2010:718",
+    "preview": "2463:23760"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2008:244",
+    "preview": "2463:23787"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2009:425",
+    "name": "Spinner",
+    "page": "Spinner",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "Size": [
+      "size-3",
+      "size-4",
+      "size-5",
+      "size-6"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Switch",
+  "id": "73:2897",
+  "title": "Switch",
+  "desc": "A control that allows the user to toggle between checked and not checked.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Switch Unchecked Checked Default Focus Disabled Destructive",
+    "id": "2004:1650"
+   },
+   {
+    "kind": "example",
+    "heading": "Description",
+    "desc": "",
+    "id": "2009:1247",
+    "preview": "2467:23793"
+   },
+   {
+    "kind": "example",
+    "heading": "Choice Card",
+    "desc": "Card-style selection where FieldLabel wraps the entire Field for a clickable card pattern.",
+    "id": "2004:1807",
+    "preview": "2467:23794"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Add the disabled prop to the Switch component to disable the switch. Add the data-disabled prop to the Field component for styling.",
+    "id": "2006:1555",
+    "preview": "2467:23795"
+   },
+   {
+    "kind": "example",
+    "heading": "Invalid",
+    "desc": "Add the aria-invalid prop to the Switch component to indicate an invalid state. Add the data-invalid prop to the Field component for styling.",
+    "id": "2006:1598",
+    "preview": "2467:23796"
+   },
+   {
+    "kind": "example",
+    "heading": "Invalid",
+    "desc": "Add the aria-invalid prop to the Switch component to indicate an invalid state. Add the data-invalid prop to the Field component for styling.",
+    "id": "2006:1608",
+    "preview": "2467:23797"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "2004:1825",
+    "preview": "2467:23798"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2004:1928",
+    "name": "Switch",
+    "page": "Switch",
+    "parent": "Wrapper",
+    "variants": 16,
+    "axes": {
+     "Size": [
+      "Small",
+      "Default"
+     ],
+     "State": [
+      "Default",
+      "Focus",
+      "Disabled",
+      "Destructive"
+     ],
+     "Data state": [
+      "Unchecked",
+      "Checked"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Table",
+  "id": "73:2898",
+  "title": "Table",
+  "desc": "A responsive table component.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Table Head",
+     "LTR",
+     "RTL",
+     "Table head",
+     "Table head",
+     "Table head",
+     "Table head",
+     "Table Cell",
+     "LTR",
+     "RTL",
+     "Table cell",
+     "Table cell",
+     "Table cell",
+     "Table cell"
+    ],
+    "id": "1945:3796"
+   },
+   {
+    "kind": "example",
+    "heading": "Footer",
+    "desc": "Use the <TableFooter /> component to add a footer to the table.",
+    "id": "1945:3854",
+    "preview": "2467:23804"
+   },
+   {
+    "kind": "example",
+    "heading": "Actions",
+    "desc": "A table showing actions for each row using a <DropdownMenu /> component.",
+    "id": "1945:3864",
+    "preview": "2467:23805"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1945:3872",
+    "preview": "2467:23806"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1945:4070",
+    "name": "Table head",
+    "page": "Table",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ],
+     "State": [
+      "Default",
+      "Hover"
+     ]
+    },
+    "props": [
+     {
+      "name": "Checkbox",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Button",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Text",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "1945:4087",
+    "name": "Table cell",
+    "page": "Table",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "Dir": [
+      "LTR",
+      "RTL"
+     ],
+     "State": [
+      "Default",
+      "Hover"
+     ]
+    },
+    "props": [
+     {
+      "name": "Button",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Checkbox",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Text",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Badge",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Input",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Tabs",
+  "id": "73:2899",
+  "title": "Tabs",
+  "desc": "A set of layered sections of content—known as tab panels—that are displayed one at a time.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Tabs Default Default Hover Focus Disabled Underline Default Hover Focus Disabled LTR RTL Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab Tab",
+    "id": "1999:1405"
+   },
+   {
+    "kind": "example",
+    "heading": "Line",
+    "desc": "Use the variant=\"line\" prop on TabsList for a line style.",
+    "id": "1999:1437",
+    "preview": "2467:23846"
+   },
+   {
+    "kind": "example",
+    "heading": "Vertical",
+    "desc": "Use orientation=\"vertical\" for vertical tabs.",
+    "id": "1999:1447",
+    "preview": "2467:23880"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "",
+    "id": "1999:1454",
+    "preview": "2467:23901"
+   },
+   {
+    "kind": "example",
+    "heading": "Icons",
+    "desc": "",
+    "id": "1999:1462",
+    "preview": "2467:23914"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1999:1469",
+    "preview": "2467:23915"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2003:2319",
+    "name": "Tab",
+    "page": "Tabs",
+    "parent": "Wrapper",
+    "variants": 32,
+    "axes": {
+     "Variant": [
+      "Default",
+      "Underline"
+     ],
+     "Selected": [
+      "Off",
+      "On"
+     ],
+     "State": [
+      "Default",
+      "Hover",
+      "Focus",
+      "Disabled"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [
+     {
+      "name": "Icon",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Badge",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Textarea",
+  "id": "73:2900",
+  "title": "Textarea",
+  "desc": "Displays a form textarea or a component that looks like a textarea.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Textarea",
+     "Default",
+     "Focus",
+     "Destructive",
+     "Disabled",
+     "LTR",
+     "RTL"
+    ],
+    "id": "1980:1245"
+   },
+   {
+    "kind": "example",
+    "heading": "Field",
+    "desc": "Use Field, FieldLabel, and FieldDescription to create a textarea with a label and description.",
+    "id": "1980:1308",
+    "preview": "2467:23927"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "Use the disabled prop to disable the textarea. To style the disabled state, add the data-disabled attribute to the Field component.",
+    "id": "1980:1318",
+    "preview": "2467:23936"
+   },
+   {
+    "kind": "example",
+    "heading": "Invalid",
+    "desc": "Use the aria-invalid prop to mark the input as invalid. To style the invalid state, add the data-invalid attribute to the Field component.",
+    "id": "1980:1326",
+    "preview": "2467:23945"
+   },
+   {
+    "kind": "example",
+    "heading": "Button",
+    "desc": "Pair with Button to create a textarea with a submit button.",
+    "id": "1984:1910",
+    "preview": "2467:23950"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1984:2623",
+    "preview": "2467:23959"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1984:1854",
+    "name": "Textarea",
+    "page": "Textarea",
+    "parent": "Wrapper",
+    "variants": 8,
+    "axes": {
+     "State": [
+      "Default",
+      "Focus",
+      "Destructive",
+      "Disabled"
+     ],
+     "Dir": [
+      "LTR",
+      "RTL"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Toast",
+  "id": "73:2896",
+  "title": "Toast",
+  "desc": "A succinct message that is displayed temporarily.",
+  "secs": [
+   {
+    "kind": "example",
+    "heading": "Components",
+    "desc": "Toast Toast title Toast description",
+    "id": "2011:2391"
+   },
+   {
+    "kind": "example",
+    "heading": "Types",
+    "desc": "",
+    "id": "2011:2426"
+   },
+   {
+    "kind": "example",
+    "heading": "Default",
+    "desc": "",
+    "id": "2463:23586",
+    "preview": "2463:23353"
+   },
+   {
+    "kind": "example",
+    "heading": "Success",
+    "desc": "",
+    "id": "2463:23588",
+    "preview": "2463:23577"
+   },
+   {
+    "kind": "example",
+    "heading": "Info",
+    "desc": "",
+    "id": "2463:23591",
+    "preview": "2463:23592"
+   },
+   {
+    "kind": "example",
+    "heading": "Warning",
+    "desc": "",
+    "id": "2463:23603",
+    "preview": "2463:23604"
+   },
+   {
+    "kind": "example",
+    "heading": "Error",
+    "desc": "",
+    "id": "2463:23615",
+    "preview": "2463:23616"
+   },
+   {
+    "kind": "example",
+    "heading": "Promise",
+    "desc": "",
+    "id": "2011:2435",
+    "preview": "2463:23627"
+   }
+  ],
+  "sets": [],
+  "singles": [
+   {
+    "id": "2011:2331",
+    "name": "Toast",
+    "props": [
+     "Icon:BOOL",
+     "Button:BOOL",
+     "Toast description:BOOL",
+     "Button:BOOL",
+     "Toast title:BOOL"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "Toggle & Toggle Group",
+  "id": "73:2902",
+  "title": "Toggle & Toggle Group",
+  "desc": "A two-state button that can be either on or off.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Toggle ",
+     "Outline",
+     "Single",
+     "Left",
+     "Right",
+     "Middle",
+     "Ghost",
+     "Single",
+     "Left",
+     "Right",
+     "Middle",
+     "Small",
+     "Default",
+     "Large",
+     "Off",
+     "On/Hover",
+     "Focus",
+     "Disabled",
+     "Off",
+     "On/Hover",
+     "Focus",
+     "Disabled",
+     "Off",
+     "On/Hover",
+     "Focus",
+     "Disabled",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle",
+     "Toggle Icon",
+     "Outline",
+     "Single",
+     "Left",
+     "Right",
+     "Middle",
+     "Ghost",
+     "Single",
+     "Left",
+     "Right",
+     "Middle",
+     "Small",
+     "Default",
+     "Large",
+     "Off",
+     "On/Hover",
+     "Focus",
+     "Disabled",
+     "Off",
+     "On/Hover",
+     "Focus",
+     "Disabled",
+     "Off",
+     "On/Hover",
+     "Focus",
+     "Disabled"
+    ],
+    "id": "1988:2143"
+   },
+   {
+    "kind": "example",
+    "heading": "Toggle",
+    "desc": "Outline Use variant=\"outline\" for an outline style.",
+    "id": "1988:4003"
+   },
+   {
+    "kind": "example",
+    "heading": "With Text",
+    "desc": "",
+    "id": "1988:4022"
+   },
+   {
+    "kind": "example",
+    "heading": "Size",
+    "desc": "",
+    "id": "1988:4025"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "",
+    "id": "1988:4028"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1988:4077"
+   },
+   {
+    "kind": "example",
+    "heading": "Toggle Group",
+    "desc": "Outline Use variant=\"outline\" for an outline style.",
+    "id": "1997:1708"
+   },
+   {
+    "kind": "example",
+    "heading": "Size",
+    "desc": "Use the size prop to change the size of the toggle group.",
+    "id": "1997:1743"
+   },
+   {
+    "kind": "example",
+    "heading": "Spacing",
+    "desc": "Use spacing to add spacing between toggle group items.",
+    "id": "1997:2547"
+   },
+   {
+    "kind": "example",
+    "heading": "Vertical",
+    "desc": "Use orientation=\"vertical\" for vertical toggle groups.",
+    "id": "1997:2612"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled",
+    "desc": "",
+    "id": "1998:3182"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1998:3207"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1988:5238",
+    "name": "Toggle",
+    "page": "Toggle & Toggle Group",
+    "parent": "Wrapper",
+    "variants": 96,
+    "axes": {
+     "Variant": [
+      "Outline",
+      "Ghost"
+     ],
+     "Size": [
+      "sm",
+      "default",
+      "large"
+     ],
+     "State": [
+      "Off",
+      "On/Hover",
+      "Focus",
+      "Disabled"
+     ],
+     "Position": [
+      "Single",
+      "Left",
+      "Right",
+      "Middle"
+     ]
+    },
+    "props": [
+     {
+      "name": "Left icon",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right icon",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   },
+   {
+    "id": "2276:19742",
+    "name": "ToggleIcon",
+    "page": "Toggle & Toggle Group",
+    "parent": "Wrapper",
+    "variants": 120,
+    "axes": {
+     "Variant": [
+      "Outline",
+      "Ghost"
+     ],
+     "Size": [
+      "sm",
+      "default",
+      "large"
+     ],
+     "State": [
+      "Off",
+      "On/Hover",
+      "Focus",
+      "Disabled"
+     ],
+     "Position": [
+      "Single",
+      "Left",
+      "Right",
+      "Top",
+      "Bottom"
+     ]
+    },
+    "props": [],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Tooltip",
+  "id": "73:2904",
+  "title": "Tooltip",
+  "desc": "A popup that displays information related to an element when the element receives keyboard focus or the mouse hovers over it.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Tooltip",
+     "Top",
+     "Bottom",
+     "Left",
+     "Right",
+     "Tooltip",
+     "Tooltip",
+     "Tooltip",
+     "Tooltip"
+    ],
+    "id": "1984:2861"
+   },
+   {
+    "kind": "example",
+    "heading": "Side",
+    "desc": "Use the side prop to change the position of the tooltip.",
+    "id": "1984:2893",
+    "preview": "2467:24038"
+   },
+   {
+    "kind": "example",
+    "heading": "With Keyboard Shortcut",
+    "desc": "",
+    "id": "1984:2903",
+    "preview": "2467:24041"
+   },
+   {
+    "kind": "example",
+    "heading": "Disabled Button",
+    "desc": "Show a tooltip on a disabled button by wrapping it with a span.",
+    "id": "1984:2910",
+    "preview": "2467:24050"
+   },
+   {
+    "kind": "example",
+    "heading": "RTL",
+    "desc": "To enable RTL support in shadcn/ui, see the RTL configuration guide.",
+    "id": "1984:2925",
+    "preview": "2467:24051"
+   }
+  ],
+  "sets": [
+   {
+    "id": "1987:1467",
+    "name": "Tooltip",
+    "page": "Tooltip",
+    "parent": "Wrapper",
+    "variants": 4,
+    "axes": {
+     "Placement": [
+      "Top",
+      "Bottom",
+      "Left",
+      "Right"
+     ]
+    },
+    "props": [
+     {
+      "name": "Left Kbd",
+      "type": "BOOL",
+      "def": false
+     },
+     {
+      "name": "Right Kbd",
+      "type": "BOOL",
+      "def": false
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ },
+ {
+  "page": "Trace",
+  "id": "2731:3260",
+  "title": "Trace",
+  "desc": "The building block for reasoning, tool calls, sources and more.",
+  "secs": [
+   {
+    "kind": "elements",
+    "items": [
+     "Trace line",
+     "Default",
+     "Hover",
+     "Destructive",
+     "Ran node --version",
+     "+48 −12",
+     "Ran node --version",
+     "+48 −12",
+     "Ran node --version",
+     "+48 −12"
+    ],
+    "id": "2731:3271"
+   },
+   {
+    "kind": "example",
+    "heading": "Trace Line",
+    "desc": "Use a TraceLine on its own for a step with no detail to show. It reads as plain text.",
+    "id": "2731:3319",
+    "preview": "2731:3325"
+   },
+   {
+    "kind": "example",
+    "heading": "Status",
+    "desc": "Set status on TraceLine when a step is running, has failed or hasn't started yet.",
+    "id": "2731:3885",
+    "preview": "2731:3890"
+   },
+   {
+    "kind": "example",
+    "heading": "Description",
+    "desc": "Put secondary text such as a diff stat, a duration or a count in a TraceDescription after the TraceTitle. It does not truncate.",
+    "id": "2731:3924",
+    "preview": "2731:3928"
+   },
+   {
+    "kind": "example",
+    "heading": "Collapsible",
+    "desc": "Wrap the line in a TraceCollapsible to show more detail when it expands. Put the TraceLine inside TraceCollapsibleTrigger and the detail in TraceCollapsibleContent.",
+    "id": "2731:3958",
+    "preview": "2731:3962"
+   },
+   {
+    "kind": "example",
+    "heading": "Open State",
+    "desc": "Rows start closed. Use defaultOpen on TraceCollapsible to start open, or open with onOpenChange to control a row.",
+    "id": "2731:4008",
+    "preview": "2731:4012"
+   },
+   {
+    "kind": "example",
+    "heading": "Link",
+    "desc": "Wrap the TraceLine in an anchor. For a new tab, use an arrow-up-right icon and sr-only \"(opens in a new tab)\".",
+    "id": "2731:4054",
+    "preview": "2731:4058"
+   },
+   {
+    "kind": "example",
+    "heading": "Group",
+    "desc": "Put rows that sit next to each other in a Trace. It also styles any trigger or link that wraps a TraceLine.",
+    "id": "2731:4085",
+    "preview": "2731:4089"
+   },
+   {
+    "kind": "example",
+    "heading": "Sources",
+    "desc": "A collapsible row whose detail is a Trace of link rows.",
+    "id": "2746:4142",
+    "preview": "2746:4146"
+   },
+   {
+    "kind": "example",
+    "heading": "Chain of Thought",
+    "desc": "A chain of thought is a collapsible row with step rows inside. Set the parent's status and title from its children.",
+    "id": "2746:4218",
+    "preview": "2746:4222"
+   },
+   {
+    "kind": "example",
+    "heading": "Commit",
+    "desc": "A commit is a collapsible row with a line for each changed file. Say what changed in the title, Added, Edited or Deleted, and put the line counts in the description. Each file opens its diff in a Sheet.",
+    "id": "2746:4263",
+    "preview": "2746:4267"
+   },
+   {
+    "kind": "example",
+    "heading": "Whole Turn",
+    "desc": "Three levels: the turn, a summary, and the rows. Text between steps sits between two Trace lists.",
+    "id": "2746:4305",
+    "preview": "2746:4309"
+   },
+   {
+    "kind": "example",
+    "heading": "Reasoning",
+    "desc": "Render a reasoning part from the AI SDK. The row is a TraceLine until the first text arrives. See Open State.",
+    "id": "2749:976",
+    "preview": "2749:980"
+   },
+   {
+    "kind": "example",
+    "heading": "Tool",
+    "desc": "Render tool parts from the AI SDK. Map the tool part as in Tool.",
+    "id": "2750:1167",
+    "preview": "2750:1171"
+   }
+  ],
+  "sets": [
+   {
+    "id": "2731:3856",
+    "name": "Trace line",
+    "page": "Trace",
+    "parent": "Wrapper",
+    "variants": 3,
+    "axes": {
+     "State": [
+      "Default",
+      "Hover",
+      "Destructive"
+     ]
+    },
+    "props": [
+     {
+      "name": "Trace icon ",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Trace title",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Trace description",
+      "type": "BOOL",
+      "def": true
+     },
+     {
+      "name": "Trace icon ",
+      "type": "BOOL",
+      "def": true
+     }
+    ],
+    "desc": ""
+   }
+  ],
+  "singles": []
+ }
+]

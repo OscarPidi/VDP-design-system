@@ -1,0 +1,19 @@
+<!-- @dsCard group="Forms" height=220 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Slider — preview</title>
+<style>html,body{margin:0;background:var(--background);} body{padding:16px;}</style></head>
+<body>
+<div class="vdp">
+<div class="row" style="gap:40px;align-items:flex-start">
+  <div class="col" style="gap:16px;width:280px">
+    <div><div class="row" style="justify-content:space-between;margin-bottom:12px"><span class="label">Volume</span><span class="desc" data-vdp-readout></span></div><div class="slider" data-vdp="slider" data-value="50" aria-label="Volume"><span class="track"></span><span class="range"></span><span class="thumb" aria-label="Volume"></span></div></div>
+    <div><div class="row" style="justify-content:space-between;margin-bottom:12px"><span class="label">Price range</span><span class="desc" data-vdp-readout></span></div><div class="slider" data-vdp="slider" data-value="25,75" data-step="5"><span class="track"></span><span class="range"></span><span class="thumb" aria-label="Minimum"></span><span class="thumb" aria-label="Maximum"></span></div></div>
+    <div><span class="label" style="display:block;margin-bottom:12px">Disabled</span><div class="slider" data-vdp="slider" data-value="40" data-disabled><span class="track"></span><span class="range"></span><span class="thumb" aria-label="Disabled"></span></div></div>
+  </div>
+  <div class="slider vertical" data-vdp="slider" data-value="60"><span class="track"></span><span class="range"></span><span class="thumb" aria-label="Vertical"></span></div>
+</div>
+</div>
+<script>window.VDP && VDP.enhance(document);</script>
+</body>
+</html>

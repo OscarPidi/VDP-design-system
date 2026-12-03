@@ -1,0 +1,19 @@
+<!-- @dsCard group="Chat" height=400 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>MessageScroller — preview</title>
+<style>html,body{margin:0;background:var(--background);} body{padding:16px;}</style></head>
+<body>
+<div class="vdp">
+<div class="scroller" data-vdp="scroller">
+  <div class="ms-head">Design review</div>
+  <div class="ms-list" aria-live="polite">
+    <div class="msg"><span class="avatar sm">AI</span><div class="stack"><span class="bubble secondary">Can you check the focus states in dark mode?</span></div></div><div class="msg end"><span class="avatar sm">OP</span><div class="stack"><span class="bubble primary">Sure — which components?</span></div></div><div class="msg"><span class="avatar sm">AI</span><div class="stack"><span class="bubble secondary">Dialog, menu and drawer. Each renders focusable controls inside a layered surface.</span></div></div><div class="msg end"><span class="avatar sm">OP</span><div class="stack"><span class="bubble primary">Dialog and drawer are fine.</span></div></div><div class="msg"><span class="avatar sm">AI</span><div class="stack"><span class="bubble secondary">And the menu?</span></div></div><div class="msg end"><span class="avatar sm">OP</span><div class="stack"><span class="bubble primary">The menu needs its hover and focus tokens split.</span></div></div>
+  </div>
+  <button class="btn outline sm rounded ms-jump" hidden><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path transform="matrix(1 0 0 1 5 5)" fill-rule="nonzero" d="M8 0C8 -0.552 7.552 -1 7 -1C6.448 -1 6 -0.552 6 0L7 0L8 0ZM7 14L6.293 14.707C6.683 15.098 7.317 15.098 7.707 14.707L7 14ZM14.707 7.707C15.098 7.317 15.098 6.683 14.707 6.293C14.317 5.902 13.683 5.902 13.293 6.293L14 7L14.707 7.707ZM0.707 6.293C0.317 5.902 -0.317 5.902 -0.707 6.293C-1.098 6.683 -1.098 7.317 -0.707 7.707L0 7L0.707 6.293ZM7 0L6 0L6 14L7 14L8 14L8 0L7 0ZM14 7L13.293 6.293L6.293 13.293L7 14L7.707 14.707L14.707 7.707L14 7ZM7 14L7.707 13.293L0.707 6.293L0 7L-0.707 7.707L6.293 14.707L7 14Z"/></svg>Jump to latest</button>
+  <form class="ms-form"><input class="input" placeholder="Send a message…" aria-label="Message"><button class="btn icon rounded ms-send" aria-label="Send"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path transform="matrix(1 0 0 1 5 5)" fill-rule="nonzero" d="M-0.707 6.293C-1.098 6.683 -1.098 7.317 -0.707 7.707C-0.317 8.098 0.317 8.098 0.707 7.707L0 7L-0.707 6.293ZM7 0L7.707 -0.707C7.317 -1.098 6.683 -1.098 6.293 -0.707L7 0ZM13.293 7.707C13.683 8.098 14.317 8.098 14.707 7.707C15.098 7.317 15.098 6.683 14.707 6.293L14 7L13.293 7.707ZM6 14C6 14.552 6.448 15 7 15C7.552 15 8 14.552 8 14L7 14L6 14ZM0 7L0.707 7.707L7.707 0.707L7 0L6.293 -0.707L-0.707 6.293L0 7ZM7 0L6.293 0.707L13.293 7.707L14 7L14.707 6.293L7.707 -0.707L7 0ZM7 14L8 14L8 0L7 0L6 0L6 14L7 14Z"/></svg></button></form>
+</div>
+</div>
+<script>window.VDP && VDP.enhance(document);</script>
+</body>
+</html>

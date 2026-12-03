@@ -1,0 +1,16 @@
+<!-- @dsCard group="Navigation" height=170 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Tabs — preview</title>
+<style>html,body{margin:0;background:var(--background);} body{padding:16px;}</style></head>
+<body>
+<div class="vdp">
+<div class="col">
+  <div data-vdp-tabs-scope><div class="tabs" role="tablist" data-vdp="tabs"><button class="tab on" role="tab" aria-controls="p1">Overview</button><button class="tab" role="tab" aria-controls="p2">Analytics</button><button class="tab" role="tab" aria-controls="p3">Reports</button><button class="tab" role="tab" disabled style="opacity:.5">Disabled</button></div>
+  <div id="p1" class="panel" role="tabpanel">Overview panel</div><div id="p2" class="panel" role="tabpanel">Analytics panel</div><div id="p3" class="panel" role="tabpanel">Reports panel</div></div>
+  <div class="tabs line" role="tablist" data-vdp="tabs"><button class="tab on" role="tab">Overview</button><button class="tab" role="tab">Analytics</button><button class="tab" role="tab">Reports</button></div>
+</div>
+</div>
+<script>window.VDP && VDP.enhance(document);</script>
+</body>
+</html>

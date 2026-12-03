@@ -1,0 +1,984 @@
+{
+  "manifestVersion": 3,
+  "name": "VDP System",
+  "namespace": "VDP",
+  "files": [
+    "assets/Icons/README.md",
+    "components/Accordion/README.md",
+    "components/Alert/README.md",
+    "components/AlertDialog/README.md",
+    "components/AspectRatio/README.md",
+    "components/Attachment/README.md",
+    "components/Avatar/README.md",
+    "components/Badge/README.md",
+    "components/Breadcrumb/README.md",
+    "components/Bubble/README.md",
+    "components/Button/README.md",
+    "components/ButtonGroup/README.md",
+    "components/Calendar/README.md",
+    "components/Card/README.md",
+    "components/Carousel/README.md",
+    "components/Chart/README.md",
+    "components/Checkbox/README.md",
+    "components/CodeBlock/README.md",
+    "components/Collapsible/README.md",
+    "components/Combobox/README.md",
+    "components/Command/README.md",
+    "components/ContextMenu/README.md",
+    "components/DataTable/README.md",
+    "components/DatePicker/README.md",
+    "components/Dialog/README.md",
+    "components/Drawer/README.md",
+    "components/DropdownMenu/README.md",
+    "components/Empty/README.md",
+    "components/Field/README.md",
+    "components/HoverCard/README.md",
+    "components/Input/README.md",
+    "components/InputGroup/README.md",
+    "components/InputOTP/README.md",
+    "components/Item/README.md",
+    "components/Kbd/README.md",
+    "components/Label/README.md",
+    "components/Marker/README.md",
+    "components/Menubar/README.md",
+    "components/Message/README.md",
+    "components/MessageScroller/README.md",
+    "components/NativeSelect/README.md",
+    "components/NavigationMenu/README.md",
+    "components/Pagination/README.md",
+    "components/Popover/README.md",
+    "components/Progress/README.md",
+    "components/Questionnaire/README.md",
+    "components/RadioGroup/README.md",
+    "components/ScrollArea/README.md",
+    "components/Select/README.md",
+    "components/Separator/README.md",
+    "components/Sheet/README.md",
+    "components/Sidebar/README.md",
+    "components/Skeleton/README.md",
+    "components/Slider/README.md",
+    "components/Spinner/README.md",
+    "components/Switch/README.md",
+    "components/Table/README.md",
+    "components/Tabs/README.md",
+    "components/Textarea/README.md",
+    "components/Toast/README.md",
+    "components/Toggle/README.md",
+    "components/Tooltip/README.md",
+    "components/Trace/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Accordion",
+      "group": "Layout",
+      "summary": "Stacked headings that each expand to reveal a section of content."
+    },
+    {
+      "name": "Alert",
+      "group": "Feedback",
+      "summary": "An inline callout for a status message, with an optional icon, description and action button."
+    },
+    {
+      "name": "AlertDialog",
+      "group": "Overlays",
+      "summary": "A modal that interrupts to ask for a decision; it cannot be dismissed by clicking outside."
+    },
+    {
+      "name": "AspectRatio",
+      "group": "Layout",
+      "summary": "Holds media at a fixed width-to-height ratio."
+    },
+    {
+      "name": "Attachment",
+      "group": "Chat",
+      "summary": "A file or image chip with media, title and description, used in chat composers and messages."
+    },
+    {
+      "name": "Avatar",
+      "group": "Data display",
+      "summary": "A round user image with a fallback, an optional status or icon badge, and stacked groups with a count."
+    },
+    {
+      "name": "Badge",
+      "group": "Data display",
+      "summary": "A small pill label for status or metadata."
+    },
+    {
+      "name": "Breadcrumb",
+      "group": "Navigation",
+      "summary": "Shows where the current page sits in a hierarchy of links."
+    },
+    {
+      "name": "Bubble",
+      "group": "Chat",
+      "summary": "A chat message bubble with six variants, grouping, reactions and collapsible long content."
+    },
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "The primary action control, in six variants and four sizes, with icon, spinner, kbd and rounded options."
+    },
+    {
+      "name": "ButtonGroup",
+      "group": "Actions",
+      "summary": "Joins related buttons, inputs or selects into one segmented control."
+    },
+    {
+      "name": "Calendar",
+      "group": "Forms",
+      "summary": "A month grid for picking a date or range, with booked, disabled and week-number states."
+    },
+    {
+      "name": "Card",
+      "group": "Layout",
+      "summary": "A bordered surface with header, content and a muted footer."
+    },
+    {
+      "name": "Carousel",
+      "group": "Data display",
+      "summary": "A swipeable row (or column) of slides built on Embla."
+    },
+    {
+      "name": "Chart",
+      "group": "Data display",
+      "summary": "Recharts-based charts themed with the chart-1 to chart-5 tokens."
+    },
+    {
+      "name": "Checkbox",
+      "group": "Forms",
+      "summary": "A two-state check control, usually paired with a label and description inside a Field."
+    },
+    {
+      "name": "CodeBlock",
+      "group": "Chat",
+      "summary": "Displays code, terminal output or diffs, with optional header, line numbers, highlights and copy action."
+    },
+    {
+      "name": "Collapsible",
+      "group": "Layout",
+      "summary": "Shows and hides one region of content behind a trigger."
+    },
+    {
+      "name": "Combobox",
+      "group": "Forms",
+      "summary": "A text input with a filtered suggestion list; supports multiple selection as chips."
+    },
+    {
+      "name": "Command",
+      "group": "Navigation",
+      "summary": "A searchable command menu with groups and keyboard shortcuts."
+    },
+    {
+      "name": "ContextMenu",
+      "group": "Overlays",
+      "summary": "A right-click menu of actions, with submenus, checkboxes, radios and shortcuts."
+    },
+    {
+      "name": "DataTable",
+      "group": "Data display",
+      "summary": "A TanStack Table pattern built from Table: sorting, filtering, selection and pagination."
+    },
+    {
+      "name": "DatePicker",
+      "group": "Forms",
+      "summary": "A Popover plus Calendar pattern for a single date, a range, presets or time."
+    },
+    {
+      "name": "Dialog",
+      "group": "Overlays",
+      "summary": "A modal window over the page, with header, scrollable body and a muted footer."
+    },
+    {
+      "name": "Drawer",
+      "group": "Overlays",
+      "summary": "A panel that slides in from a screen edge; doubles as a responsive dialog on mobile."
+    },
+    {
+      "name": "DropdownMenu",
+      "group": "Overlays",
+      "summary": "A menu of actions opened from a button."
+    },
+    {
+      "name": "Empty",
+      "group": "Feedback",
+      "summary": "An empty state with media, title, description and actions."
+    },
+    {
+      "name": "Field",
+      "group": "Forms",
+      "summary": "Composes a label, a control, a description and an error into one accessible form field."
+    },
+    {
+      "name": "HoverCard",
+      "group": "Overlays",
+      "summary": "A preview card shown when a pointer rests on a link."
+    },
+    {
+      "name": "Input",
+      "group": "Forms",
+      "summary": "A single-line text input."
+    },
+    {
+      "name": "InputGroup",
+      "group": "Forms",
+      "summary": "Wraps an input or textarea with addons: icons, text, buttons, kbd or a spinner."
+    },
+    {
+      "name": "InputOTP",
+      "group": "Forms",
+      "summary": "A segmented one-time-password input with paste support."
+    },
+    {
+      "name": "Item",
+      "group": "Data display",
+      "summary": "A flexible row with media, title, description and actions, for lists and settings."
+    },
+    {
+      "name": "Kbd",
+      "group": "Data display",
+      "summary": "Shows a key or key combination."
+    },
+    {
+      "name": "Label",
+      "group": "Forms",
+      "summary": "An accessible label tied to a control."
+    },
+    {
+      "name": "Marker",
+      "group": "Chat",
+      "summary": "An inline status line, system note or labelled separator inside a conversation."
+    },
+    {
+      "name": "Menubar",
+      "group": "Navigation",
+      "summary": "A persistent desktop-style menu bar."
+    },
+    {
+      "name": "Message",
+      "group": "Chat",
+      "summary": "One turn in a conversation: optional avatar, header, bubble content, footer and actions."
+    },
+    {
+      "name": "MessageScroller",
+      "group": "Chat",
+      "summary": "The chat scroll container: anchors turns, follows streaming output and loads history without jumping."
+    },
+    {
+      "name": "NativeSelect",
+      "group": "Forms",
+      "summary": "A styled native select element."
+    },
+    {
+      "name": "NavigationMenu",
+      "group": "Navigation",
+      "summary": "Top-level site navigation with dropdown content panels."
+    },
+    {
+      "name": "Pagination",
+      "group": "Navigation",
+      "summary": "Previous, next and numbered page links."
+    },
+    {
+      "name": "Popover",
+      "group": "Overlays",
+      "summary": "Rich floating content anchored to a trigger."
+    },
+    {
+      "name": "Progress",
+      "group": "Feedback",
+      "summary": "A bar showing how far a task has progressed."
+    },
+    {
+      "name": "Questionnaire",
+      "group": "Chat",
+      "summary": "A multi-step survey with single, multiple, freeform and skippable questions and keyboard shortcuts."
+    },
+    {
+      "name": "RadioGroup",
+      "group": "Forms",
+      "summary": "A set of options where exactly one can be selected."
+    },
+    {
+      "name": "ScrollArea",
+      "group": "Layout",
+      "summary": "A scroll container with styled scrollbars."
+    },
+    {
+      "name": "Select",
+      "group": "Forms",
+      "summary": "A custom dropdown for choosing one value from a list."
+    },
+    {
+      "name": "Separator",
+      "group": "Layout",
+      "summary": "A horizontal or vertical divider."
+    },
+    {
+      "name": "Sheet",
+      "group": "Overlays",
+      "summary": "A side panel built on Dialog for content that complements the page."
+    },
+    {
+      "name": "Sidebar",
+      "group": "Navigation",
+      "summary": "The app sidebar: header, groups, menu buttons, sub-items and collapsed state."
+    },
+    {
+      "name": "Skeleton",
+      "group": "Feedback",
+      "summary": "A placeholder block shown while content loads."
+    },
+    {
+      "name": "Slider",
+      "group": "Forms",
+      "summary": "Picks a value or range by dragging a thumb along a track."
+    },
+    {
+      "name": "Spinner",
+      "group": "Feedback",
+      "summary": "A spinning loader icon for pending states."
+    },
+    {
+      "name": "Switch",
+      "group": "Forms",
+      "summary": "An on/off toggle for settings that apply immediately."
+    },
+    {
+      "name": "Table",
+      "group": "Data display",
+      "summary": "A responsive table with header, body, footer and row actions."
+    },
+    {
+      "name": "Tabs",
+      "group": "Navigation",
+      "summary": "Switches between panels shown one at a time, as pills or underlined."
+    },
+    {
+      "name": "Textarea",
+      "group": "Forms",
+      "summary": "A multi-line text input."
+    },
+    {
+      "name": "Toast",
+      "group": "Feedback",
+      "summary": "A brief notification that appears and dismisses itself."
+    },
+    {
+      "name": "Toggle",
+      "group": "Actions",
+      "summary": "A two-state button, alone or joined into a ToggleGroup."
+    },
+    {
+      "name": "Tooltip",
+      "group": "Overlays",
+      "summary": "A short label shown on hover or focus, optionally with a keyboard shortcut."
+    },
+    {
+      "name": "Trace",
+      "group": "Chat",
+      "summary": "Rows for reasoning steps, tool calls, sources and commits in an AI turn."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Icons",
+      "tile": "xs",
+      "order": [
+        "area-chart.svg",
+        "arrow-down.svg",
+        "arrow-left.svg",
+        "arrow-right.svg",
+        "arrow-up-right.svg",
+        "arrow-up.svg",
+        "audio-lines.svg",
+        "badge-check.svg",
+        "badge-plus.svg",
+        "bar-chart-big.svg",
+        "bell.svg",
+        "bluetooth.svg",
+        "book-open.svg",
+        "bot.svg",
+        "calendar.svg",
+        "check.svg",
+        "chevron-down.svg",
+        "chevron-right.svg",
+        "chevron-up.svg",
+        "chevrons-up-down.svg",
+        "circle-check.svg",
+        "circle-fading-plus.svg",
+        "cloud.svg",
+        "command.svg",
+        "delete.svg",
+        "ellipsis.svg",
+        "external-link.svg",
+        "file-code.svg",
+        "file-text.svg",
+        "footprints.svg",
+        "frame.svg",
+        "gallery-vertical-end.svg",
+        "git-compare.svg",
+        "globe.svg",
+        "hexagon.svg",
+        "info.svg",
+        "line-chart.svg",
+        "loader-circle.svg",
+        "map.svg",
+        "message-circle-dashed.svg",
+        "minus.svg",
+        "mouse-pointer-2.svg",
+        "panel-left.svg",
+        "pie-chart.svg",
+        "plus.svg",
+        "radar.svg",
+        "search.svg",
+        "settings-2.svg",
+        "terminal.svg",
+        "trending-down.svg",
+        "trending-up.svg",
+        "user-round.svg",
+        "x.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Icons/area-chart.svg",
+          "id": "43a386d2aa1ea762a902f19c0d7d112c"
+        },
+        {
+          "path": "assets/Icons/arrow-down.svg",
+          "id": "9b9f60337efb9f3cb195913b46d7c7dc"
+        },
+        {
+          "path": "assets/Icons/arrow-left.svg",
+          "id": "89d5fc661da25c67e19259b83be55a64"
+        },
+        {
+          "path": "assets/Icons/arrow-right.svg",
+          "id": "8530c6ab3c15e2abad5f81627c224314"
+        },
+        {
+          "path": "assets/Icons/arrow-up-right.svg",
+          "id": "a4e14772e6b5f6b407e0598d08e735ef"
+        },
+        {
+          "path": "assets/Icons/arrow-up.svg",
+          "id": "2e54d9a8a5092f6f5ef423a578a601f7"
+        },
+        {
+          "path": "assets/Icons/audio-lines.svg",
+          "id": "8a520042a353bf9a1e7087db5d2b4043"
+        },
+        {
+          "path": "assets/Icons/badge-check.svg",
+          "id": "f1a5fbbc8b3ecf9b3bf70275c58ffc29"
+        },
+        {
+          "path": "assets/Icons/badge-plus.svg",
+          "id": "93723f4355fee73e1fb4aa09390f8cc2"
+        },
+        {
+          "path": "assets/Icons/bar-chart-big.svg",
+          "id": "35a98e9db13f03ede0a99676d39c18c6"
+        },
+        {
+          "path": "assets/Icons/bell.svg",
+          "id": "4607fd97f13547fc28c56f5e4a9001de"
+        },
+        {
+          "path": "assets/Icons/bluetooth.svg",
+          "id": "d15232b1b46ef875e0947c008df4ec39"
+        },
+        {
+          "path": "assets/Icons/book-open.svg",
+          "id": "6b724a05adf2f9bf8de59f6929429dd1"
+        },
+        {
+          "path": "assets/Icons/bot.svg",
+          "id": "5f89e6fd1e11c850866541872fd10c9f"
+        },
+        {
+          "path": "assets/Icons/calendar.svg",
+          "id": "ba229546128de3e84ac416b4e12bf594"
+        },
+        {
+          "path": "assets/Icons/check.svg",
+          "id": "b8ff365fc4b0e3f7301f3d6ed6bd15c0"
+        },
+        {
+          "path": "assets/Icons/chevron-down.svg",
+          "id": "5ec8b20d0ec605e317241367a0d8f95f"
+        },
+        {
+          "path": "assets/Icons/chevron-right.svg",
+          "id": "7aeeddb214a0164c1debd64f116a7a87"
+        },
+        {
+          "path": "assets/Icons/chevron-up.svg",
+          "id": "02090f35cb70497943318b4e347410ce"
+        },
+        {
+          "path": "assets/Icons/chevrons-up-down.svg",
+          "id": "e75990df4a99fe46ea198e8b7a5fde68"
+        },
+        {
+          "path": "assets/Icons/circle-check.svg",
+          "id": "86928b5f945ef2cde900266534342cc8"
+        },
+        {
+          "path": "assets/Icons/circle-fading-plus.svg",
+          "id": "98e36e64286f2a39690ab9baade05e16"
+        },
+        {
+          "path": "assets/Icons/cloud.svg",
+          "id": "ec56dec8659609f0d1701606b6bfc6a2"
+        },
+        {
+          "path": "assets/Icons/command.svg",
+          "id": "39318e47d61a330c849a8be533926d12"
+        },
+        {
+          "path": "assets/Icons/delete.svg",
+          "id": "fb7a1e71912687b08aeda69fac07b18f"
+        },
+        {
+          "path": "assets/Icons/ellipsis.svg",
+          "id": "4991b8e672433373f3d0c8244730ee9f"
+        },
+        {
+          "path": "assets/Icons/external-link.svg",
+          "id": "fc8a5aade0ae05f1cbd13e40ed01739b"
+        },
+        {
+          "path": "assets/Icons/file-code.svg",
+          "id": "afee922d177915235b989007dfa97e3c"
+        },
+        {
+          "path": "assets/Icons/file-text.svg",
+          "id": "49b962a5fa92f38e9f997b1a88cf0acc"
+        },
+        {
+          "path": "assets/Icons/footprints.svg",
+          "id": "a055ad68915372313cbc031732cd10c8"
+        },
+        {
+          "path": "assets/Icons/frame.svg",
+          "id": "a7de06e4df996b869782a967c5bb50f8"
+        },
+        {
+          "path": "assets/Icons/gallery-vertical-end.svg",
+          "id": "84d6a884261c7fbdaf1cc7821c94fedf"
+        },
+        {
+          "path": "assets/Icons/git-compare.svg",
+          "id": "fce1a67204f0d27a1cbe46e4eb8cf4ab"
+        },
+        {
+          "path": "assets/Icons/globe.svg",
+          "id": "6b5e553ecda5113e2927d25b49df2cd8"
+        },
+        {
+          "path": "assets/Icons/hexagon.svg",
+          "id": "6b5fdc62a260e2550af8444d4e1faec9"
+        },
+        {
+          "path": "assets/Icons/info.svg",
+          "id": "4d2288d467949ff69e49e1911465e01d"
+        },
+        {
+          "path": "assets/Icons/line-chart.svg",
+          "id": "80e9a20e19b1ddb992f372389bd2d222"
+        },
+        {
+          "path": "assets/Icons/loader-circle.svg",
+          "id": "6158c90fd9cdc9298b812a2a9f6b976a"
+        },
+        {
+          "path": "assets/Icons/map.svg",
+          "id": "fc5297b15ef37ecdcb614d2551acf417"
+        },
+        {
+          "path": "assets/Icons/message-circle-dashed.svg",
+          "id": "35b2dd5e17506d20c1051d95aefd1d65"
+        },
+        {
+          "path": "assets/Icons/minus.svg",
+          "id": "17c2f33f40bd2e17b6965a845264c934"
+        },
+        {
+          "path": "assets/Icons/mouse-pointer-2.svg",
+          "id": "f63eb9e735fee0efa9bf77068e9a4c6f"
+        },
+        {
+          "path": "assets/Icons/panel-left.svg",
+          "id": "7b84a2ee39d80e158277a3093b1c80c0"
+        },
+        {
+          "path": "assets/Icons/pie-chart.svg",
+          "id": "acc7a3e3138f516f24bb3eaf82a09600"
+        },
+        {
+          "path": "assets/Icons/plus.svg",
+          "id": "f8cd685095801879d2a59513d66a1de7"
+        },
+        {
+          "path": "assets/Icons/radar.svg",
+          "id": "876623d3e6bb3763c663265fd14c7d43"
+        },
+        {
+          "path": "assets/Icons/search.svg",
+          "id": "2e394454b17c0edae29bf0f22f4a6a5e"
+        },
+        {
+          "path": "assets/Icons/settings-2.svg",
+          "id": "4b1175fef1c1c71816ac1e4c08e116e7"
+        },
+        {
+          "path": "assets/Icons/terminal.svg",
+          "id": "2e747de186ba6bbf13d50112836fdeb8"
+        },
+        {
+          "path": "assets/Icons/trending-down.svg",
+          "id": "4d70bf8c61f0f16c377709b079c57071"
+        },
+        {
+          "path": "assets/Icons/trending-up.svg",
+          "id": "0832bde6a87d51202670031a9381bc2d"
+        },
+        {
+          "path": "assets/Icons/user-round.svg",
+          "id": "cbdf40061da62dab6ad9aa970e1d954b"
+        },
+        {
+          "path": "assets/Icons/x.svg",
+          "id": "b8754071ff3b0d8c14b5520f9646a864"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Icons/area-chart.svg": {
+        "store": "blob",
+        "id": "43a386d2aa1ea762a902f19c0d7d112c",
+        "bytes": 1075,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/arrow-down.svg": {
+        "store": "blob",
+        "id": "9b9f60337efb9f3cb195913b46d7c7dc",
+        "bytes": 677,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/arrow-left.svg": {
+        "store": "blob",
+        "id": "89d5fc661da25c67e19259b83be55a64",
+        "bytes": 675,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/arrow-right.svg": {
+        "store": "blob",
+        "id": "8530c6ab3c15e2abad5f81627c224314",
+        "bytes": 677,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/arrow-up-right.svg": {
+        "store": "blob",
+        "id": "a4e14772e6b5f6b407e0598d08e735ef",
+        "bytes": 597,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/arrow-up.svg": {
+        "store": "blob",
+        "id": "2e54d9a8a5092f6f5ef423a578a601f7",
+        "bytes": 675,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/audio-lines.svg": {
+        "store": "blob",
+        "id": "8a520042a353bf9a1e7087db5d2b4043",
+        "bytes": 1145,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/badge-check.svg": {
+        "store": "blob",
+        "id": "f1a5fbbc8b3ecf9b3bf70275c58ffc29",
+        "bytes": 5799,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/badge-plus.svg": {
+        "store": "blob",
+        "id": "93723f4355fee73e1fb4aa09390f8cc2",
+        "bytes": 5965,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/bar-chart-big.svg": {
+        "store": "blob",
+        "id": "35a98e9db13f03ede0a99676d39c18c6",
+        "bytes": 1101,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/bell.svg": {
+        "store": "blob",
+        "id": "4607fd97f13547fc28c56f5e4a9001de",
+        "bytes": 3216,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/bluetooth.svg": {
+        "store": "blob",
+        "id": "d15232b1b46ef875e0947c008df4ec39",
+        "bytes": 1008,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/book-open.svg": {
+        "store": "blob",
+        "id": "6b724a05adf2f9bf8de59f6929429dd1",
+        "bytes": 1606,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/bot.svg": {
+        "store": "blob",
+        "id": "5f89e6fd1e11c850866541872fd10c9f",
+        "bytes": 1483,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/calendar.svg": {
+        "store": "blob",
+        "id": "ba229546128de3e84ac416b4e12bf594",
+        "bytes": 1069,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/check.svg": {
+        "store": "blob",
+        "id": "b8ff365fc4b0e3f7301f3d6ed6bd15c0",
+        "bytes": 593,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/chevron-down.svg": {
+        "store": "blob",
+        "id": "5ec8b20d0ec605e317241367a0d8f95f",
+        "bytes": 586,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/chevron-right.svg": {
+        "store": "blob",
+        "id": "7aeeddb214a0164c1debd64f116a7a87",
+        "bytes": 588,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/chevron-up.svg": {
+        "store": "blob",
+        "id": "02090f35cb70497943318b4e347410ce",
+        "bytes": 581,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/chevrons-up-down.svg": {
+        "store": "blob",
+        "id": "e75990df4a99fe46ea198e8b7a5fde68",
+        "bytes": 1006,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/circle-check.svg": {
+        "store": "blob",
+        "id": "86928b5f945ef2cde900266534342cc8",
+        "bytes": 896,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/circle-fading-plus.svg": {
+        "store": "blob",
+        "id": "98e36e64286f2a39690ab9baade05e16",
+        "bytes": 2635,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/cloud.svg": {
+        "store": "blob",
+        "id": "ec56dec8659609f0d1701606b6bfc6a2",
+        "bytes": 2047,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/command.svg": {
+        "store": "blob",
+        "id": "39318e47d61a330c849a8be533926d12",
+        "bytes": 4687,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/delete.svg": {
+        "store": "blob",
+        "id": "fb7a1e71912687b08aeda69fac07b18f",
+        "bytes": 1627,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/ellipsis.svg": {
+        "store": "blob",
+        "id": "4991b8e672433373f3d0c8244730ee9f",
+        "bytes": 727,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/external-link.svg": {
+        "store": "blob",
+        "id": "fc8a5aade0ae05f1cbd13e40ed01739b",
+        "bytes": 1545,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/file-code.svg": {
+        "store": "blob",
+        "id": "afee922d177915235b989007dfa97e3c",
+        "bytes": 2490,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/file-text.svg": {
+        "store": "blob",
+        "id": "49b962a5fa92f38e9f997b1a88cf0acc",
+        "bytes": 2099,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/footprints.svg": {
+        "store": "blob",
+        "id": "a055ad68915372313cbc031732cd10c8",
+        "bytes": 3382,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/frame.svg": {
+        "store": "blob",
+        "id": "a7de06e4df996b869782a967c5bb50f8",
+        "bytes": 834,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/gallery-vertical-end.svg": {
+        "store": "blob",
+        "id": "84d6a884261c7fbdaf1cc7821c94fedf",
+        "bytes": 929,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/git-compare.svg": {
+        "store": "blob",
+        "id": "fce1a67204f0d27a1cbe46e4eb8cf4ab",
+        "bytes": 1481,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/globe.svg": {
+        "store": "blob",
+        "id": "6b5e553ecda5113e2927d25b49df2cd8",
+        "bytes": 932,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/hexagon.svg": {
+        "store": "blob",
+        "id": "6b5fdc62a260e2550af8444d4e1faec9",
+        "bytes": 2573,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/info.svg": {
+        "store": "blob",
+        "id": "4d2288d467949ff69e49e1911465e01d",
+        "bytes": 840,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/line-chart.svg": {
+        "store": "blob",
+        "id": "80e9a20e19b1ddb992f372389bd2d222",
+        "bytes": 967,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/loader-circle.svg": {
+        "store": "blob",
+        "id": "6158c90fd9cdc9298b812a2a9f6b976a",
+        "bytes": 1364,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/map.svg": {
+        "store": "blob",
+        "id": "fc5297b15ef37ecdcb614d2551acf417",
+        "bytes": 4180,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/message-circle-dashed.svg": {
+        "store": "blob",
+        "id": "35b2dd5e17506d20c1051d95aefd1d65",
+        "bytes": 3603,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/minus.svg": {
+        "store": "blob",
+        "id": "17c2f33f40bd2e17b6965a845264c934",
+        "bytes": 336,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/mouse-pointer-2.svg": {
+        "store": "blob",
+        "id": "f63eb9e735fee0efa9bf77068e9a4c6f",
+        "bytes": 860,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/panel-left.svg": {
+        "store": "blob",
+        "id": "7b84a2ee39d80e158277a3093b1c80c0",
+        "bytes": 770,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/pie-chart.svg": {
+        "store": "blob",
+        "id": "acc7a3e3138f516f24bb3eaf82a09600",
+        "bytes": 2270,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/plus.svg": {
+        "store": "blob",
+        "id": "f8cd685095801879d2a59513d66a1de7",
+        "bytes": 478,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/radar.svg": {
+        "store": "blob",
+        "id": "876623d3e6bb3763c663265fd14c7d43",
+        "bytes": 5321,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/search.svg": {
+        "store": "blob",
+        "id": "2e394454b17c0edae29bf0f22f4a6a5e",
+        "bytes": 777,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/settings-2.svg": {
+        "store": "blob",
+        "id": "4b1175fef1c1c71816ac1e4c08e116e7",
+        "bytes": 1000,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/terminal.svg": {
+        "store": "blob",
+        "id": "2e747de186ba6bbf13d50112836fdeb8",
+        "bytes": 760,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/trending-down.svg": {
+        "store": "blob",
+        "id": "4d70bf8c61f0f16c377709b079c57071",
+        "bytes": 900,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/trending-up.svg": {
+        "store": "blob",
+        "id": "0832bde6a87d51202670031a9381bc2d",
+        "bytes": 889,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/user-round.svg": {
+        "store": "blob",
+        "id": "cbdf40061da62dab6ad9aa970e1d954b",
+        "bytes": 1035,
+        "type": "image/svg+xml"
+      },
+      "assets/Icons/x.svg": {
+        "store": "blob",
+        "id": "b8754071ff3b0d8c14b5520f9646a864",
+        "bytes": 775,
+        "type": "image/svg+xml"
+      }
+    },
+    "blobBytesUsed": 86131
+  }
+}

@@ -1,0 +1,1037 @@
+
+######## Alert :: Alert (1774:1994)
+SYMBOL "State=Default, Dir=LTR" 464x78 stack=HORIZONTAL gap=8 pad=8/10/8/10 fill=#ffffff{mode/card} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Frame 21" 381x62 stack=VERTICAL gap=2 pad=/// vars={"STACK_SPACING":"tw/gap/gap-0,5"}
+    FRAME "Wrapper" 381x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-x-2"}
+      INSTANCE "lucide/circle-check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/circle-check
+      FRAME "Alert title" 357x20 stack=HORIZONTAL gap=10 pad=///
+    FRAME "Wrapper" 381x40 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-x-2"}
+      FRAME "svg" 16x16
+      FRAME "Alert description" 357x40 stack=HORIZONTAL gap=10 pad=///
+  FRAME "Frame 22" 55x62 stack=VERTICAL gap=10 pad=///
+    FRAME "Button" 55x24 stack=VERTICAL gap=8 pad=/8//8 fill=#171717{mode/primary} fx=DROP_SHADOW(0,1 2 0 #0000001a) vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+      FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+SYMBOL "State=Destructive, Dir=LTR" 464x78 stack=HORIZONTAL gap=8 pad=8/10/8/10 fill=#ffffff{mode/card} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Frame 21" 381x62 stack=VERTICAL gap=2 pad=/// vars={"STACK_SPACING":"tw/gap/gap-0,5"}
+    FRAME "Wrapper" 381x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-x-2"}
+      INSTANCE "lucide/circle-check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/circle-check
+      FRAME "Alert title" 357x20 stack=HORIZONTAL gap=10 pad=///
+    FRAME "Wrapper" 381x40 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-x-2"}
+      FRAME "svg" 16x16
+      FRAME "Alert description" 357x40 stack=HORIZONTAL gap=10 pad=///
+  FRAME "Frame 24" 55x62 stack=VERTICAL gap=10 pad=///
+    FRAME "Button" 55x24 stack=VERTICAL gap=8 pad=/8//8 fill=#171717{mode/primary} fx=DROP_SHADOW(0,1 2 0 #0000001a) vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+      FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+
+######## Accordion :: AccordionTrigger (1827:3337)
+SYMBOL "State=Default, Dir=LTR" 400x40 stack=VERTICAL gap=0 pad=/// vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  FRAME "AccordionTrigger" 400x40 stack=HORIZONTAL gap=8 pad=10//10/ vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2,5"}
+    FRAME "Collection item" 376x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Title" 376x20 fill=#0a0a0a{mode/foreground} "Is it accessible?" Inter Medium 14/20P
+    FRAME "Frame 28" 16x16 stack=HORIZONTAL gap=10 pad=///
+      INSTANCE "lucide/chevron-down" 16x16 vars={} -> lucide/chevron-down
+
+######## Badge :: Badge (1868:495)
+SYMBOL "State=Default" 58x22 stack=HORIZONTAL gap=4 pad=2/8/2/8 fill=#171717{mode/primary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-0,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-0,5","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl"}
+  FRAME "Text" 42x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Default" 42x16 fill=#fafafa{mode/primary-foreground} "Default" Inter Medium 12/16P
+SYMBOL "State=Secondary" 78x22 stack=HORIZONTAL gap=4 pad=2/8/2/8 fill=#f5f5f5{mode/secondary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-0,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-0,5","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl"}
+  FRAME "Text" 62x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Secondary" 62x16 fill=#0a0a0a{mode/secondary-foreground} "Secondary" Inter Medium 12/16P
+SYMBOL "State=Destructive" 83x22 stack=HORIZONTAL gap=4 pad=2/8/2/8 fill=#e7000b1a{mode/destructive-subtle} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-0,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-0,5","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl"}
+  FRAME "Text" 67x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Destructive" 67x16 fill=#e7000b{mode/text-destructive} "Destructive" Inter Medium 12/16P
+SYMBOL "State=Outline" 58x22 stack=HORIZONTAL gap=4 pad=2/8/2/8 stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-0,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-0,5","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 42x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Outline" 42x16 fill=#0a0a0a{mode/foreground} "Outline" Inter Medium 12/16P
+SYMBOL "State=Ghost" 51x22 stack=HORIZONTAL gap=4 pad=2/8/2/8 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-0,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-0,5","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 35x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Ghost" 35x16 fill=#0a0a0a{mode/foreground} "Ghost" Inter Medium 12/16P
+
+######## Breadcrumb :: BreadcrumbItem (1871:361)
+SYMBOL "State=Default, Dir=LTR" 58x20 stack=HORIZONTAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+  TEXT "Home" 40x20 fill=#737373{mode/muted-foreground} "Home" Inter Regular 14/20P
+  INSTANCE "lucide/chevron-down" 14x14 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+
+######## Button :: Button (1872:3230)
+SYMBOL "Variant=Default, Size=xs, State=Default, Roudness=Default" 55x24 stack=HORIZONTAL gap=4 pad=/8//8 fill=#171717{mode/primary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","HEIGHT":"tw/height/h-6","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm"}
+  FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 39x16 fill=#fafafa{mode/primary-foreground} "Button" Inter Medium 12/16P
+SYMBOL "Variant=Default, Size=sm, State=Default, Roudness=Default" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#171717{mode/primary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm"}
+  FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 39x16 fill=#fafafa{mode/primary-foreground} "Button" Inter Medium 12/16P
+SYMBOL "Variant=Default, Size=default, State=Default, Roudness=Default" 65x32 stack=HORIZONTAL gap=4 pad=/10//10 fill=#171717{mode/primary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  FRAME "Text" 45x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 45x20 fill=#fafafa{mode/primary-foreground} "Button" Inter Medium 14/20P
+SYMBOL "Variant=Default, Size=lg, State=Default, Roudness=Default" 65x36 stack=HORIZONTAL gap=4 pad=/10//10 fill=#171717{mode/primary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  FRAME "Text" 45x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 45x20 fill=#fafafa{mode/primary-foreground} "Button" Inter Medium 14/20P
+SYMBOL "Variant=Outline, Size=xs, State=Default, Roudness=Default" 55x24 stack=HORIZONTAL gap=4 pad=/8//8 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","HEIGHT":"tw/height/h-6","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 39x16 fill=#0a0a0a{mode/foreground} "Button" Inter Medium 12/16P
+SYMBOL "Variant=Outline, Size=sm, State=Default, Roudness=Default" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 39x16 fill=#0a0a0a{mode/foreground} "Button" Inter Medium 12/16P
+
+######## Button Group :: ButtonGroupButton (1882:4083)
+SYMBOL "Variant=Outline, Size=sm, State=Default, Position=Left, Roundness=Default" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 39x16 fill=#0a0a0a{mode/foreground} "Button" Inter Medium 12/16P
+SYMBOL "Variant=Outline, Size=default, State=Default, Position=Left, Roundness=Default" 65x32 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 45x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 45x20 fill=#0a0a0a{mode/foreground} "Button" Inter Medium 14/20P
+SYMBOL "Variant=Outline, Size=large, State=Default, Position=Left, Roundness=Default" 65x36 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 45x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 45x20 fill=#0a0a0a{mode/foreground} "Button" Inter Medium 14/20P
+SYMBOL "Variant=Outline, Size=sm, State=Default, Position=Middle, Roundness=Default" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 39x16 fill=#0a0a0a{mode/foreground} "Button" Inter Medium 12/16P
+SYMBOL "Variant=Outline, Size=default, State=Default, Position=Middle, Roundness=Default" 65x32 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 45x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 45x20 fill=#0a0a0a{mode/foreground} "Button" Inter Medium 14/20P
+SYMBOL "Variant=Outline, Size=large, State=Default, Position=Middle, Roundness=Default" 65x36 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 45x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Button" 45x20 fill=#0a0a0a{mode/foreground} "Button" Inter Medium 14/20P
+
+######## Button :: Icon Button (1892:615)
+SYMBOL "Variant=Default, Size=sm, State=Default, Roundness=Default" 28x28 stack=VERTICAL gap=10 pad=/10//10 fill=#171717{mode/primary} vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Default, Size=default, State=Default, Roundness=Default" 32x32 stack=VERTICAL gap=10 pad=/10//10 fill=#171717{mode/primary} vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Default, Size=lg, State=Default, Roundness=Default" 36x36 stack=VERTICAL gap=10 pad=/10//10 fill=#171717{mode/primary} vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-9","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=xs, State=Default, Roundness=Default" 24x24 stack=VERTICAL gap=10 pad=/8//8 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","WIDTH":"tw-width/w-6","HEIGHT":"tw/height/h-6","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 12x12 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=sm, State=Default, Roundness=Default" 28x28 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=default, State=Default, Roundness=Default" 32x32 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+
+######## Calendar :: Date (1901:1739)
+SYMBOL "State=Default, Position=Single, Size=sm" 28x28 stack=HORIZONTAL gap=10 pad=/// vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  TEXT "1" 7x20 fill=#0a0a0a{mode/foreground} "1" Inter Regular 14/20P
+SYMBOL "State=Selected, Position=Single, Size=sm" 28x28 stack=HORIZONTAL gap=10 pad=/// fill=#171717{mode/primary} vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  TEXT "1" 7x20 fill=#fafafa{mode/primary-foreground} "1" Inter Regular 14/20P
+SYMBOL "State=Default, Position=Left, Size=sm" 28x28 stack=HORIZONTAL gap=10 pad=/// vars={"R":"mode/radius-lg","R":"mode/radius-lg"}
+  TEXT "1" 7x20 fill=#0a0a0a{mode/foreground} "1" Inter Regular 14/20P
+SYMBOL "State=Selected, Position=Left, Size=sm" 28x28 stack=HORIZONTAL gap=10 pad=/// fill=#171717{mode/primary} vars={"R":"mode/radius-lg","R":"mode/radius-lg"}
+  TEXT "1" 7x20 fill=#fafafa{mode/primary-foreground} "1" Inter Regular 14/20P
+SYMBOL "State=Default, Position=Middle, Size=sm" 28x28 stack=HORIZONTAL gap=10 pad=///
+  TEXT "1" 7x20 fill=#0a0a0a{mode/foreground} "1" Inter Regular 14/20P
+SYMBOL "State=Selected, Position=Middle, Size=sm" 28x28 stack=HORIZONTAL gap=10 pad=/// fill=#171717{mode/primary}
+  TEXT "1" 7x20 fill=#fafafa{mode/primary-foreground} "1" Inter Regular 14/20P
+
+######## Input :: Input (1928:3990)
+SYMBOL "State=Default, Text=Placeholder, Dir=LTR, Roudness=Default" 320x32 stack=HORIZONTAL gap=8 pad=4/10/4/10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Group" 300x20 stack=HORIZONTAL gap=0 pad=///
+    FRAME "Input group addon" 128x20 stack=HORIZONTAL gap=10 pad=/4// vars={"STACK_PADDING_RIGHT":"tw/margin/ml-1"}
+      TEXT "Input group addon" 124x20 fill=#0a0a0a{mode/foreground} "Input group addon" Inter Medium 14/20P
+    FRAME "Input group control" 172x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Input group control" 172x20 fill=#737373{mode/muted-foreground} "Input group control" Inter Regular 14/20P
+SYMBOL "State=Default, Text=Active, Dir=LTR, Roudness=Default" 320x32 stack=HORIZONTAL gap=8 pad=4/10/4/10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Group" 300x20 stack=HORIZONTAL gap=0 pad=///
+    FRAME "Input group addon" 128x20 stack=HORIZONTAL gap=10 pad=/4// vars={"STACK_PADDING_RIGHT":"tw/margin/ml-1"}
+      TEXT "Input group addon" 124x20 fill=#0a0a0a{mode/foreground} "Input group addon" Inter Medium 14/20P
+    FRAME "Input group control" 172x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Input group control" 172x20 fill=#0a0a0a{mode/foreground} "Input group control" Inter Regular 14/20P
+SYMBOL "State=Destructive, Text=Placeholder, Dir=LTR, Roudness=Default" 320x32 stack=HORIZONTAL gap=8 pad=4/10/4/10 fill=#ffffff{mode/background} stroke=#e7000b{mode/text-destructive}@1 fx=DROP_SHADOW(0,1 2 0 #0000001a) vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Group" 300x20 stack=HORIZONTAL gap=0 pad=///
+    FRAME "Input group addon" 128x20 stack=HORIZONTAL gap=10 pad=/4// vars={"STACK_PADDING_RIGHT":"tw/margin/ml-1"}
+      TEXT "Input group addon" 124x20 fill=#0a0a0a{mode/foreground} "Input group addon" Inter Medium 14/20P
+    FRAME "Input group control" 172x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Input group control" 172x20 fill=#737373{mode/muted-foreground} "Input group control" Inter Regular 14/20P
+SYMBOL "State=Destructive, Text=Active, Dir=LTR, Roudness=Default" 320x32 stack=HORIZONTAL gap=8 pad=4/10/4/10 fill=#ffffff{mode/background} stroke=#e7000b{mode/text-destructive}@1 fx=DROP_SHADOW(0,0 0 3 #dc262633) vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Group" 300x20 stack=HORIZONTAL gap=0 pad=///
+    FRAME "Input group addon" 128x20 stack=HORIZONTAL gap=10 pad=/4// vars={"STACK_PADDING_RIGHT":"tw/margin/ml-1"}
+      TEXT "Input group addon" 124x20 fill=#0a0a0a{mode/foreground} "Input group addon" Inter Medium 14/20P
+    FRAME "Input group control" 172x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Input group control" 172x20 fill=#0a0a0a{mode/foreground} "Input group control" Inter Regular 14/20P
+
+######## Input :: FieldLabel (1928:3999)
+SYMBOL "State=Default, Dir=LTR" 68x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+  FRAME "Text" 68x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Field label" 68x20 fill=#0a0a0a{mode/foreground} "Field label" Inter Medium 14/20P
+    TEXT "*" 8x20 fill=#e7000b1a{mode/destructive-subtle} "*" Inter Medium 14/20P
+    TEXT "Action" 60x20 fill=#0a0a0a{mode/foreground} "Action" Inter Medium 14/20P
+SYMBOL "State=Destructive, Dir=LTR" 145x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+  FRAME "Text" 68x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Field label" 68x20 fill=#e7000b1a{mode/destructive-subtle} "Field label" Inter Medium 14/20P
+    TEXT "*" 8x20 fill=#e7000b1a{mode/destructive-subtle} "*" Inter Medium 14/20P
+    TEXT "Action" 69x20 fill=#0a0a0a{mode/foreground} "Action" Inter Medium 14/20P
+
+######## Input :: FieldDescription (1930:445)
+SYMBOL "Alignment=Left" 110x20 stack=HORIZONTAL gap=10 pad=///
+  TEXT "Field description" 110x20 fill=#737373{mode/muted-foreground} "Field description" Inter Medium 14/20P
+
+######## Card :: Card header (1932:860)
+SYMBOL "Type=Button, Dir=LTR" 368x68 stack=HORIZONTAL gap=4 pad=/16//16 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_RIGHT":"tw/padding/px-4"}
+  FRAME "Frame 12" 261x68 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Card title" 261x24 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Login to your account" 261x24 fill=#0a0a0a{mode/card-foreground} "Login to your account" Inter Semi Bold 14/20P
+    FRAME "Card description" 261x40 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Enter your email below to login to your account" 261x40 fill=#737373{mode/muted-foreground} "Enter your email below to login to your " Inter Regular 14/20P
+  INSTANCE "Button" 71x32 stack=HORIZONTAL gap=4 pad=/10//10 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> Variant=Link, Size=default, State=Default, Roudness=Default
+SYMBOL "Type=Badge, Dir=LTR" 368x68 stack=HORIZONTAL gap=4 pad=/16//16 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_RIGHT":"tw/padding/px-4"}
+  FRAME "Frame 12" 279x68 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Card title" 279x24 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Login to your account" 279x24 fill=#0a0a0a{mode/card-foreground} "Login to your account" Inter Medium 16/24P
+    FRAME "Card description" 279x40 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Enter your email below to login to your account" 279x40 fill=#737373{mode/muted-foreground} "Enter your email below to login to your " Inter Regular 14/20P
+  INSTANCE "Badge" 53x22 stack=HORIZONTAL gap=4 pad=2/8/2/8 fill=#f5f5f5{mode/secondary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-0,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-0,5","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl"} -> State=Secondary
+SYMBOL "Type=Image, Dir=None" 392x216 fill=IMAGE
+SYMBOL "Type=Button, Dir=Middle" 368x48 stack=HORIZONTAL gap=4 pad=/16//16 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_RIGHT":"tw/padding/px-4"}
+  FRAME "Frame 12" 336x48 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Card title" 336x24 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Login to your account" 336x24 fill=#0a0a0a{mode/card-foreground} "Login to your account" Inter Medium 16/24P
+    FRAME "Card description" 336x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Enter your email below to login to your account" 336x20 fill=#737373{mode/muted-foreground} "Enter your email below to login to your " Inter Regular 14/20P
+SYMBOL "Type=Badge, Dir=Middle" 368x48 stack=HORIZONTAL gap=4 pad=/16//16 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_RIGHT":"tw/padding/px-4"}
+  FRAME "Frame 12" 336x48 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Card title" 336x24 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Login to your account" 336x24 fill=#0a0a0a{mode/card-foreground} "Login to your account" Inter Medium 16/24P
+    FRAME "Card description" 336x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Enter your email below to login to your account" 336x20 fill=#737373{mode/muted-foreground} "Enter your email below to login to your " Inter Regular 14/20P
+
+######## Carousel :: Card (1936:552)
+SYMBOL "Layout=Vertical" 117x157 stack=HORIZONTAL gap=10 pad=16//16/ fill=#ffffff{mode/card} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_TOP":"tw/padding/py-4","STACK_PADDING_BOTTOM":"tw/padding/py-4","R":"mode/radius-xl","R":"mode/radius-xl","R":"mode/radius-xl","R":"mode/radius-xl","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Card content" 117x125 stack=HORIZONTAL gap=10 pad=24/24/24/24 vars={"STACK_PADDING_LEFT":"tw/padding/p-6","STACK_PADDING_TOP":"tw/padding/p-6","STACK_PADDING_RIGHT":"tw/padding/p-6","STACK_PADDING_BOTTOM":"tw/padding/p-6"}
+    FRAME "Number" 69x32 stack=VERTICAL gap=10 pad=///
+      TEXT "1" 69x32 fill=#0a0a0a{mode/card-foreground} "1" Inter Semi Bold 24/32P
+SYMBOL "Layout=Horizontal" 211x116 stack=HORIZONTAL gap=10 pad=16//16/ fill=#ffffff{mode/card} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_TOP":"tw/padding/py-4","STACK_PADDING_BOTTOM":"tw/padding/py-4","R":"mode/radius-xl","R":"mode/radius-xl","R":"mode/radius-xl","R":"mode/radius-xl","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Frame 22" 211x84 stack=HORIZONTAL gap=10 pad=24/24/24/24 vars={"STACK_PADDING_LEFT":"tw/padding/p-6","STACK_PADDING_TOP":"tw/padding/p-6","STACK_PADDING_RIGHT":"tw/padding/p-6","STACK_PADDING_BOTTOM":"tw/padding/p-6"}
+    FRAME "Number" 163x36 stack=VERTICAL gap=10 pad=///
+      TEXT "1" 163x36 fill=#0a0a0a{mode/card-foreground} "1" Inter Semi Bold 30/36P
+
+######## Checkbox :: Checkbox (1939:2183)
+SYMBOL "Interaction=Default, Data state=Unchecked" 16x16 r=4 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+SYMBOL "Interaction=Default, Data state=Checked" 16x16 r=4 fill=#171717{mode/primary} vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/check" 14x14 vars={} -> lucide/check
+SYMBOL "Interaction=Invalid, Data state=Invalid-unchecked" 16x16 r=4 fill=#ffffff{mode/background} stroke=#e7000b{mode/text-destructive}@1 fx=DROP_SHADOW(0,0 0 3 #dc262633) vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+SYMBOL "Interaction=Invalid, Data state=Invalid-checked" 16x16 r=4 fill=#171717{mode/primary} fx=DROP_SHADOW(0,0 0 3 #dc262633) vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/check" 14x14 vars={} -> lucide/check
+
+######## Checkbox :: Checkbox (1944:482)
+SYMBOL "State=Default, Dir=LTR" 400x42 stack=VERTICAL gap=2 pad=/// vars={"STACK_SPACING":"tw/gap/gap-0,5"}
+  FRAME "Frame 30" 400x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+    INSTANCE "Checkbox" 16x16 r=4 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Interaction=Default, Data state=Unchecked
+    INSTANCE "FieldLabel" 376x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"} -> State=Default, Dir=LTR
+  FRAME "Frame 31" 400x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+    FRAME "Box" 16x16
+    INSTANCE "FieldDescription" 376x20 stack=HORIZONTAL gap=10 pad=/// -> Alignment=Left
+SYMBOL "State=Invalid, Dir=LTR" 400x42 stack=VERTICAL gap=2 pad=/// vars={"STACK_SPACING":"tw/gap/gap-0,5"}
+  FRAME "Frame 30" 400x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+    INSTANCE "Checkbox" 16x16 r=4 fill=#ffffff{mode/background} stroke=#e7000b{mode/text-destructive}@1 fx=DROP_SHADOW(0,0 0 3 #dc262633) vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Interaction=Invalid, Data state=Invalid-unchecked
+    INSTANCE "FieldLabel" 376x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"} -> State=Default, Dir=LTR
+  FRAME "Frame 31" 400x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+    FRAME "Box" 16x16
+    INSTANCE "FieldDescription" 376x20 stack=HORIZONTAL gap=10 pad=/// -> Alignment=Left
+
+######## Table :: Table head (1945:4070)
+SYMBOL "Dir=LTR, State=Default" 90x40 stack=HORIZONTAL gap=6 pad=/8//8 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","HEIGHT":"tw/height/h-10"}
+  TEXT "Table head" 74x20 fill=#0a0a0a{mode/foreground} "Table head" Inter Medium 14/20P
+
+######## Table :: Table cell (1945:4087)
+SYMBOL "Dir=LTR, State=Default" 80x37 stack=HORIZONTAL gap=10 pad=8/8/8/8 vars={"STACK_PADDING_LEFT":"tw/padding/p-2","STACK_PADDING_TOP":"tw/padding/p-2","STACK_PADDING_RIGHT":"tw/padding/p-2","STACK_PADDING_BOTTOM":"tw/padding/p-2"}
+  TEXT "Table cell" 64x20 fill=#0a0a0a{mode/foreground} "Table cell" Inter Medium 14/20P
+
+######## Combobox :: ComboboxChip (1952:1633)
+SYMBOL "Dir=LTR, State=Default" 84x21 stack=HORIZONTAL gap=4 pad=/6//6 fill=#f5f5f5{mode/muted} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-1,5","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm"}
+  TEXT "Sveltekit" 50x16 fill=#0a0a0a{mode/foreground} "Sveltekit" Inter Regular 14/20P
+  INSTANCE "Icon Button" 24x24 stack=VERTICAL gap=10 pad=/8//8 vars={"STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","WIDTH":"tw-width/w-6","HEIGHT":"tw/height/h-6","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=xs, State=Default, Roundness=Default
+
+######## Combobox :: ComboboxItem (1953:2539)
+SYMBOL "State=Default, Dir=LTR" 192x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"}
+  FRAME "Item content" 154x20 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Item title" 154x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Item title" 154x20 fill=#0a0a0a{mode/popover-foreground} "Item title" Inter Regular 14/20P
+      TEXT "Item description" 154x16 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+  INSTANCE "lucide/check" 16x16 vars={} -> lucide/check
+
+######## Combobox :: ComboboxList (1961:1118)
+SYMBOL "Type=Default" 214x140 stack=VERTICAL gap=0 pad=/// vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "lucide/chevron-down" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+SYMBOL "Type=Seperator" 214x252 stack=VERTICAL gap=0 pad=/// vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Group" 214x252 stack=VERTICAL gap=0 pad=///
+    FRAME "Combobox group" 214x172 stack=VERTICAL gap=0 pad=4/4//4 vars={"STACK_PADDING_LEFT":"tw/padding/p-1","STACK_PADDING_TOP":"tw/padding/pt-1","STACK_PADDING_RIGHT":"tw/padding/p-1"}
+      INSTANCE "ComboboxLabel" 206x28 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "Seperator" 214x8 stack=VERTICAL gap=10 pad=4//4/ vars={"STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_BOTTOM":"tw/padding/py-1"} -> Direction=Horizontal
+    FRAME "Combobox group" 214x168 stack=VERTICAL gap=0 pad=/4//4 vars={"STACK_PADDING_LEFT":"tw/padding/p-1","STACK_PADDING_RIGHT":"tw/padding/p-1"}
+      INSTANCE "ComboboxLabel" 206x28 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "Seperator" 214x8 stack=VERTICAL gap=10 pad=4//4/ vars={"STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_BOTTOM":"tw/padding/py-1"} -> Direction=Horizontal
+    FRAME "Combobox group" 214x172 stack=VERTICAL gap=0 pad=/4/4/4 vars={"STACK_PADDING_LEFT":"tw/padding/p-1","STACK_PADDING_RIGHT":"tw/padding/p-1","STACK_PADDING_BOTTOM":"tw/padding/pb-1"}
+      INSTANCE "ComboboxLabel" 206x28 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> Dir=LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+      INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+    INSTANCE "lucide/chevron-down" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+SYMBOL "Type=Search" 214x268 stack=VERTICAL gap=0 pad=/// vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Wrapper" 214x36 stack=VERTICAL gap=10 pad=4/4//4 vars={"STACK_PADDING_LEFT":"tw/padding/px-1","STACK_PADDING_TOP":"tw/padding/pt-1","STACK_PADDING_RIGHT":"tw/padding/px-1"}
+    INSTANCE "Input" 206x32 stack=HORIZONTAL gap=8 pad=4/10/4/10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> State=Default, Text=Placeholder, Dir=LTR, Roudness=Default
+  FRAME "Combobox group" 214x232 stack=VERTICAL gap=0 pad=4/4/4/4 vars={"STACK_PADDING_LEFT":"tw/padding/p-1","STACK_PADDING_TOP":"tw/padding/p-1","STACK_PADDING_RIGHT":"tw/padding/p-1","STACK_PADDING_BOTTOM":"tw/padding/p-1"}
+    INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "ComboboxItem" 206x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    INSTANCE "lucide/chevron-down" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+SYMBOL "Type=Label" 214x252 stack=VERTICAL gap=0 pad=/// vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Group" 214x252 stack=VERTICAL gap=0 pad=///
+    FRAME "Combobox group" 214x168 stack=VERTICAL gap=0 pad=///
+      INSTANCE "ComboboxLabel" 214x28 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    FRAME "Combobox group" 214x168 stack=VERTICAL gap=0 pad=///
+      INSTANCE "ComboboxLabel" 214x28 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+    FRAME "Combobox group" 214x168 stack=VERTICAL gap=0 pad=///
+      INSTANCE "ComboboxLabel" 214x28 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> Dir=LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+      INSTANCE "ComboboxItem" 214x28 stack=HORIZONTAL gap=8 pad=4/8/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/pr-2","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> ComboboxItem/Default/One/LTR
+    INSTANCE "lucide/chevron-down" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+
+######## Command :: CommandItem (1970:1232)
+SYMBOL "State=Default, Dir=LTR" 457x32 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm"}
+  INSTANCE "lucide/user-round" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/user-round
+  FRAME "Text" 43x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Profile" 43x20 fill=#0a0a0a{mode/foreground} "Profile" Inter Regular 14/20P
+  FRAME "Command shortcut" 366x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "⌘P" 20x16 fill=#737373{mode/muted-foreground} "⌘P" Inter Regular 12/16P
+
+######## Combobox :: ComboboxLabel (1970:1343)
+SYMBOL "Dir=LTR" 192x28 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"}
+  TEXT "Combobox label" 176x16 fill=#737373{mode/muted-foreground} "Combobox label" Inter Regular 14/20P
+
+######## Command :: CMDKGroupHeading (1970:1400)
+SYMBOL "Dir=LTR" 228x28 stack=VERTICAL gap=10 pad=6/8/6/8 vars={"STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5"}
+  FRAME "Text" 212x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Suggestions" 212x16 fill=#737373{mode/muted-foreground} "Suggestions" Inter Regular 12/16P
+
+######## Textarea :: Textarea (1984:1854)
+SYMBOL "State=Default, Dir=LTR" 360x64 stack=VERTICAL gap=0 pad=8/10/8/10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2","HEIGHT":"tw/min-height/min-h-16","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "Textarea" 340x48 stack=HORIZONTAL gap=0 pad=/// -> State=Placeholder, Text alignment=Left
+  FRAME "Resize" 7x7 op=0.5 vars={"OPACITY":"tw/opacity/opacity-50"}
+    LINE "Line 1" 10x0 stroke=#737373{mode/muted-foreground}@1
+    LINE "Line 2" 4x0 stroke=#737373{mode/muted-foreground}@1
+SYMBOL "State=Destructive, Dir=LTR" 360x64 stack=VERTICAL gap=0 pad=8/10/8/10 fill=#ffffff{mode/background} stroke=#e7000b{mode/text-destructive}@1 fx=DROP_SHADOW(0,0 0 3 #dc262633) vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2","HEIGHT":"tw/min-height/min-h-16","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "Textarea" 340x48 stack=HORIZONTAL gap=0 pad=/// -> State=Placeholder, Text alignment=Left
+  FRAME "Resize" 7x7 op=0.5 vars={"OPACITY":"tw/opacity/opacity-50"}
+    LINE "Line 1" 10x0 stroke=#737373{mode/muted-foreground}@1
+    LINE "Line 2" 4x0 stroke=#737373{mode/muted-foreground}@1
+
+######## Tooltip :: Tooltip (1987:1467)
+SYMBOL "Placement=Top" 69x36 stack=VERTICAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+  FRAME "Tooltip" 69x36 stack=HORIZONTAL gap=8 pad=8/12/8/12 fill=#171717{mode/primary} vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+    FRAME "Tooltip content" 45x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Add to library" 45x20 fill=#fafafa{mode/primary-foreground} "Tooltip" Inter Regular 14/20P
+  VECTOR "Vector 2" 10x6 r=0.5 fill=#171717{mode/primary}
+SYMBOL "Placement=Bottom" 69x36 stack=VERTICAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+  FRAME "Tooltip" 69x36 stack=HORIZONTAL gap=8 pad=8/12/8/12 fill=#171717{mode/primary} fx=DROP_SHADOW(0,2 4 -2 #0000001a),DROP_SHADOW(0,4 6 -1 #0000001a) vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+    FRAME "Tooltip content" 45x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Add to library" 45x20 fill=#fafafa{mode/primary-foreground} "Tooltip" Inter Regular 14/20P
+  VECTOR "Vector 2" 10x6 r=0.5 fill=#171717{mode/primary}
+SYMBOL "Placement=Left" 69x36 stack=VERTICAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+  FRAME "Tooltip" 69x36 stack=HORIZONTAL gap=8 pad=8/12/8/12 fill=#171717{mode/primary} fx=DROP_SHADOW(0,2 4 -2 #0000001a),DROP_SHADOW(0,4 6 -1 #0000001a) vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+    FRAME "Tooltip content" 45x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Add to library" 45x20 fill=#fafafa{mode/primary-foreground} "Tooltip" Inter Regular 14/20P
+  VECTOR "Vector 2" 10x6 r=0.5 fill=#171717{mode/primary}
+
+######## Toggle & Toggle Group :: Toggle (1988:5238)
+SYMBOL "Variant=Outline, Size=sm, State=Off, Position=Single" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Toggle" 39x16 fill=#0a0a0a{mode/foreground} "Toggle" Inter Medium 12/16P
+SYMBOL "Variant=Outline, Size=default, State=Off, Position=Single" 66x32 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 46x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Toggle" 46x20 fill=#0a0a0a{mode/foreground} "Toggle" Inter Medium 14/20P
+SYMBOL "Variant=Outline, Size=large, State=Off, Position=Single" 66x36 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 46x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Toggle" 46x20 fill=#0a0a0a{mode/foreground} "Toggle" Inter Medium 14/20P
+SYMBOL "Variant=Outline, Size=sm, State=Off, Position=Left" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 39x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Toggle" 39x16 fill=#0a0a0a{mode/foreground} "Toggle" Inter Medium 12/16P
+SYMBOL "Variant=Outline, Size=default, State=Off, Position=Left" 66x32 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 46x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Toggle" 46x20 fill=#0a0a0a{mode/foreground} "Toggle" Inter Medium 14/20P
+SYMBOL "Variant=Outline, Size=large, State=Off, Position=Left" 66x36 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 46x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Toggle" 46x20 fill=#0a0a0a{mode/foreground} "Toggle" Inter Medium 14/20P
+
+######## Tabs :: Tab (2003:2319)
+SYMBOL "Variant=Default, Selected=Off, State=Default, Dir=LTR" 67x25 stack=HORIZONTAL gap=6 pad=4/10/4/10 fx=DROP_SHADOW(0,1 3 0 #0000001a) vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/circle-check
+  FRAME "Text" 25x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Tab" 25x20 fill=#737373{mode/muted-foreground} "Tab" Inter Medium 14/20P
+SYMBOL "Variant=Underline, Selected=Off, State=Default, Dir=LTR" 67x25 stack=HORIZONTAL gap=6 pad=4/10/4/10 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/circle-check
+  FRAME "Text" 25x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Tab" 25x20 fill=#737373{mode/muted-foreground} "Tab" Inter Medium 14/20P
+SYMBOL "Variant=Default, Selected=On, State=Default, Dir=LTR" 67x25 stack=HORIZONTAL gap=6 pad=4/10/4/10 fill=#ffffff{mode/background} fx=DROP_SHADOW(0,1 3 0 #0000001a) vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/circle-check
+  FRAME "Text" 25x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Tab" 25x20 fill=#0a0a0a{mode/foreground} "Tab" Inter Medium 14/20P
+SYMBOL "Variant=Underline, Selected=On, State=Default, Dir=LTR" 67x29 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+  FRAME "Tab" 67x25 stack=HORIZONTAL gap=6 pad=4/10/4/10 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+    INSTANCE "lucide/circle-check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/circle-check
+    FRAME "Text" 25x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Tab" 25x20 fill=#0a0a0a{mode/foreground} "Tab" Inter Medium 14/20P
+  LINE "Line 3" 67x0 stroke=#0a0a0a{mode/foreground}@1 vars={"STROKE_WEIGHT":"mode/border-width"}
+
+######## Switch :: Switch (2004:1928)
+SYMBOL "Size=Small, State=Default, Data state=Unchecked" 24x14 stack=HORIZONTAL gap=10 pad=1/1/1/1 fill=#e5e5e5{mode/input} vars={"STACK_PADDING_LEFT":"tw/padding/p-px","STACK_PADDING_TOP":"tw/padding/p-px","STACK_PADDING_RIGHT":"tw/padding/p-px","STACK_PADDING_BOTTOM":"tw/padding/p-px","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  FRAME "Switch" 12x12 fill=#ffffff{mode/background} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Size=Default, State=Default, Data state=Unchecked" 32x18 stack=HORIZONTAL gap=10 pad=1/1/1/1 fill=#e5e5e5{mode/input} vars={"STACK_PADDING_LEFT":"tw/padding/p-px","STACK_PADDING_TOP":"tw/padding/p-px","STACK_PADDING_RIGHT":"tw/padding/p-px","STACK_PADDING_BOTTOM":"tw/padding/p-px","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  FRAME "Switch" 16x16 fill=#ffffff{mode/background} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Size=Small, State=Destructive, Data state=Unchecked" 24x14 stack=HORIZONTAL gap=10 pad=1/1/1/1 fill=#e5e5e5{mode/input} stroke=#e7000b{mode/text-destructive}@1 vars={"STACK_PADDING_LEFT":"tw/padding/p-px","STACK_PADDING_TOP":"tw/padding/p-px","STACK_PADDING_RIGHT":"tw/padding/p-px","STACK_PADDING_BOTTOM":"tw/padding/p-px","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  FRAME "Switch" 12x12 fill=#ffffff{mode/background} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Size=Default, State=Destructive, Data state=Unchecked" 32x18 stack=HORIZONTAL gap=10 pad=1/1/1/1 fill=#e5e5e5{mode/input} stroke=#e7000b{mode/text-destructive}@1 vars={"STACK_PADDING_LEFT":"tw/padding/p-px","STACK_PADDING_TOP":"tw/padding/p-px","STACK_PADDING_RIGHT":"tw/padding/p-px","STACK_PADDING_BOTTOM":"tw/padding/p-px","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  FRAME "Switch" 16x16 fill=#ffffff{mode/background} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Size=Small, State=Default, Data state=Checked" 24x14 stack=HORIZONTAL gap=10 pad=1/1/1/1 fill=#171717{mode/primary} vars={"STACK_PADDING_LEFT":"tw/padding/p-px","STACK_PADDING_TOP":"tw/padding/p-px","STACK_PADDING_RIGHT":"tw/padding/p-px","STACK_PADDING_BOTTOM":"tw/padding/p-px","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  FRAME "Switch" 12x12 fill=#fafafa{mode/primary-foreground} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Size=Default, State=Default, Data state=Checked" 32x18 stack=HORIZONTAL gap=10 pad=1/1/1/1 fill=#171717{mode/primary} vars={"STACK_PADDING_LEFT":"tw/padding/p-px","STACK_PADDING_TOP":"tw/padding/p-px","STACK_PADDING_RIGHT":"tw/padding/p-px","STACK_PADDING_BOTTOM":"tw/padding/p-px","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  FRAME "Switch" 16x16 fill=#fafafa{mode/primary-foreground} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+
+######## Spinner :: Spinner (2009:425)
+SYMBOL "Size=size-3" 12x12 stack=HORIZONTAL gap=10 pad=///
+  INSTANCE "lucide/loader-circle" 12x12 vars={"WIDTH":"tw/size/size-3","HEIGHT":"tw/size/size-3","BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/loader-circle
+SYMBOL "Size=size-4" 16x16 stack=HORIZONTAL gap=10 pad=///
+  INSTANCE "lucide/loader-circle" 16x16 vars={"WIDTH":"tw/size/size-4","HEIGHT":"tw/size/size-4","BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/loader-circle
+SYMBOL "Size=size-5" 20x20 stack=HORIZONTAL gap=10 pad=///
+  INSTANCE "lucide/loader-circle" 20x20 vars={"WIDTH":"tw/size/size-5","HEIGHT":"tw/size/size-5","BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/loader-circle
+SYMBOL "Size=size-6" 24x24 stack=HORIZONTAL gap=10 pad=///
+  INSTANCE "lucide/loader-circle" 24x24 vars={"WIDTH":"tw/size/size-6","HEIGHT":"tw/size/size-6","BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/loader-circle
+
+######## Slider :: SliderThumb (2013:282)
+SYMBOL "State=Default" 12x12 fill=#ffffff{tw/colors/white} stroke=#737373{mode/ring}@1 vars={"R":"Border radius/rounded-full","R":"Border radius/rounded-full","R":"Border radius/rounded-full","R":"Border radius/rounded-full","BORDER_TOP_WEIGHT":"tw/border-width/border","BORDER_BOTTOM_WEIGHT":"tw/border-width/border","BORDER_LEFT_WEIGHT":"tw/border-width/border","BORDER_RIGHT_WEIGHT":"tw/border-width/border"}
+
+######## Slider :: SliderTrack (2015:429)
+SYMBOL "Orientation=Horizontal" 100x4 fill=#f5f5f5{mode/muted} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Orientation=Vertical" 4x320 fill=#f5f5f5{mode/muted} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+
+######## Slider :: SliderRange (2015:434)
+SYMBOL "Orientation=Horizontal" 140x4 fill=#171717{mode/primary}
+SYMBOL "Orientation=Vertical" 4x140 fill=#171717{mode/primary}
+
+######## Skeleton :: Skeleton (2015:1045)
+SYMBOL "Skeleton=Avatar" 40x40 fill=#f5f5f5{mode/accent} vars={"WIDTH":"tw/size/size-10","HEIGHT":"tw/size/size-10","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Skeleton=Text" 290x16 fill=#f5f5f5{mode/accent} vars={"HEIGHT":"tw/height/h-4","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+SYMBOL "Skeleton=Card" 290x125 fill=#f5f5f5{mode/accent} vars={"R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+
+######## Sidebar :: SidebarHeader (2018:365)
+SYMBOL "Collapsed=True, State=Default" 48x48 stack=HORIZONTAL gap=8 pad=8/8/8/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-2","STACK_PADDING_TOP":"tw/padding/p-2","STACK_PADDING_RIGHT":"tw/padding/p-2","STACK_PADDING_BOTTOM":"tw/padding/p-2"}
+  INSTANCE "LeadingVisual" 32x32 stack=HORIZONTAL gap=10 pad=/// fill=#171717{mode/sidebar-primary} vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> Type=Icon
+SYMBOL "Collapsed=False, State=Default" 295x68 stack=VERTICAL gap=8 pad=8/8/8/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-2","STACK_PADDING_TOP":"tw/padding/p-2","STACK_PADDING_RIGHT":"tw/padding/p-2","STACK_PADDING_BOTTOM":"tw/padding/p-2"}
+  FRAME "Sidebar menu" 279x52 stack=HORIZONTAL gap=8 pad=8/8/8/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-2","STACK_PADDING_TOP":"tw/padding/p-2","STACK_PADDING_RIGHT":"tw/padding/p-2","STACK_PADDING_BOTTOM":"tw/padding/p-2","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+    INSTANCE "LeadingVisual" 32x32 stack=HORIZONTAL gap=10 pad=/// fill=#171717{mode/sidebar-primary} vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> Type=Icon
+    FRAME "Wrapper" 199x36 stack=VERTICAL gap=0 pad=///
+      TEXT "Acme Inc" 199x20 fill=#0a0a0a{mode/sidebar-foreground} "Acme Inc" Inter Semi Bold 14/20P
+      TEXT "Enterprise" 199x16 fill=#0a0a0a{mode/sidebar-foreground} "Enterprise" Inter Regular 12/16P
+    INSTANCE "lucide/chevrons-up-down" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevrons-up-down
+
+######## Sidebar :: LeadingVisual (2022:205)
+SYMBOL "Type=Icon" 32x32 stack=HORIZONTAL gap=10 pad=/// fill=#171717{mode/sidebar-primary} vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  INSTANCE "lucide/gallery-vertical-end" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/gallery-vertical-end
+SYMBOL "Type=Avatar" 32x32 stack=HORIZONTAL gap=10 pad=///
+  INSTANCE "Avatar" 32x32 vars={"WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"} -> Size=default, Type=Avatar badge, Dir=LTR
+
+######## Sidebar :: MenuButton (2023:271)
+SYMBOL "Menu button=True, State=Default" 32x32 stack=HORIZONTAL gap=8 pad=8/8/8/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-2","STACK_PADDING_TOP":"tw/padding/p-2","STACK_PADDING_RIGHT":"tw/padding/p-2","STACK_PADDING_BOTTOM":"tw/padding/p-2","HEIGHT":"tw/height/h-8","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+  INSTANCE "lucide/terminal" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/terminal
+SYMBOL "Menu button=False, State=Default" 239x32 stack=HORIZONTAL gap=8 pad=8/8/8/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-2","STACK_PADDING_TOP":"tw/padding/p-2","STACK_PADDING_RIGHT":"tw/padding/p-2","STACK_PADDING_BOTTOM":"tw/padding/p-2","HEIGHT":"tw/height/h-8","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+  INSTANCE "lucide/terminal" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/terminal
+  TEXT "Playground" 175x20 fill=#0a0a0a{mode/sidebar-foreground} "Playground" Inter Regular 14/20P
+  INSTANCE "lucide/chevron-right" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-right
+
+######## Sidebar :: SidebarGroupLabel (2026:283)
+SYMBOL "State=Default" 279x32 stack=HORIZONTAL gap=8 pad=/8//8 op=0.699999988079071 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","HEIGHT":"tw/height/h-8","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","OPACITY":"tw/opacity/opacity-70"}
+  TEXT "Platform" 263x16 fill=#0a0a0a{mode/sidebar-foreground} "Platform" Inter Regular 12/16P
+
+######## Sidebar :: SidebarMenuSubButton (2026:300)
+SYMBOL "State=Default" 231x28 stack=HORIZONTAL gap=8 pad=/8//8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","HEIGHT":"tw/height/h-7","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+  TEXT "History" 215x20 fill=#0a0a0a{mode/sidebar-foreground} "History" Inter Regular 14/20P
+
+######## Sheet :: SheetHeader (2055:1040)
+SYMBOL "Dir=LTR" 384x102 stack=VERTICAL gap=2 pad=16/16/16/16 vars={"STACK_SPACING":"tw/gap/gap-0,5","STACK_PADDING_LEFT":"tw/padding/p-4","STACK_PADDING_TOP":"tw/padding/p-4","STACK_PADDING_RIGHT":"tw/padding/p-4","STACK_PADDING_BOTTOM":"tw/padding/p-4"}
+  FRAME "Sheet title" 352x28 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Edit profile" 314x24 fill=#0a0a0a{mode/foreground} "Edit profile" Inter Medium 16/24P
+    INSTANCE "Icon Button" 28x28 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=sm, State=Default, Roundness=Default
+  FRAME "Sheet description" 352x40 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Make changes to your profile here. Click save when you're done." 352x40 fill=#737373{mode/muted-foreground} "Make changes to your profile here. Click" Inter Regular 14/20P
+
+######## Seperator :: Seperator (2056:1084)
+SYMBOL "Direction=Vertical" 0x100 stack=HORIZONTAL gap=10 pad=///
+  LINE "Seperator" 100x0 stroke=#e5e5e5{mode/border}@1 vars={"STROKE_WEIGHT":"mode/border-width"}
+SYMBOL "Direction=Horizontal" 120x0 stack=VERTICAL gap=10 pad=///
+  LINE "Seperator" 120x0 stroke=#e5e5e5{mode/border}@1 vars={"STROKE_WEIGHT":"mode/border-width"}
+
+######## Radio Group :: Radio (2064:573)
+SYMBOL "Interaction=Default, Data state=Unchecked" 16x16 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+SYMBOL "Interaction=Error, Data state=Invalid-unchecked" 16x16 fill=#ffffff{mode/background} stroke=#e7000b{mode/text-destructive}@1 fx=DROP_SHADOW(0,0 0 3 #dc262633) vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+SYMBOL "Interaction=Error disabled, Data state=Invalid-unchecked" 16x16 fill=#ffffff{mode/background} stroke=#e7000b{mode/text-destructive}@1 fx=DROP_SHADOW(0,0 0 3 #dc262633) op=0.5 vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width","OPACITY":"tw/opacity/opacity-50"}
+SYMBOL "Interaction=Default, Data state=Checked" 16x16 fill=#171717{mode/primary} stroke=#171717{mode/primary}@1 vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Absolute" 8x8 fill=#fafafa{mode/primary-foreground} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+SYMBOL "Interaction=Error, Data state=Invalid-checked" 16x16 fill=#171717{mode/primary} stroke=#171717{mode/primary}@1 fx=DROP_SHADOW(0,0 0 3 #dc262633) vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Absolute" 8x8 fill=#fafafa{mode/primary-foreground} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+SYMBOL "Interaction=Error disabled, Data state=Invalid-checked" 16x16 fill=#171717{mode/primary} stroke=#171717{mode/primary}@1 fx=DROP_SHADOW(0,0 0 3 #dc262633) op=0.5 vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width","OPACITY":"tw/opacity/opacity-50"}
+  FRAME "Absolute" 8x8 fill=#fafafa{mode/primary-foreground} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+
+######## Radio Group :: RadioGroup (2066:286)
+SYMBOL "State=Default, Dir=LTR" 264x42 stack=VERTICAL gap=2 pad=/// vars={"STACK_SPACING":"tw/gap/gap-0,5"}
+  FRAME "Group" 264x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+    INSTANCE "FieldLabel" 264x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"} -> State=Default, Dir=LTR
+  FRAME "Group" 264x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+    FRAME "Field description" 264x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Field description" 264x20 fill=#737373{mode/muted-foreground} "Field description" Inter Regular 14/20P
+SYMBOL "State=Invalid, Dir=LTR" 264x42 stack=VERTICAL gap=2 pad=/// vars={"STACK_SPACING":"tw/gap/gap-0,5"}
+  FRAME "Group" 264x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+    INSTANCE "FieldLabel" 264x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"} -> State=Default, Dir=LTR
+  FRAME "Group" 264x20 stack=HORIZONTAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+    FRAME "Field description" 264x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Field description" 264x20 fill=#737373{mode/muted-foreground} "Field description" Inter Regular 14/20P
+
+######## Scroll-area :: Scrollbar (2070:219)
+SYMBOL "Orientation=Vertical" 6x48 fill=#e5e5e5{mode/border} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Orientation=Horizontal" 48x6 fill=#e5e5e5{mode/border} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Orientation=Orientation3" 60x6 fill=#e5e5e5{mode/border} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+
+######## Navigation Menu :: NavigationMenuItem (2111:6527)
+SYMBOL "State=Default, Dir=LTR" 290x60 stack=VERTICAL gap=4 pad=8/16/8/16 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-4","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+  TEXT "Menu item trigger" 258x20 fill=#0a0a0a{mode/foreground} "Menu item trigger" Inter Medium 14/20P
+  TEXT "Menu item content" 258x20 fill=#737373{mode/muted-foreground} "Menu item content" Inter Medium 14/20P
+
+######## Item :: Item (2118:8884)
+SYMBOL "Type=Outline, State=Default, Size=Default, Dir=LTR" 511x66 stack=HORIZONTAL gap=10 pad=10/12/10/12 stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2,5","STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Item content" 487x46 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Item title" 487x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Create an account" 487x20 fill=#0a0a0a{mode/card-foreground} "Item title" Inter Medium 14/20P
+    FRAME "Item description" 487x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Item description" 487x20 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    TEXT "Item description" 107x20 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    INSTANCE "Button" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Outline, Size=sm, State=Default, Roudness=Default
+SYMBOL "Type=Default, State=Default, Size=Default, Dir=LTR" 511x66 stack=HORIZONTAL gap=10 pad=10/12/10/12 vars={"STACK_SPACING":"tw/gap/gap-2,5","STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Item content" 487x46 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Item title" 487x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Create an account" 487x20 fill=#0a0a0a{mode/card-foreground} "Item title" Inter Medium 14/20P
+    FRAME "Item description" 487x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Item description" 487x20 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    TEXT "Item description" 107x20 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    INSTANCE "Button" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Outline, Size=sm, State=Default, Roudness=Default
+SYMBOL "Type=Muted, State=Default, Size=Default, Dir=LTR" 511x66 stack=HORIZONTAL gap=10 pad=10/12/10/12 fill=#f5f5f5{mode/muted} vars={"STACK_SPACING":"tw/gap/gap-2,5","STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Item content" 487x46 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Item title" 487x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Create an account" 487x20 fill=#0a0a0a{mode/card-foreground} "Item title" Inter Medium 14/20P
+    FRAME "Item description" 487x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Item description" 487x20 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    TEXT "Item description" 107x20 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    INSTANCE "Button" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Outline, Size=sm, State=Default, Roudness=Default
+SYMBOL "Type=Muted, State=Default, Size=Extra small, Dir=LTR" 511x56 stack=HORIZONTAL gap=10 pad=8/10/8/10 fill=#f5f5f5{mode/muted} vars={"STACK_SPACING":"tw/gap/gap-2,5","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Item content" 491x40 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Item title" 491x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Create an account" 491x20 fill=#0a0a0a{mode/card-foreground} "Item title" Inter Medium 14/20P
+    FRAME "Item description" 491x16 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Item description" 491x16 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    TEXT "Item description" 107x20 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    INSTANCE "Button" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Outline, Size=sm, State=Default, Roudness=Default
+SYMBOL "Type=Default, State=Default, Size=Extra small, Dir=LTR" 511x56 stack=HORIZONTAL gap=10 pad=8/10/8/10 vars={"STACK_SPACING":"tw/gap/gap-2,5","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Item content" 491x40 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Item title" 491x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Create an account" 491x20 fill=#0a0a0a{mode/card-foreground} "Item title" Inter Medium 14/20P
+    FRAME "Item description" 491x16 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Item description" 491x16 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    TEXT "Item description" 107x20 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    INSTANCE "Button" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Outline, Size=sm, State=Default, Roudness=Default
+SYMBOL "Type=Outline, State=Default, Size=Extra small, Dir=LTR" 511x56 stack=HORIZONTAL gap=10 pad=8/10/8/10 stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2,5","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Item content" 491x40 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Item title" 491x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Create an account" 491x20 fill=#0a0a0a{mode/card-foreground} "Item title" Inter Medium 14/20P
+    FRAME "Item description" 491x16 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Item description" 491x16 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    TEXT "Item description" 107x20 fill=#737373{mode/muted-foreground} "Item description" Inter Regular 14/20P
+    INSTANCE "Button" 59x28 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Outline, Size=sm, State=Default, Roudness=Default
+
+######## Avatar :: AvatarGroup (2118:11510)
+SYMBOL "Dir=LTR" 104x32 stack=HORIZONTAL gap=-8 pad=/// vars={"STACK_SPACING":"tw/space/-space-x-2"}
+  INSTANCE "Avatar" 32x32 vars={"WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"} -> Size=default, Dir=LTR
+  INSTANCE "Avatar" 32x32 vars={"WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"} -> Size=default, Dir=LTR
+  INSTANCE "Avatar" 32x32 vars={"WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"} -> Size=default, Dir=LTR
+  INSTANCE "Avatar" 32x32 stack=VERTICAL gap=10 pad=10/10/10/10 fill=#f5f5f5{mode/muted} stroke=#ffffff{mode/background}@1 vars={"WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Size=default, Type=Count
+
+######## Collapsible :: Collapsible (2124:440)
+SYMBOL "Dir=LTR" 183x32 stack=HORIZONTAL gap=29 pad=/16//16 vars={"STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_RIGHT":"tw/padding/px-4"}
+  FRAME "H4" 119x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Header" 119x20 fill=#0a0a0a{mode/foreground} "Header" Inter Semi Bold 14/20P
+  INSTANCE "Icon Button" 32x32 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=default, State=Default, Roundness=Default
+
+######## Collapsible :: CollapsibleContent (2124:2672)
+SYMBOL "Dir=LTR, Variant=Key-value" 366x36 stack=HORIZONTAL gap=10 pad=8/16/8/16 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-4","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Label" 36x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Label" 36x20 fill=#737373{mode/muted-foreground} "Label" Inter Regular 14/20P
+  FRAME "Value" 38x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Value" 38x20 fill=#0a0a0a{mode/foreground} "Value" Inter Regular 14/20P
+SYMBOL "Dir=LTR, Variant=Title-description" 366x56 stack=VERTICAL gap=0 pad=8/16/8/16 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-4","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Value" 334x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Value" 334x20 fill=#0a0a0a{mode/foreground} "Value" Inter Medium 14/20P
+  FRAME "Label" 334x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Description" 334x20 fill=#737373{mode/muted-foreground} "Description" Inter Regular 14/20P
+
+######## Contex Menu :: Menuitem (2127:1965)
+SYMBOL "Variant=Default, State=Default, Dir=LTR" 200x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+  INSTANCE "lucide/check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/check
+  FRAME "Label" 119x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Label" 36x20 fill=#0a0a0a{mode/popover-foreground} "Label" Inter Regular 14/20P
+  FRAME "Context-menu-shortcut" 19x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "⌘L" 19x16 fill=#737373{mode/muted-foreground} "⌘L" Inter Regular 12/16P
+  INSTANCE "lucide/check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/check
+SYMBOL "Variant=Default, State=Destructive, Dir=LTR" 200x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md"}
+  INSTANCE "lucide/check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/check
+  FRAME "Label" 119x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Label" 36x20 fill=#e7000b1a{mode/destructive-subtle} "Label" Inter Regular 14/20P
+  FRAME "Context-menu-shortcut" 19x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "⌘L" 19x16 fill=#737373{mode/muted-foreground} "⌘L" Inter Regular 12/16P
+  INSTANCE "lucide/check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/check
+
+######## Contex Menu :: Context-menu-label (2128:2308)
+SYMBOL "Dir=LTR" 110x24 stack=HORIZONTAL gap=0 pad=4/6/4/6 vars={"STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm"}
+  FRAME "Text" 98x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Back" 98x16 fill=#737373{mode/muted-foreground} "Back" Inter Medium 12/16P
+
+######## Dialog :: Dialog header (2136:6736)
+SYMBOL "Dir=LTR" 368x52 stack=HORIZONTAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+  FRAME "Dialog header" 368x52 stack=VERTICAL gap=8 pad=/// vars={"STACK_SPACING":"tw/gap/gap-2"}
+    FRAME "Dialog title" 368x24 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Login to your account" 352x24 fill=#0a0a0a{mode/popover-foreground} "Login to your account" Inter Medium 16/24P
+      INSTANCE "lucide/x" 16x16 vars={} -> lucide/x
+    FRAME "Dialog description" 368x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Enter your email below to login to your account" 368x20 fill=#737373{mode/muted-foreground} "Enter your email below to login to your " Inter Regular 14/20P
+
+######## Dialog :: DialogFooter (2136:7033)
+SYMBOL "Dir=LTR" 385x64 stack=HORIZONTAL gap=8 pad=16/16/16/16 fill=#f5f5f580 stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-4","STACK_PADDING_TOP":"tw/padding/p-4","STACK_PADDING_RIGHT":"tw/padding/p-4","STACK_PADDING_BOTTOM":"tw/padding/p-4","R":"mode/radius-xl","R":"mode/radius-xl","BORDER_TOP_WEIGHT":"tw/border-width/border-t"}
+  INSTANCE "Button" 114x32 stack=HORIZONTAL gap=4 pad=/10//10 fill=#171717{mode/primary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> Variant=Default, Size=default, State=Default, Roudness=Default
+  INSTANCE "Button" 67x32 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Outline, Size=default, State=Default, Roudness=Default
+
+######## Drawer :: DrawerHeader (2138:1342)
+SYMBOL "Dir=LTR" 384x98 stack=VERTICAL gap=2 pad=16/16/16/16 vars={"STACK_SPACING":"tw/gap/gap-0,5","STACK_PADDING_LEFT":"tw/padding/p-4","STACK_PADDING_TOP":"tw/padding/p-4","STACK_PADDING_RIGHT":"tw/padding/p-4","STACK_PADDING_BOTTOM":"tw/padding/p-4"}
+  FRAME "Sheet title" 352x24 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Edit profile" 352x24 fill=#0a0a0a{mode/foreground} "Edit profile" Inter Medium 16/24P
+  FRAME "Sheet description" 352x40 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Make changes to your profile here. Click save when you're done." 352x40 fill=#737373{mode/muted-foreground} "Make changes to your profile here. Click" Inter Regular 14/20P
+SYMBOL "Dir=None" 384x98 stack=VERTICAL gap=2 pad=16/16/16/16 vars={"STACK_SPACING":"tw/gap/gap-0,5","STACK_PADDING_LEFT":"tw/padding/p-4","STACK_PADDING_TOP":"tw/padding/p-4","STACK_PADDING_RIGHT":"tw/padding/p-4","STACK_PADDING_BOTTOM":"tw/padding/p-4"}
+  FRAME "Sheet title" 352x24 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Edit profile" 352x24 fill=#0a0a0a{mode/foreground} "Edit profile" Inter Medium 16/24P
+  FRAME "Sheet description" 352x40 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Make changes to your profile here. Click save when you're done." 352x40 fill=#737373{mode/muted-foreground} "Make changes to your profile here. Click" Inter Regular 14/20P
+
+######## Dropdown Menu :: DropdownMenuLabel (2140:2971)
+SYMBOL "Dir=LTR" 192x24 stack=HORIZONTAL gap=8 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"}
+  TEXT "Dropdown menu label" 180x16 fill=#737373{mode/muted-foreground} "Dropdown menu label" Inter Regular 12/16P
+
+######## Dropdown Menu :: MenuItem (2140:3026)
+SYMBOL "State=Default, Dir=LTR" 120x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"}
+  FRAME "Group" 108x20 stack=HORIZONTAL gap=6 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1,5"}
+    TEXT "Menuitem" 108x20 fill=#0a0a0a{mode/popover-foreground} "Menuitem" Inter Regular 14/20P
+    TEXT "⌘+T" 27x16 fill=#737373{mode/muted-foreground} "⌘+T" Inter Regular 14/20P
+
+######## Dropdown Menu :: Dropdown (2140:3045)
+SYMBOL "Type=Default" 128x140 stack=VERTICAL gap=0 pad=/// vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "MenuItem" 128x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "MenuItem" 128x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "MenuItem" 128x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "MenuItem" 128x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "MenuItem" 128x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+
+######## Hover Card :: HoverCard (2156:1226)
+SYMBOL "Dir=LTR" 272x88 stack=HORIZONTAL gap=0 pad=12/16/12/16 fill=#ffffff{mode/popover} stroke=#e5e5e5{mode/border}@1 fx=DROP_SHADOW(0,2 4 -2 #0000001a),DROP_SHADOW(0,4 6 -1 #0000001a) vars={"STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_TOP":"tw/padding/py-3","STACK_PADDING_RIGHT":"tw/padding/px-4","STACK_PADDING_BOTTOM":"tw/padding/py-3","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Hover card content" 240x64 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Hover card title" 240x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Hover card title" 240x20 fill=#0a0a0a{mode/popover-foreground} "Hover card title" Inter Semi Bold 14/20P
+    FRAME "Hover card description" 240x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Hover card description" 240x20 fill=#0a0a0a{mode/popover-foreground} "Hover card description" Inter Regular 14/20P
+    FRAME "div" 240x16 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Metadata" 240x16 fill=#737373{mode/muted-foreground} "Metadata" Inter Regular 12/16P
+
+######## Input Group :: InputGroupAddon (2159:1928)
+SYMBOL "Dir=LTR" 232x32 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 224x20 stack=HORIZONTAL gap=10 pad=/4// vars={"STACK_PADDING_RIGHT":"tw/margin/ml-1"}
+    TEXT "Input group addon" 220x20 fill=#737373{mode/muted-foreground} "Input group addon" Inter Medium 14/20P
+
+######## Input Group :: InputGroup (2159:2541)
+SYMBOL "State=Default, Roudness=Default, Dir=LTR" 240x32 stack=HORIZONTAL gap=0 pad=/// fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "InputGroupControl" 240x32 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Dir=LTR
+SYMBOL "State=Destructive, Roudness=Default, Dir=LTR" 240x32 stack=HORIZONTAL gap=0 pad=/// fill=#ffffff{mode/background} stroke=#e7000b{mode/text-destructive}@1 fx=DROP_SHADOW(0,0 0 3 #dc262633) vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "InputGroupControl" 240x32 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Dir=LTR
+
+######## Input OPT :: InputOPT (2160:8026)
+SYMBOL "Position=Left, State=Default" 36x36 stack=VERTICAL gap=10 pad=/// fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Number" 7x20 stack=VERTICAL gap=10 pad=///
+    TEXT "1" 7x20 fill=#0a0a0a{mode/foreground} "1" Inter Regular 14/20P
+SYMBOL "Position=Middle, State=Default" 36x36 stack=VERTICAL gap=10 pad=/// fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Number" 7x20 stack=VERTICAL gap=10 pad=///
+    TEXT "1" 7x20 fill=#0a0a0a{mode/foreground} "1" Inter Regular 14/20P
+SYMBOL "Position=Left, State=Destructive" 36x36 stack=VERTICAL gap=10 pad=/// fill=#ffffff{mode/background} stroke=#e7000b1a{mode/destructive-subtle}@1 vars={"R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Number" 7x20 stack=VERTICAL gap=10 pad=///
+    TEXT "1" 7x20 fill=#0a0a0a{mode/foreground} "1" Inter Regular 14/20P
+SYMBOL "Position=Middle, State=Destructive" 36x36 stack=VERTICAL gap=10 pad=/// fill=#ffffff{mode/background} stroke=#e7000b1a{mode/destructive-subtle}@1 vars={"BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Number" 7x20 stack=VERTICAL gap=10 pad=///
+    TEXT "1" 7x20 fill=#0a0a0a{mode/foreground} "1" Inter Regular 14/20P
+
+######## Menubar :: MenubarItem (2162:786)
+SYMBOL "State=Default, Dir=LTR" 120x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"}
+  TEXT "Menubar Item" 108x20 fill=#0a0a0a{mode/popover-foreground} "Menubar Item" Inter Regular 14/20P
+    TEXT "⌘+T" 27x16 fill=#737373{mode/muted-foreground} "⌘+T" Inter Regular 12/16P
+
+######## Menubar :: MenubarGroup (2162:829)
+SYMBOL "Type=Default" 128x148 stack=VERTICAL gap=0 pad=4/4/4/4 vars={"STACK_PADDING_LEFT":"tw/padding/p-1","STACK_PADDING_TOP":"tw/padding/p-1","STACK_PADDING_RIGHT":"tw/padding/p-1","STACK_PADDING_BOTTOM":"tw/padding/p-1","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "MenubarItem" 120x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "MenubarItem" 120x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "MenubarItem" 120x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "MenubarItem" 120x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+  INSTANCE "MenubarItem" 120x28 stack=HORIZONTAL gap=6 pad=4/6/4/6 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/px-1,5","STACK_PADDING_TOP":"tw/padding/py-1","STACK_PADDING_RIGHT":"tw/padding/px-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"} -> State=Default, Dir=LTR
+
+######## Native Select :: NativeSelectLabel (2171:3408)
+SYMBOL "Text alignment=Left" 94x28 stack=HORIZONTAL gap=0 pad=6/8/6/8 vars={"STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5"}
+  FRAME "Empty" 17x16 stack=HORIZONTAL gap=10 pad=///
+  TEXT "Native Select label" 61x16 fill=#ffffff{tw/colors/white} op=0.5 "Native Select label" Inter Medium 12/16P vars={"OPACITY":"tw/opacity/opacity-50"}
+
+######## Native Select :: NativeSelectOption (2172:728)
+SYMBOL "Text alignment=Left" 94x28 stack=HORIZONTAL gap=0 pad=6/8/6/8 vars={"STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5"}
+  FRAME "Icon wrapper" 16x16 stack=VERTICAL gap=10 pad=///
+    INSTANCE "lucide/check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/check
+  FRAME "Text" 62x16 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Native select option" 62x16 fill=#ffffff{tw/colors/white} "Native select option" Inter Medium 12/16P
+
+######## Native Select :: NativeSelect (2172:937)
+SYMBOL "State=Default, Dir=LTR" 193x36 stack=HORIZONTAL gap=8 pad=8/10/8/10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 fx=DROP_SHADOW(0,1 2 0 #0000001a) vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 149x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Native Select" 149x20 fill=#0a0a0a{mode/foreground} "Native Select" Inter Regular 14/20P
+  INSTANCE "lucide/chevron-down" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+SYMBOL "State=Destructive, Dir=LTR" 193x36 stack=HORIZONTAL gap=8 pad=8/10/8/10 fill=#ffffff{mode/background} stroke=#e7000b{mode/text-destructive}@1 fx=DROP_SHADOW(0,1 2 0 #0000001a) vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_TOP":"tw/padding/py-2","STACK_PADDING_RIGHT":"tw/padding/px-2,5","STACK_PADDING_BOTTOM":"tw/padding/py-2","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 149x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Native Select" 149x20 fill=#0a0a0a{mode/foreground} "Native Select" Inter Regular 14/20P
+  INSTANCE "lucide/chevron-down" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+
+######## Popover :: PopoverHeader (2174:552)
+SYMBOL "Dir=LTR" 154x42 stack=VERTICAL gap=2 pad=/// vars={"STACK_SPACING":"tw/gap/gap-0,5"}
+  FRAME "Popover Header" 154x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Dimensions" 154x20 fill=#0a0a0a{mode/popover-foreground} "Dimensions" Inter Medium 16/24P
+  FRAME "Popover Description" 154x40 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Set the dimensions for the layer." 154x40 fill=#737373{mode/muted-foreground} "Set the dimensions for the layer." Inter Regular 14/20P
+
+######## Accordion :: AccordionContent (2179:558)
+SYMBOL "Dir=LTR" 400x30 stack=VERTICAL gap=0 pad=///
+  FRAME "AccordionContent" 400x30 stack=VERTICAL gap=10 pad=//10/ vars={"STACK_PADDING_BOTTOM":"tw/padding/pb-2,5","BORDER_BOTTOM_WEIGHT":"tw/border-width/border-b"}
+    TEXT "Description" 400x20 fill=#0a0a0a{mode/foreground} "Yes. It adheres to the WAI-ARIA design p" Inter Regular 14/20P
+
+######## Accordion :: AccordionItem (2182:521)
+SYMBOL "Dir=LTR, Data State=Closed" 404x40 stack=VERTICAL gap=0 pad=///
+  INSTANCE "AccordionTrigger" 404x40 stack=VERTICAL gap=0 pad=/// vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> State=Default, Dir=LTR
+  LINE "Divider" 404x0 stroke=#e5e5e5{mode/border}@1 vars={"STROKE_WEIGHT":"mode/border-width"}
+SYMBOL "Dir=LTR, Data State=Open" 404x70 stack=VERTICAL gap=0 pad=///
+  INSTANCE "AccordionTrigger" 404x40 stack=VERTICAL gap=0 pad=/// vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> State=Default, Dir=LTR
+  INSTANCE "AccordionContent" 404x30 stack=VERTICAL gap=0 pad=/// -> Dir=LTR
+  LINE "Divider" 404x0 stroke=#e5e5e5{mode/border}@1 vars={"STROKE_WEIGHT":"mode/border-width"}
+
+######## Alert Dialog :: AlertDialogHeader (2192:484)
+SYMBOL "Dir=None" 288x140 stack=VERTICAL gap=6 pad=16/16//16 vars={"STACK_SPACING":"tw/gap/gap-1,5","STACK_PADDING_LEFT":"tw/padding/p-4","STACK_PADDING_TOP":"tw/padding/p-4","STACK_PADDING_RIGHT":"tw/padding/p-4"}
+  FRAME "Margin" 40x48 stack=HORIZONTAL gap=10 pad=//8/ vars={"STACK_PADDING_BOTTOM":"tw/margin/mb-2"}
+    FRAME "AlertDialogMedia" 40x40 stack=HORIZONTAL gap=10 pad=/8//8 fill=#f5f5f5{mode/muted} vars={"STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm"}
+      INSTANCE "lucide/bluetooth" 24x24 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/bluetooth
+  FRAME "Grid" 256x70 stack=VERTICAL gap=6 pad=///
+    FRAME "AlertDialogTitle" 256x24 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Share this project?" 256x24 fill=#0a0a0a{mode/foreground} "Share this project?" Inter Semi Bold 16/24P
+    FRAME "AlertDialogDescription" 256x40 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Anyone with the link will be able to view and edit this project." 256x40 fill=#737373{mode/muted-foreground} "Anyone with the link will be able to vie" Inter Regular 14/20P
+SYMBOL "Dir=LTR" 288x106 stack=HORIZONTAL gap=16 pad=16/16//16 vars={"STACK_SPACING":"tw/gap/gap-x-4","STACK_PADDING_LEFT":"tw/padding/p-4","STACK_PADDING_TOP":"tw/padding/p-4","STACK_PADDING_RIGHT":"tw/padding/p-4"}
+  FRAME "Margin" 40x48 stack=HORIZONTAL gap=10 pad=//8/ vars={"STACK_PADDING_BOTTOM":"tw/margin/mb-2"}
+    FRAME "AlertDialogMedia" 40x40 stack=HORIZONTAL gap=10 pad=/8//8 fill=#f5f5f5{mode/muted} vars={"STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm"}
+      INSTANCE "lucide/bluetooth" 24x24 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/bluetooth
+  FRAME "Grid" 200x90 stack=VERTICAL gap=6 pad=///
+    FRAME "AlertDialogTitle" 200x24 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Share this project?" 200x24 fill=#0a0a0a{mode/foreground} "Share this project?" Inter Semi Bold 16/24P
+    FRAME "AlertDialogDescription" 200x60 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Anyone with the link will be able to view and edit this project." 200x60 fill=#737373{mode/muted-foreground} "Anyone with the link will be able to vie" Inter Regular 14/20P
+
+######## Alert Dialog :: Alertdialogfooter (2192:908)
+SYMBOL "Dir=None" 320x68 stack=HORIZONTAL gap=8 pad=16/16/16/16 fill=#f5f5f580 stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-4","STACK_PADDING_TOP":"tw/padding/p-4","STACK_PADDING_RIGHT":"tw/padding/p-4","STACK_PADDING_BOTTOM":"tw/padding/p-4","BORDER_TOP_WEIGHT":"mode/border-width"}
+  INSTANCE "Button" 140x36 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Outline, Size=lg, State=Default, Roudness=Default
+  INSTANCE "Button" 140x36 stack=HORIZONTAL gap=4 pad=/10//10 fill=#171717{mode/primary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> Variant=Default, Size=lg, State=Default, Roudness=Default
+SYMBOL "Dir=LTR" 320x68 stack=HORIZONTAL gap=8 pad=16/16/16/16 fill=#f5f5f580 stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-4","STACK_PADDING_TOP":"tw/padding/p-4","STACK_PADDING_RIGHT":"tw/padding/p-4","STACK_PADDING_BOTTOM":"tw/padding/p-4","BORDER_TOP_WEIGHT":"mode/border-width"}
+  INSTANCE "Button" 67x36 stack=HORIZONTAL gap=4 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Outline, Size=lg, State=Default, Roudness=Default
+  INSTANCE "Button" 59x36 stack=HORIZONTAL gap=4 pad=/10//10 fill=#171717{mode/primary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> Variant=Default, Size=lg, State=Default, Roudness=Default
+
+######## Avatar :: AvatarBadge (2192:2532)
+SYMBOL "Type=Icon, Size=xs" 8x8 stack=HORIZONTAL gap=10 pad=/// fill=#171717{mode/primary} stroke=#ffffff{tw/colors/white}@1 vars={"STROKE_WEIGHT":"mode/border-width","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+SYMBOL "Type=Icon, Size=default" 10x10 stack=HORIZONTAL gap=10 pad=1/1/1/1 fill=#171717{mode/primary} stroke=#ffffff{tw/colors/white}@1 vars={"STROKE_WEIGHT":"mode/border-width","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  INSTANCE "lucide/plus" 8x8 vars={} -> lucide/plus
+SYMBOL "Type=Icon, Size=lg" 12x12 stack=HORIZONTAL gap=10 pad=/// fill=#171717{mode/primary} stroke=#ffffff{tw/colors/white}@1 vars={"STROKE_WEIGHT":"mode/border-width","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  INSTANCE "lucide/plus" 8x8 vars={} -> lucide/plus
+SYMBOL "Type=Status, Size=lg" 12x12 stack=HORIZONTAL gap=10 pad=///
+  ELLIPSE "Avatar badge" 12x12 r=9999 fill=#16a34a{tw/colors/green/600} stroke=#ffffff{tw/colors/white}@1 vars={"CORNER_RADIUS":"mode/radius-full","STROKE_WEIGHT":"mode/border-width"}
+SYMBOL "Type=Status, Size=default" 10x10 stack=HORIZONTAL gap=10 pad=///
+  ELLIPSE "Avatar badge" 10x10 r=9999 fill=#16a34a{tw/colors/green/600} stroke=#ffffff{tw/colors/white}@1 vars={"CORNER_RADIUS":"mode/radius-full","STROKE_WEIGHT":"mode/border-width"}
+SYMBOL "Type=Status, Size=xs" 8x8 stack=HORIZONTAL gap=10 pad=///
+  ELLIPSE "Avatar badge" 8x8 r=9999 fill=#16a34a{tw/colors/green/600} stroke=#ffffff{tw/colors/white}@1 vars={"CORNER_RADIUS":"mode/radius-full","STROKE_WEIGHT":"mode/border-width"}
+
+######## Avatar :: Avatar (2192:2550)
+SYMBOL "Size=sm, Dir=LTR" 24x24 vars={"WIDTH":"tw-width/w-6","HEIGHT":"tw/height/h-6","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"}
+  ROUNDED_RECTANGLE "Avatar image" 24x24 fill=IMAGE vars={"R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"}
+  INSTANCE "AvatarBadge" 8x8 stack=HORIZONTAL gap=10 pad=/// -> Type=Status, Size=xs
+SYMBOL "Size=default, Dir=LTR" 32x32 vars={"WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"}
+  ROUNDED_RECTANGLE "Avatar image" 32x32 fill=IMAGE vars={"R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"}
+  INSTANCE "AvatarBadge" 10x10 stack=HORIZONTAL gap=10 pad=/// -> Type=Status, Size=default
+SYMBOL "Size=lg, Dir=LTR" 40x40 vars={"WIDTH":"tw-width/w-10","HEIGHT":"tw/height/h-10","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"}
+  ROUNDED_RECTANGLE "Avatar image" 40x40 fill=IMAGE vars={"R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full","R":"tw/border-radius/rounded-full"}
+  INSTANCE "AvatarBadge" 12x12 stack=HORIZONTAL gap=10 pad=/// -> Type=Status, Size=lg
+
+######## Avatar :: Avatar (2197:696)
+SYMBOL "Size=sm, Type=Icon" 24x24 stack=VERTICAL gap=10 pad=10/10/10/10 fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw-width/w-6","HEIGHT":"tw/height/h-6","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  INSTANCE "lucide/plus" 14x14 vars={} -> lucide/plus
+SYMBOL "Size=sm, Type=Count" 24x24 stack=VERTICAL gap=10 pad=10/10/10/10 fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw-width/w-6","HEIGHT":"tw/height/h-6","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  TEXT "+3" 16x16 fill=#737373{mode/muted-foreground} "+3" Inter Regular 12/100P
+SYMBOL "Size=default, Type=Icon" 32x32 stack=VERTICAL gap=10 pad=10/10/10/10 fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  INSTANCE "lucide/plus" 16x16 vars={} -> lucide/plus
+SYMBOL "Size=default, Type=Count" 32x32 stack=VERTICAL gap=10 pad=10/10/10/10 fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  TEXT "+3" 18x20 fill=#737373{mode/muted-foreground} "+3" Inter Regular 14/20P
+SYMBOL "Size=lg, Type=Icon" 40x40 stack=VERTICAL gap=10 pad=10/10/10/10 fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw-width/w-10","HEIGHT":"tw/height/h-10","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  INSTANCE "lucide/plus" 18x18 vars={} -> lucide/plus
+SYMBOL "Size=lg, Type=Count" 40x40 stack=VERTICAL gap=10 pad=10/10/10/10 fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw-width/w-10","HEIGHT":"tw/height/h-10","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full"}
+  TEXT "+3" 18x20 fill=#737373{mode/muted-foreground} "+3" Inter Regular 14/20P
+
+######## Breadcrumb :: Breadcrumb separator (2198:2610)
+SYMBOL "Type=chevron-right" 14x14
+  VECTOR "Vector" 4x7 stroke=#737373{mode/muted-foreground}@1.1666667461395264
+SYMBOL "Type=dot" 14x14
+  VECTOR "Vector" 1x1 stroke=#737373{mode/muted-foreground}@1.1666667461395264
+
+######## Button Group :: ButtonGroupIconButton (2201:6503)
+SYMBOL "Variant=Outline, Size=sm, State=Default, Position=Single, Roundness=Default" 28x28 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=default, State=Default, Position=Single, Roundness=Default" 32x32 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=large, State=Default, Position=Single, Roundness=Default" 36x36 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=sm, State=Default, Position=Left, Roundness=Default" 28x28 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=default, State=Default, Position=Left, Roundness=Default" 32x32 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=large, State=Default, Position=Left, Roundness=Default" 36x36 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+
+######## Calendar :: Calendar header (2203:2505)
+SYMBOL "Dir=LTR, Type=MonthYear" 194x28 stack=HORIZONTAL gap=0 pad=///
+  INSTANCE "Icon Button" 28x28 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=sm, State=Default, Roundness=Default
+  FRAME "Frame 79" 138x20 stack=HORIZONTAL gap=6 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1,5"}
+    FRAME "Month" 78x20 stack=HORIZONTAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+      FRAME "Month" 60x20 stack=HORIZONTAL gap=10 pad=///
+      INSTANCE "lucide/chevron-down" 14x14 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+    FRAME "Month" 54x20 stack=HORIZONTAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+      FRAME "Month" 36x20 stack=HORIZONTAL gap=10 pad=///
+      INSTANCE "lucide/chevron-down" 14x14 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+  INSTANCE "Icon Button" 28x28 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=sm, State=Default, Roundness=Default
+SYMBOL "Dir=LTR, Type=Month" 194x28 stack=HORIZONTAL gap=0 pad=///
+  INSTANCE "Icon Button" 28x28 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=sm, State=Default, Roundness=Default
+  FRAME "Frame 79" 138x20 stack=HORIZONTAL gap=6 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1,5"}
+    FRAME "Month" 78x20 stack=HORIZONTAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+      FRAME "Month" 60x20 stack=HORIZONTAL gap=10 pad=///
+      INSTANCE "lucide/chevron-down" 14x14 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+  INSTANCE "Icon Button" 28x28 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=sm, State=Default, Roundness=Default
+SYMBOL "Dir=LTR, Type=Year" 194x28 stack=HORIZONTAL gap=0 pad=///
+  INSTANCE "Icon Button" 28x28 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=sm, State=Default, Roundness=Default
+  FRAME "Frame 79" 138x20 stack=HORIZONTAL gap=6 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1,5"}
+    FRAME "Month" 54x20 stack=HORIZONTAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+      FRAME "Month" 36x20 stack=HORIZONTAL gap=10 pad=///
+      INSTANCE "lucide/chevron-down" 14x14 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/chevron-down
+  INSTANCE "Icon Button" 28x28 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=sm, State=Default, Roundness=Default
+
+######## Card :: Card header (2203:7511)
+SYMBOL "Type=Image, Dir=None" 392x216 fill=IMAGE
+SYMBOL "Type=Button, Dir=LTR" 368x68 stack=HORIZONTAL gap=4 pad=/16//16 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_RIGHT":"tw/padding/px-4"}
+  FRAME "Frame 12" 261x68 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Card title" 261x24 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Login to your account" 261x24 fill=#0a0a0a{mode/card-foreground} "Login to your account" Inter Medium 16/24P
+    FRAME "Card description" 261x40 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Enter your email below to login to your account" 261x40 fill=#737373{mode/muted-foreground} "Enter your email below to login to your " Inter Regular 14/20P
+  INSTANCE "Button" 71x32 stack=HORIZONTAL gap=4 pad=/10//10 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> Variant=Link, Size=default, State=Default, Roudness=Default
+SYMBOL "Type=Badge, Dir=LTR" 368x68 stack=HORIZONTAL gap=4 pad=/16//16 vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-4","STACK_PADDING_RIGHT":"tw/padding/px-4"}
+  FRAME "Frame 12" 279x68 stack=VERTICAL gap=4 pad=/// vars={"STACK_SPACING":"tw/gap/gap-1"}
+    FRAME "Card title" 279x24 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Login to your account" 279x24 fill=#0a0a0a{mode/card-foreground} "Login to your account" Inter Medium 16/24P
+    FRAME "Card description" 279x40 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Enter your email below to login to your account" 279x40 fill=#737373{mode/muted-foreground} "Enter your email below to login to your " Inter Regular 14/20P
+  INSTANCE "Badge" 53x22 stack=HORIZONTAL gap=4 pad=2/8/2/8 fill=#f5f5f5{mode/secondary} vars={"STACK_SPACING":"tw/gap/gap-1","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-0,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-0,5","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl","R":"mode/radius-4xl"} -> State=Secondary
+
+######## Combobox :: ComboboxLabel (2215:1320)
+SYMBOL "Dir=LTR" 192x28 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_RIGHT":"tw/padding/px-2","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md","R":"tw/border-radius/rounded-md"}
+  TEXT "Combobox label" 176x16 fill=#737373{mode/muted-foreground} "Combobox label" Inter Regular 12/16P
+
+######## Input Group :: InputGroupControl (2261:2396)
+SYMBOL "Dir=LTR" 192x32 stack=HORIZONTAL gap=8 pad=6/8/6/8 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/pl-2","STACK_PADDING_TOP":"tw/padding/py-1,5","STACK_PADDING_BOTTOM":"tw/padding/py-1,5","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Text" 184x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Input group control" 184x20 fill=#737373{mode/muted-foreground} "Input group control" Inter Regular 14/20P
+
+######## Toggle & Toggle Group :: ToggleIcon (2276:19742)
+SYMBOL "Variant=Outline, Size=sm, State=Off, Position=Single" 28x28 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=default, State=Off, Position=Single" 32x32 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=large, State=Off, Position=Single" 36x36 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=sm, State=Off, Position=Left" 28x28 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-7","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=default, State=Off, Position=Left" 32x32 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+SYMBOL "Variant=Outline, Size=large, State=Off, Position=Left" 36x36 stack=VERTICAL gap=10 pad=/10//10 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","HEIGHT":"tw/height/h-9","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "lucide/circle-fading-plus" 16x16 vars={} -> lucide/circle-fading-plus
+
+######## Attachment :: Attachment Media (2376:1161)
+SYMBOL "Size=Large, State=Default" 40x40 stack=HORIZONTAL gap=10 pad=/// fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw-width/w-10","HEIGHT":"tw-width/w-10","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  INSTANCE "lucide/file-text" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/file-text
+SYMBOL "Size=Medium, State=Default" 32x32 stack=HORIZONTAL gap=10 pad=/// fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw/height/h-8","HEIGHT":"tw-width/w-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  INSTANCE "lucide/file-text" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/file-text
+SYMBOL "Size=Small, State=Default" 28x28 stack=HORIZONTAL gap=10 pad=/// fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw-width/w-7","HEIGHT":"tw-width/w-7","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  INSTANCE "lucide/file-text" 14x14 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/file-text
+SYMBOL "Size=Large, State=Destructive" 40x40 stack=HORIZONTAL gap=10 pad=/// fill=#e7000b1a{mode/destructive-subtle} vars={"WIDTH":"tw-width/w-10","HEIGHT":"tw-width/w-10","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  INSTANCE "lucide/file-text" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/file-text
+SYMBOL "Size=Medium, State=Destructive" 32x32 stack=HORIZONTAL gap=10 pad=/// fill=#e7000b1a{mode/destructive-subtle} vars={"WIDTH":"tw/height/h-8","HEIGHT":"tw-width/w-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  INSTANCE "lucide/file-text" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/file-text
+SYMBOL "Size=Small, State=Destructive" 28x28 stack=HORIZONTAL gap=10 pad=/// fill=#e7000b1a{mode/destructive-subtle} vars={"WIDTH":"tw-width/w-7","HEIGHT":"tw-width/w-7","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+  INSTANCE "lucide/file-text" 14x14 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/file-text
+
+######## Attachment :: Attachment (2376:1343)
+SYMBOL "Dir=LTR, Data orientation=Horizontal" 384x58 stack=HORIZONTAL gap=8 pad=8/8/8/8 fill=#ffffff{mode/card} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-2","STACK_PADDING_TOP":"tw/padding/p-2","STACK_PADDING_RIGHT":"tw/padding/p-2","STACK_PADDING_BOTTOM":"tw/padding/p-2","R":"mode/radius-2xl","R":"mode/radius-2xl","R":"mode/radius-2xl","R":"mode/radius-2xl","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  INSTANCE "Attachment Media" 40x40 stack=HORIZONTAL gap=10 pad=/// fill=#f5f5f5{mode/muted} vars={"WIDTH":"tw-width/w-10","HEIGHT":"tw-width/w-10","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"} -> Size=Large, State=Default
+  FRAME "Attachment content" 236x42 stack=VERTICAL gap=0 pad=///
+    FRAME "Attachment title" 236x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Alert message" 236x20 fill=#0a0a0a{mode/foreground} "Attachment title" Inter Medium 14/20P
+    FRAME "Attachment description" 236x22 stack=HORIZONTAL gap=10 pad=2/// vars={"STACK_PADDING_TOP":"tw/margin/mt-0,5"}
+      TEXT "Alert description" 236x20 fill=#0a0a0a{mode/foreground} "Attachment description" Inter Light 14/20P
+  FRAME "Attachment actions" 76x28 stack=HORIZONTAL gap=0 pad=///
+    FRAME "Attachment action" 24x24 stack=HORIZONTAL gap=10 pad=///
+      INSTANCE "lucide/check" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/check
+    FRAME "Attachment action" 24x24 stack=HORIZONTAL gap=10 pad=///
+      INSTANCE "lucide/x" 16x16 vars={"BORDER_TOP_WEIGHT":"tw/stroke-width/stroke-2","BORDER_BOTTOM_WEIGHT":"tw/stroke-width/stroke-2","BORDER_LEFT_WEIGHT":"tw/stroke-width/stroke-2","BORDER_RIGHT_WEIGHT":"tw/stroke-width/stroke-2"} -> lucide/x
+    INSTANCE "Icon Button" 28x28 stack=VERTICAL gap=10 pad=/10//10 fill=#f5f5f5{mode/secondary} vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-7","HEIGHT":"tw/height/h-7","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Secondary, Size=sm, State=Default, Roundness=Default
+SYMBOL "Dir=LTR, Data orientation=Vertical" 120x168 stack=VERTICAL gap=8 pad=8/8/8/8 fill=#ffffff{mode/card} stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/p-2","STACK_PADDING_TOP":"tw/padding/p-2","STACK_PADDING_RIGHT":"tw/padding/p-2","STACK_PADDING_BOTTOM":"tw/padding/p-2","R":"mode/radius-2xl","R":"mode/radius-2xl","R":"mode/radius-2xl","R":"mode/radius-2xl","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Attachment Media" 102x102 stack=HORIZONTAL gap=0 pad=/// vars={"R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg"}
+    ROUNDED_RECTANGLE "photo-1497366754035-f200968a6e72 1" 102x102 fill=IMAGE
+  FRAME "Attachment content" 104x42 stack=VERTICAL gap=0 pad=///
+    FRAME "Attachment title" 104x20 stack=HORIZONTAL gap=10 pad=///
+      TEXT "Alert message" 104x20 fill=#0a0a0a{mode/foreground} "Attachment title" Inter Medium 14/20P
+    FRAME "Attachment description" 104x22 stack=HORIZONTAL gap=10 pad=2/// vars={"STACK_PADDING_TOP":"tw/margin/mt-0,5"}
+      TEXT "Alert description" 104x20 fill=#0a0a0a{mode/foreground} "Attachment description" Inter Light 14/20P
+
+######## Bubble :: Bubble (2377:825)
+SYMBOL "State=Primary" 250x40 stack=VERTICAL gap=0 pad=10/12/10/12 fill=#1447e6 vars={"STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl"}
+  FRAME "Bubble content" 226x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "This is the default primary bubble." 226x20 fill=#fafafa{mode/primary-foreground} "This is the default primary bubble." Inter Light 14/20P
+    TEXT "The accessibility review found two focus states that were visually too subtle in dark mode. I checked the dialog, menu, and drawer paths because each one renders focusable controls inside a layered surface. The dialog and drawer are fine. The menu needs the hover and focus tokens split so keyboard focus stays visible when the pointer is not involved. I also recommend keeping the change in the style file instead of the primitive so the other themes can choose their own focus treatment later." 305x340 fill=#fafafa{mode/primary-foreground} "The accessibility review found two focus" Inter Regular 14/20P
+SYMBOL "State=Secondary" 219x40 stack=VERTICAL gap=0 pad=10/12/10/12 fill=#f5f5f5{mode/secondary} vars={"STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl"}
+  FRAME "Bubble content" 195x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "This is the secondary variant." 195x20 fill=#0a0a0a{mode/secondary-foreground} "This is the secondary variant." Inter Regular 14/20P
+    TEXT "The accessibility review found two focus states that were visually too subtle in dark mode. I checked the dialog, menu, and drawer paths because each one renders focusable controls inside a layered surface. The dialog and drawer are fine. The menu needs the hover and focus tokens split so keyboard focus stays visible when the pointer is not involved. I also recommend keeping the change in the style file instead of the primitive so the other themes can choose their own focus treatment later." 305x340 fill=#0a0a0a{mode/secondary-foreground} "The accessibility review found two focus" Inter Regular 14/20P
+SYMBOL "State=Muted" 316x60 stack=VERTICAL gap=0 pad=10/12/10/12 fill=#f5f5f5{mode/secondary} vars={"STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl"}
+  FRAME "Bubble content" 292x40 stack=HORIZONTAL gap=10 pad=///
+    TEXT "This one is muted. It uses a lower emphasis color for the chat bubble." 292x40 fill=#0a0a0a{mode/secondary-foreground} "This one is muted. It uses a lower empha" Inter Regular 14/20P
+    TEXT "The accessibility review found two focus states that were visually too subtle in dark mode. I checked the dialog, menu, and drawer paths because each one renders focusable controls inside a layered surface. The dialog and drawer are fine. The menu needs the hover and focus tokens split so keyboard focus stays visible when the pointer is not involved. I also recommend keeping the change in the style file instead of the primitive so the other themes can choose their own focus treatment later." 305x340 fill=#0a0a0a{mode/secondary-foreground} "The accessibility review found two focus" Inter Regular 14/20P
+SYMBOL "State=Tinted" 270x60 stack=VERTICAL gap=0 pad=10/12/10/12 fill=#c7e8ff vars={"STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl"}
+  FRAME "Bubble content" 246x40 stack=HORIZONTAL gap=10 pad=///
+    TEXT "This one is tinted. The tint is a softer color derived from the primary color." 246x40 fill=#0a0a0a{mode/foreground} "This one is tinted. The tint is a softer" Inter Regular 14/20P
+    TEXT "The accessibility review found two focus states that were visually too subtle in dark mode. I checked the dialog, menu, and drawer paths because each one renders focusable controls inside a layered surface. The dialog and drawer are fine. The menu needs the hover and focus tokens split so keyboard focus stays visible when the pointer is not involved. I also recommend keeping the change in the style file instead of the primitive so the other themes can choose their own focus treatment later." 305x340 fill=#0a0a0a{mode/foreground} "The accessibility review found two focus" Inter Regular 14/20P
+SYMBOL "State=Outline" 262x40 stack=VERTICAL gap=0 pad=10/12/10/12 stroke=#e5e5e5{mode/border}@1 vars={"STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl"}
+  FRAME "Bubble content" 238x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "We can also use an outlined variant." 238x20 fill=#0a0a0a{mode/secondary-foreground} "We can also use an outlined variant." Inter Regular 14/20P
+    TEXT "The accessibility review found two focus states that were visually too subtle in dark mode. I checked the dialog, menu, and drawer paths because each one renders focusable controls inside a layered surface. The dialog and drawer are fine. The menu needs the hover and focus tokens split so keyboard focus stays visible when the pointer is not involved. I also recommend keeping the change in the style file instead of the primitive so the other themes can choose their own focus treatment later." 305x340 fill=#0a0a0a{mode/secondary-foreground} "The accessibility review found two focus" Inter Regular 14/20P
+SYMBOL "State=Destructive" 285x40 stack=VERTICAL gap=0 pad=10/12/10/12 fill=#e7000b1a{mode/destructive-subtle} vars={"STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl","R":"mode/radius-3xl"}
+  FRAME "Bubble content" 261x20 stack=HORIZONTAL gap=10 pad=///
+    TEXT "Or a destructive variant with a reaction." 261x20 fill=#e7000b{mode/text-destructive} "Or a destructive variant with a reaction" Inter Regular 14/20P
+    TEXT "The accessibility review found two focus states that were visually too subtle in dark mode. I checked the dialog, menu, and drawer paths because each one renders focusable controls inside a layered surface. The dialog and drawer are fine. The menu needs the hover and focus tokens split so keyboard focus stays visible when the pointer is not involved. I also recommend keeping the change in the style file instead of the primitive so the other themes can choose their own focus treatment later." 305x340 fill=#e7000b{mode/text-destructive} "The accessibility review found two focus" Inter Regular 14/20P
+
+######## Message :: Message footer (2394:2053)
+SYMBOL "Type=Text" 146x24 stack=HORIZONTAL gap=8 pad=/12//12 vars={"STACK_SPACING":"tw/gap/gap-2","STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_RIGHT":"tw/padding/px-3"}
+  TEXT "Message footer" 90x16 fill=#737373{mode/muted-foreground} "Message footer" Inter Regular 12/16P
+  INSTANCE "Icon Button" 24x24 stack=VERTICAL gap=10 pad=/8//8 vars={"STACK_PADDING_LEFT":"tw/padding/px-2","STACK_PADDING_RIGHT":"tw/padding/px-2","WIDTH":"tw-width/w-6","HEIGHT":"tw/height/h-6","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","R":"mode/radius-sm","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=xs, State=Default, Roundness=Default
+SYMBOL "Type=Actions" 96x32 stack=HORIZONTAL gap=0 pad=///
+  INSTANCE "Icon Button" 32x32 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=default, State=Default, Roundness=Default
+  INSTANCE "Icon Button" 32x32 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=default, State=Default, Roundness=Default
+  INSTANCE "Icon Button" 32x32 stack=VERTICAL gap=10 pad=/10//10 vars={"STACK_PADDING_LEFT":"tw/padding/px-2,5","STACK_PADDING_RIGHT":"tw/padding/px-2,5","WIDTH":"tw-width/w-8","HEIGHT":"tw/height/h-8","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"} -> Variant=Ghost, Size=default, State=Default, Roundness=Default
+
+######## Questionnaire :: Questionnaire choice (2486:1542)
+SYMBOL "State=Default, Dir=LTR" 446x64 stack=HORIZONTAL gap=10 pad=10/12/10/12 stroke=#e5e5e5{mode/border}@1 vars={"STACK_SPACING":"tw/gap/gap-2,5","STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width","MIN_HEIGHT":"tw/min-height/min-h-11"}
+  FRAME "Questionnaire choice indicator" 16x16 fill=#ffffff{mode/background} stroke=#e5e5e5{mode/border}@1 vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Questionnaire choice label" 364x42 stack=VERTICAL gap=2 pad=/// vars={"STACK_SPACING":"tw/gap/gap-0,5"}
+    TEXT "Questionnaire choice label" 364x20 fill=#0a0a0a{mode/foreground} "Questionnaire choice label" Inter Medium 14/20P
+    TEXT "Questionnaire choice label" 364x20 fill=#737373{mode/muted-foreground} "Questionnaire choice label" Inter Medium 14/20P
+  FRAME "Data shortcut" 20x20 stack=VERTICAL gap=10 pad=/// fill=#ffffff{mode/background} stroke=#e5e5e5{mode/input}@1 vars={"WIDTH":"tw/size/size-5","HEIGHT":"tw/size/size-5","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+    TEXT "A" 6x20 fill=#737373{mode/muted-foreground} "A" Geist Mono Regular 10/20P vars={"FONT_FAMILY":"tw/font/family/mono","FONT_STYLE":null,"LETTER_SPACING":"tw/font/tracking/normal","LINE_HEIGHT":"tw/font/leading/5"}
+SYMBOL "State=Data checked, Dir=LTR" 446x64 stack=HORIZONTAL gap=10 pad=10/12/10/12 fill=#f5f5f5{mode/muted} stroke=#17171766@1 vars={"STACK_SPACING":"tw/gap/gap-2,5","STACK_PADDING_LEFT":"tw/padding/px-3","STACK_PADDING_TOP":"tw/padding/py-2,5","STACK_PADDING_RIGHT":"tw/padding/px-3","STACK_PADDING_BOTTOM":"tw/padding/py-2,5","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","R":"mode/radius-lg","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width","MIN_HEIGHT":"tw/min-height/min-h-11"}
+  FRAME "Questionnaire choice indicator" 16x16 fill=#171717{mode/primary} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+    FRAME "Questionnaire choice indicator dot" 8x8 fill=#fafafa{mode/primary-foreground} vars={"R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","R":"mode/radius-full","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+  FRAME "Questionnaire choice label" 364x42 stack=VERTICAL gap=2 pad=/// vars={"STACK_SPACING":"tw/gap/gap-0,5"}
+    TEXT "Questionnaire choice label" 364x20 fill=#0a0a0a{mode/foreground} "Questionnaire choice label" Inter Medium 14/20P
+    TEXT "Questionnaire choice label" 364x20 fill=#737373{mode/muted-foreground} "Questionnaire choice label" Inter Regular 14/20P
+  FRAME "Data shortcut" 20x20 stack=VERTICAL gap=10 pad=/// fill=#ffffff{mode/background} stroke=#e5e5e5{mode/input}@1 vars={"WIDTH":"tw/size/size-5","HEIGHT":"tw/size/size-5","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","R":"mode/radius-md","BORDER_TOP_WEIGHT":"mode/border-width","BORDER_BOTTOM_WEIGHT":"mode/border-width","BORDER_LEFT_WEIGHT":"mode/border-width","BORDER_RIGHT_WEIGHT":"mode/border-width"}
+    TEXT "A" 6x20 fill=#737373{mode/muted-foreground} "A" Geist Mono Regular 10/20P vars={"FONT_FAMILY":"tw/font/family/mono","FONT_STYLE":null,"LETTER_SPACING":"tw/font/tracking/normal","LINE_HEIGHT":"tw/font/leading/5"}
+
+######## Code Block :: Code block line (2718:578)
+SYMBOL "State=Default, Dir=LTR" 373x23 stack=HORIZONTAL gap=16 pad=/16//16
+  FRAME ": : before" 24x20 stack=VERTICAL gap=10 pad=///
+    TEXT "1" 9x20 fill=#737373{mode/muted-foreground} "1" Geist Mono Medium 14/20P
+  TEXT "Code block line content" 301x20 fill=#000000 "import { streamText } from "ai"" Inter Medium 14/20P
+SYMBOL "State=Highlighted, Dir=LTR" 373x23 stack=HORIZONTAL gap=16 pad=/16//16 fill=#e4e4e780
+  FRAME ": : before" 24x20 stack=VERTICAL gap=10 pad=///
+    TEXT "1" 9x20 fill=#737373{mode/muted-foreground} "1" Geist Mono Medium 14/20P
+  TEXT "Code block line content" 301x20 fill=#000000 "import { streamText } from "ai"" Inter Medium 14/20P
+
+######## Code Block :: Code block header (2727:3145)
+SYMBOL "Dir=LTR" 283x40 stack=HORIZONTAL gap=8 pad=16/16//16
+  FRAME "Code block title" 163x20 stack=HORIZONTAL gap=0 pad=///
+    FRAME "Icon" 20x16 stack=HORIZONTAL gap=10 pad=/4//
+      INSTANCE "lucide/file-code" 16x16 -> lucide/file-code
+    TEXT "app/api/chat/route.ts" 143x20 fill=#0a0a0a{mode/foreground} "app/api/chat/route.ts" Inter Medium 14/20P
+  FRAME "Code block actions" 80x24 stack=HORIZONTAL gap=4 pad=///
+    INSTANCE "Icon Button" 24x24 stack=VERTICAL gap=10 pad=/8//8 -> Variant=Ghost, Size=xs, State=Default, Roundness=Default
+    INSTANCE "Icon Button" 24x24 stack=VERTICAL gap=10 pad=/8//8 -> Variant=Ghost, Size=xs, State=Default, Roundness=Default
+    INSTANCE "Icon Button" 24x24 stack=VERTICAL gap=10 pad=/8//8 -> Variant=Ghost, Size=xs, State=Default, Roundness=Default
+
+######## Code Block :: Code block footer (2727:3208)
+SYMBOL "Dir=LTR" 117x40 stack=VERTICAL gap=10 pad=/16/16/16 fill=GRADIENT_LINEAR
+  INSTANCE "Button" 85x24 stack=HORIZONTAL gap=4 pad=/8//8 fill=#ffffff00 -> Variant=Ghost, Size=xs, State=Default, Roudness=Default
+
+######## Trace :: Trace line (2731:3856)
+SYMBOL "State=Default" 239x20 stack=HORIZONTAL gap=8 pad=///
+  INSTANCE "lucide/terminal" 16x16 -> lucide/terminal
+  TEXT "Ran node --version" 128x20 fill=#737373{mode/muted-foreground} "Ran node --version" Inter Medium 14/20P
+  TEXT "+48 −12" 55x20 fill=#737373{mode/muted-foreground} op=0.699999988079071 "+48 −12" Inter Regular 14/20P
+  INSTANCE "lucide/chevron-down" 16x16 -> lucide/chevron-down
+SYMBOL "State=Destructive" 239x20 stack=HORIZONTAL gap=8 pad=///
+  INSTANCE "lucide/terminal" 16x16 -> lucide/terminal
+  TEXT "Ran node --version" 128x20 fill=#e7000b{mode/text-destructive} "Ran node --version" Inter Regular 14/20P
+  TEXT "+48 −12" 55x20 fill=#e7000b{mode/text-destructive} op=0.699999988079071 "+48 −12" Inter Regular 14/20P
+  INSTANCE "lucide/chevron-down" 16x16 -> lucide/chevron-down

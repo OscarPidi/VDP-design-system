@@ -1,0 +1,16 @@
+<!-- @dsCard group="Forms" height=300 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Calendar — preview</title>
+<style>html,body{margin:0;background:var(--background);} body{padding:16px;}</style></head>
+<body>
+<div class="vdp">
+<div class="row" style="align-items:flex-start;gap:24px">
+  <div class="calendar" data-vdp="calendar" data-mode="single" data-month="2026-02" data-selected="2026-02-12" data-booked="17,18,19"></div>
+  <div class="calendar" data-vdp="calendar" data-mode="range" data-month="2026-02" data-selected="2026-02-04,2026-02-10"></div>
+</div>
+<div class="muted-text" style="font-size:12px;margin-top:8px">Left: single date, 17–19 booked. Right: range. Arrow keys move between days.</div>
+</div>
+<script>window.VDP && VDP.enhance(document);</script>
+</body>
+</html>

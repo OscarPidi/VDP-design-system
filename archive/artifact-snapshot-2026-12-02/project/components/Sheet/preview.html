@@ -1,0 +1,19 @@
+<!-- @dsCard group="Overlays" height=380 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Sheet — preview</title>
+<style>html,body{margin:0;background:var(--background);} body{padding:16px;}</style></head>
+<body>
+<div class="vdp">
+<div class="sheet-stage dialog-root" data-vdp="dialog-root" data-vdp-start-open>
+  <button class="btn outline" data-vdp-open>Open sheet</button>
+  <div class="scrim"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+    <div class="hd"><div class="title"><span id="sh-t">Edit profile</span><button class="btn ghost icon sm" aria-label="Close" data-vdp-close><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path transform="matrix(1 0 0 1 6 6)" fill-rule="nonzero" d="M12.707 0.707C13.098 0.317 13.098 -0.317 12.707 -0.707C12.317 -1.098 11.683 -1.098 11.293 -0.707L12 0L12.707 0.707ZM-0.707 11.293C-1.098 11.683 -1.098 12.317 -0.707 12.707C-0.317 13.098 0.317 13.098 0.707 12.707L0 12L-0.707 11.293ZM0.707 -0.707C0.317 -1.098 -0.317 -1.098 -0.707 -0.707C-1.098 -0.317 -1.098 0.317 -0.707 0.707L0 0L0.707 -0.707ZM11.293 12.707C11.683 13.098 12.317 13.098 12.707 12.707C13.098 12.317 13.098 11.683 12.707 11.293L12 12L11.293 12.707ZM12 0L11.293 -0.707L-0.707 11.293L0 12L0.707 12.707L12.707 0.707L12 0ZM0 0L-0.707 0.707L11.293 12.707L12 12L12.707 11.293L0.707 -0.707L0 0Z"/></svg></button></div><div class="desc">Make changes to your profile here. Click save when you're done.</div></div>
+    <div class="bd"><div class="field" style="max-width:none"><label class="label" for="sn">Name</label><input id="sn" class="input" value="Pedro Duarte"></div><div class="field" style="max-width:none"><label class="label" for="su">Username</label><input id="su" class="input" value="@peduarte"></div></div>
+    <div class="ft"><button class="btn" data-vdp-close>Save changes</button><button class="btn outline" data-vdp-close>Close</button></div>
+  </div></div>
+</div>
+</div>
+<script>window.VDP && VDP.enhance(document);</script>
+</body>
+</html>

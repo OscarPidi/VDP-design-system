@@ -1,0 +1,498 @@
+[
+ {
+  "Comp": "Accordion",
+  "page": "Accordion",
+  "id": "72:2591",
+  "group": "Layout",
+  "summary": "Stacked headings that each expand to reveal a section of content.",
+  "file": "accordion"
+ },
+ {
+  "Comp": "Alert",
+  "page": "Alert",
+  "id": "72:2633",
+  "group": "Feedback",
+  "summary": "An inline callout for a status message, with an optional icon, description and action button.",
+  "file": "alert"
+ },
+ {
+  "Comp": "AlertDialog",
+  "page": "Alert Dialog",
+  "id": "72:2675",
+  "group": "Overlays",
+  "summary": "A modal that interrupts to ask for a decision; it cannot be dismissed by clicking outside.",
+  "file": "alert-dialog"
+ },
+ {
+  "Comp": "AspectRatio",
+  "page": "Aspect Ratio",
+  "id": "1098:924",
+  "group": "Layout",
+  "summary": "Holds media at a fixed width-to-height ratio.",
+  "file": "aspect-ratio"
+ },
+ {
+  "Comp": "Attachment",
+  "page": "Attachment",
+  "id": "2360:4588",
+  "group": "Chat",
+  "summary": "A file or image chip with media, title and description, used in chat composers and messages.",
+  "file": "attachment"
+ },
+ {
+  "Comp": "Avatar",
+  "page": "Avatar",
+  "id": "72:2717",
+  "group": "Data display",
+  "summary": "A round user image with a fallback, an optional status or icon badge, and stacked groups with a count.",
+  "file": "avatar"
+ },
+ {
+  "Comp": "Badge",
+  "page": "Badge",
+  "id": "72:2718",
+  "group": "Data display",
+  "summary": "A small pill label for status or metadata.",
+  "file": "badge"
+ },
+ {
+  "Comp": "Breadcrumb",
+  "page": "Breadcrumb",
+  "id": "101:2",
+  "group": "Navigation",
+  "summary": "Shows where the current page sits in a hierarchy of links.",
+  "file": "breadcrumb"
+ },
+ {
+  "Comp": "Bubble",
+  "page": "Bubble",
+  "id": "2360:4701",
+  "group": "Chat",
+  "summary": "A chat message bubble with six variants, grouping, reactions and collapsible long content.",
+  "file": "bubble"
+ },
+ {
+  "Comp": "Button",
+  "page": "Button",
+  "id": "72:2719",
+  "group": "Actions",
+  "summary": "The primary action control, in six variants and four sizes, with icon, spinner, kbd and rounded options.",
+  "file": "button"
+ },
+ {
+  "Comp": "ButtonGroup",
+  "page": "Button Group",
+  "id": "1185:1979",
+  "group": "Actions",
+  "summary": "Joins related buttons, inputs or selects into one segmented control.",
+  "file": "button-group"
+ },
+ {
+  "Comp": "Calendar",
+  "page": "Calendar",
+  "id": "72:2720",
+  "group": "Forms",
+  "summary": "A month grid for picking a date or range, with booked, disabled and week-number states.",
+  "file": "calendar"
+ },
+ {
+  "Comp": "Card",
+  "page": "Card",
+  "id": "72:2721",
+  "group": "Layout",
+  "summary": "A bordered surface with header, content and a muted footer.",
+  "file": "card"
+ },
+ {
+  "Comp": "Carousel",
+  "page": "Carousel",
+  "id": "72:2722",
+  "group": "Data display",
+  "summary": "A swipeable row (or column) of slides built on Embla.",
+  "file": "carousel"
+ },
+ {
+  "Comp": "Chart",
+  "page": "Chart",
+  "id": "296:42",
+  "group": "Data display",
+  "summary": "Recharts-based charts themed with the chart-1 to chart-5 tokens.",
+  "file": "chart"
+ },
+ {
+  "Comp": "Checkbox",
+  "page": "Checkbox",
+  "id": "72:2723",
+  "group": "Forms",
+  "summary": "A two-state check control, usually paired with a label and description inside a Field.",
+  "file": "checkbox"
+ },
+ {
+  "Comp": "CodeBlock",
+  "page": "Code Block",
+  "id": "2712:2",
+  "group": "Chat",
+  "summary": "Displays code, terminal output or diffs, with optional header, line numbers, highlights and copy action.",
+  "file": "code-block"
+ },
+ {
+  "Comp": "Collapsible",
+  "page": "Collapsible",
+  "id": "72:2724",
+  "group": "Layout",
+  "summary": "Shows and hides one region of content behind a trigger.",
+  "file": "collapsible"
+ },
+ {
+  "Comp": "Combobox",
+  "page": "Combobox",
+  "id": "73:187",
+  "group": "Forms",
+  "summary": "A text input with a filtered suggestion list; supports multiple selection as chips.",
+  "file": "combobox"
+ },
+ {
+  "Comp": "Command",
+  "page": "Command",
+  "id": "73:223",
+  "group": "Navigation",
+  "summary": "A searchable command menu with groups and keyboard shortcuts.",
+  "file": "command"
+ },
+ {
+  "Comp": "ContextMenu",
+  "page": "Contex Menu",
+  "id": "73:224",
+  "group": "Overlays",
+  "summary": "A right-click menu of actions, with submenus, checkboxes, radios and shortcuts.",
+  "file": "context-menu"
+ },
+ {
+  "Comp": "DataTable",
+  "page": "Data Table",
+  "id": "73:225",
+  "group": "Data display",
+  "summary": "A TanStack Table pattern built from Table: sorting, filtering, selection and pagination.",
+  "file": "data-table"
+ },
+ {
+  "Comp": "DatePicker",
+  "page": "Date Picker",
+  "id": "73:226",
+  "group": "Forms",
+  "summary": "A Popover plus Calendar pattern for a single date, a range, presets or time.",
+  "file": "date-picker"
+ },
+ {
+  "Comp": "Dialog",
+  "page": "Dialog",
+  "id": "73:227",
+  "group": "Overlays",
+  "summary": "A modal window over the page, with header, scrollable body and a muted footer.",
+  "file": "dialog"
+ },
+ {
+  "Comp": "Drawer",
+  "page": "Drawer",
+  "id": "73:228",
+  "group": "Overlays",
+  "summary": "A panel that slides in from a screen edge; doubles as a responsive dialog on mobile.",
+  "file": "drawer"
+ },
+ {
+  "Comp": "DropdownMenu",
+  "page": "Dropdown Menu",
+  "id": "73:229",
+  "group": "Overlays",
+  "summary": "A menu of actions opened from a button.",
+  "file": "dropdown-menu"
+ },
+ {
+  "Comp": "Empty",
+  "page": "Empty",
+  "id": "1186:3809",
+  "group": "Feedback",
+  "summary": "An empty state with media, title, description and actions.",
+  "file": "empty"
+ },
+ {
+  "Comp": "Field",
+  "page": "Field",
+  "id": "1188:4205",
+  "group": "Forms",
+  "summary": "Composes a label, a control, a description and an error into one accessible form field.",
+  "file": "field"
+ },
+ {
+  "Comp": "HoverCard",
+  "page": "Hover Card",
+  "id": "73:231",
+  "group": "Overlays",
+  "summary": "A preview card shown when a pointer rests on a link.",
+  "file": "hover-card"
+ },
+ {
+  "Comp": "Input",
+  "page": "Input",
+  "id": "73:1977",
+  "group": "Forms",
+  "summary": "A single-line text input.",
+  "file": "input"
+ },
+ {
+  "Comp": "InputGroup",
+  "page": "Input Group",
+  "id": "1188:5363",
+  "group": "Forms",
+  "summary": "Wraps an input or textarea with addons: icons, text, buttons, kbd or a spinner.",
+  "file": "input-group"
+ },
+ {
+  "Comp": "InputOTP",
+  "page": "Input OPT",
+  "id": "101:698",
+  "group": "Forms",
+  "summary": "A segmented one-time-password input with paste support.",
+  "file": "input-otp"
+ },
+ {
+  "Comp": "Item",
+  "page": "Item",
+  "id": "1196:923",
+  "group": "Data display",
+  "summary": "A flexible row with media, title, description and actions, for lists and settings.",
+  "file": "item"
+ },
+ {
+  "Comp": "Kbd",
+  "page": "Kbd",
+  "id": "1196:1097",
+  "group": "Data display",
+  "summary": "Shows a key or key combination.",
+  "file": "kbd"
+ },
+ {
+  "Comp": "Label",
+  "page": "Label",
+  "id": "73:1978",
+  "group": "Forms",
+  "summary": "An accessible label tied to a control.",
+  "file": "label"
+ },
+ {
+  "Comp": "Marker",
+  "page": "Marker",
+  "id": "2360:4844",
+  "group": "Chat",
+  "summary": "An inline status line, system note or labelled separator inside a conversation.",
+  "file": "marker"
+ },
+ {
+  "Comp": "Menubar",
+  "page": "Menubar",
+  "id": "73:1979",
+  "group": "Navigation",
+  "summary": "A persistent desktop-style menu bar.",
+  "file": "menubar"
+ },
+ {
+  "Comp": "Message",
+  "page": "Message",
+  "id": "2360:5131",
+  "group": "Chat",
+  "summary": "One turn in a conversation: optional avatar, header, bubble content, footer and actions.",
+  "file": "message"
+ },
+ {
+  "Comp": "MessageScroller",
+  "page": "Message Scroller",
+  "id": "2360:5132",
+  "group": "Chat",
+  "summary": "The chat scroll container: anchors turns, follows streaming output and loads history without jumping.",
+  "file": "message-scroller"
+ },
+ {
+  "Comp": "NativeSelect",
+  "page": "Native Select",
+  "id": "1254:65",
+  "group": "Forms",
+  "summary": "A styled native select element.",
+  "file": "native-select"
+ },
+ {
+  "Comp": "NavigationMenu",
+  "page": "Navigation Menu",
+  "id": "73:1980",
+  "group": "Navigation",
+  "summary": "Top-level site navigation with dropdown content panels.",
+  "file": "navigation-menu"
+ },
+ {
+  "Comp": "Pagination",
+  "page": "Pagination",
+  "id": "73:1981",
+  "group": "Navigation",
+  "summary": "Previous, next and numbered page links.",
+  "file": "pagination"
+ },
+ {
+  "Comp": "Popover",
+  "page": "Popover",
+  "id": "73:1982",
+  "group": "Overlays",
+  "summary": "Rich floating content anchored to a trigger.",
+  "file": "popover"
+ },
+ {
+  "Comp": "Progress",
+  "page": "Progress",
+  "id": "73:1983",
+  "group": "Feedback",
+  "summary": "A bar showing how far a task has progressed.",
+  "file": "progress"
+ },
+ {
+  "Comp": "Questionnaire",
+  "page": "Questionnaire",
+  "id": "2484:76",
+  "group": "Chat",
+  "summary": "A multi-step survey with single, multiple, freeform and skippable questions and keyboard shortcuts.",
+  "file": "questionnaire"
+ },
+ {
+  "Comp": "RadioGroup",
+  "page": "Radio Group",
+  "id": "73:1984",
+  "group": "Forms",
+  "summary": "A set of options where exactly one can be selected.",
+  "file": "radio-group"
+ },
+ {
+  "Comp": "ScrollArea",
+  "page": "Scroll-area",
+  "id": "73:1985",
+  "group": "Layout",
+  "summary": "A scroll container with styled scrollbars.",
+  "file": "scroll-area"
+ },
+ {
+  "Comp": "Select",
+  "page": "Select",
+  "id": "73:1986",
+  "group": "Forms",
+  "summary": "A custom dropdown for choosing one value from a list.",
+  "file": "select"
+ },
+ {
+  "Comp": "Separator",
+  "page": "Seperator",
+  "id": "73:1987",
+  "group": "Layout",
+  "summary": "A horizontal or vertical divider.",
+  "file": "separator"
+ },
+ {
+  "Comp": "Sheet",
+  "page": "Sheet",
+  "id": "73:1988",
+  "group": "Overlays",
+  "summary": "A side panel built on Dialog for content that complements the page.",
+  "file": "sheet"
+ },
+ {
+  "Comp": "Sidebar",
+  "page": "Sidebar",
+  "id": "269:32",
+  "group": "Navigation",
+  "summary": "The app sidebar: header, groups, menu buttons, sub-items and collapsed state.",
+  "file": "sidebar"
+ },
+ {
+  "Comp": "Skeleton",
+  "page": "Skeleton",
+  "id": "73:1989",
+  "group": "Feedback",
+  "summary": "A placeholder block shown while content loads.",
+  "file": "skeleton"
+ },
+ {
+  "Comp": "Slider",
+  "page": "Slider",
+  "id": "73:2895",
+  "group": "Forms",
+  "summary": "Picks a value or range by dragging a thumb along a track.",
+  "file": "slider"
+ },
+ {
+  "Comp": "Spinner",
+  "page": "Spinner",
+  "id": "1196:1174",
+  "group": "Feedback",
+  "summary": "A spinning loader icon for pending states.",
+  "file": "spinner"
+ },
+ {
+  "Comp": "Switch",
+  "page": "Switch",
+  "id": "73:2897",
+  "group": "Forms",
+  "summary": "An on/off toggle for settings that apply immediately.",
+  "file": "switch"
+ },
+ {
+  "Comp": "Table",
+  "page": "Table",
+  "id": "73:2898",
+  "group": "Data display",
+  "summary": "A responsive table with header, body, footer and row actions.",
+  "file": "table"
+ },
+ {
+  "Comp": "Tabs",
+  "page": "Tabs",
+  "id": "73:2899",
+  "group": "Navigation",
+  "summary": "Switches between panels shown one at a time, as pills or underlined.",
+  "file": "tabs"
+ },
+ {
+  "Comp": "Textarea",
+  "page": "Textarea",
+  "id": "73:2900",
+  "group": "Forms",
+  "summary": "A multi-line text input.",
+  "file": "textarea"
+ },
+ {
+  "Comp": "Toast",
+  "page": "Toast",
+  "id": "73:2896",
+  "group": "Feedback",
+  "summary": "A brief notification that appears and dismisses itself.",
+  "file": "sonner"
+ },
+ {
+  "Comp": "Toggle",
+  "page": "Toggle & Toggle Group",
+  "id": "73:2902",
+  "group": "Actions",
+  "summary": "A two-state button, alone or joined into a ToggleGroup.",
+  "file": "toggle"
+ },
+ {
+  "Comp": "Tooltip",
+  "page": "Tooltip",
+  "id": "73:2904",
+  "group": "Overlays",
+  "summary": "A short label shown on hover or focus, optionally with a keyboard shortcut.",
+  "file": "tooltip"
+ },
+ {
+  "Comp": "Trace",
+  "page": "Trace",
+  "id": "2731:3260",
+  "group": "Chat",
+  "summary": "Rows for reasoning steps, tool calls, sources and commits in an AI turn.",
+  "file": "trace"
+ }
+]

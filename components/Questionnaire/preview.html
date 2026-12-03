@@ -1,0 +1,21 @@
+<!-- @dsCard group="Chat" height=400 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Questionnaire — preview</title>
+<style>html,body{margin:0;background:var(--background);} body{padding:16px;}</style></head>
+<body>
+<div class="vdp">
+<div class="questionnaire" data-vdp="questionnaire" tabindex="0">
+  <div class="q-top"><span data-q-count></span><span>Press A–D or click</span></div><div class="q-bar"><span></span></div>
+  <div class="q-step"><div class="q-title">How often do you ship UI changes?</div><div class="q-list" role="radiogroup">
+    <button class="q-choice" role="radio" aria-checked="false" data-key="A"><span class="ind"></span><span class="body">Daily<span class="sub">Several deploys a day</span></span><span class="key">A</span></button><button class="q-choice" role="radio" aria-checked="false" data-key="B"><span class="ind"></span><span class="body">Weekly<span class="sub">A regular release train</span></span><span class="key">B</span></button><button class="q-choice" role="radio" aria-checked="false" data-key="C"><span class="ind"></span><span class="body">Monthly<span class="sub">Bigger, batched releases</span></span><span class="key">C</span></button><button class="q-choice" role="radio" aria-checked="false" data-key="D"><span class="ind"></span><span class="body">Rarely<span class="sub">Only when something breaks</span></span><span class="key">D</span></button></div></div>
+  <div class="q-step" data-multi><div class="q-title">Which surfaces use the design system? <span class="desc">(choose any)</span></div><div class="q-list">
+    <button class="q-choice" role="checkbox" aria-checked="false" data-key="A"><span class="ind"></span><span class="body">Web app</span><span class="key">A</span></button><button class="q-choice" role="checkbox" aria-checked="false" data-key="B"><span class="ind"></span><span class="body">Marketing site</span><span class="key">B</span></button><button class="q-choice" role="checkbox" aria-checked="false" data-key="C"><span class="ind"></span><span class="body">Mobile</span><span class="key">C</span></button><button class="q-choice" role="checkbox" aria-checked="false" data-key="D"><span class="ind"></span><span class="body">Internal tools</span><span class="key">D</span></button></div></div>
+  <div class="q-step"><div class="q-title">Anything else? <span class="desc">(optional)</span></div><textarea class="input textarea" placeholder="Type your answer…" style="width:100%"></textarea></div>
+  <div class="q-step"><div class="empty" style="border-style:solid;max-width:none"><div class="eh"><span class="eicon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path transform="matrix(1 0 0 1 4 6)" fill-rule="nonzero" d="M16.707 0.707C17.098 0.317 17.098 -0.317 16.707 -0.707C16.317 -1.098 15.683 -1.098 15.293 -0.707L16 0L16.707 0.707ZM5 11L4.293 11.707C4.683 12.098 5.317 12.098 5.707 11.707L5 11ZM0.707 5.293C0.317 4.902 -0.317 4.902 -0.707 5.293C-1.098 5.683 -1.098 6.317 -0.707 6.707L0 6L0.707 5.293ZM16 0L15.293 -0.707L4.293 10.293L5 11L5.707 11.707L16.707 0.707L16 0ZM5 11L5.707 10.293L0.707 5.293L0 6L-0.707 6.707L4.293 11.707L5 11Z"/></svg></span><div class="et">Thanks!</div><div class="desc">Your answers were recorded.</div></div></div></div>
+  <div class="q-nav"><button class="btn ghost" data-q-back>Back</button><button class="btn" data-q-next>Next</button></div>
+</div>
+</div>
+<script>window.VDP && VDP.enhance(document);</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VDP System — visor de componentes</title>
+<!--
+  Visor local de las vistas previas de components/<Nombre>/preview.html.
+  Las vistas previas esperan que tokens.css, components.css y vdp-preview.js estén cargados
+  (así funcionan dentro del artefacto de claude.ai). Este visor los inyecta en cada una.
+  Requiere un servidor local (ver README.md → "Ver las vistas previas"); abierto como file:// no funciona.
+-->
+<link rel="stylesheet" href="../css/tokens.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--foreground); font: 400 14px/20px Inter, system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 12px 16px; background: var(--background); border-bottom: 1px solid var(--border); }
+  header h1 { font-size: 16px; line-height: 24px; margin: 0 auto 0 0; font-weight: 600; }
+  header input, header select, header button { font: inherit; height: 32px; padding: 0 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--background); color: var(--foreground); }
+  header button { cursor: pointer; }
+  main { padding: 16px; display: grid; gap: 16px; max-width: 1040px; margin: 0 auto; }
+  section { border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: var(--card); }
+  section h2 { margin: 0; padding: 10px 16px; font-size: 14px; font-weight: 600; display: flex; gap: 8px; align-items: baseline; border-bottom: 1px solid var(--border); }
+  section h2 span { color: var(--muted-foreground); font-weight: 400; font-size: 12px; }
+  section h2 a { margin-left: auto; font-weight: 400; font-size: 12px; color: var(--muted-foreground); }
+  iframe { display: block; width: 100%; border: 0; min-height: 60px; }
+  .err { padding: 16px; color: var(--text-destructive); }
+</style>
+</head>
+<body>
+<header>
+  <h1>VDP System · componentes</h1>
+  <input id="q" type="search" placeholder="Filtrar…" aria-label="Filtrar componentes">
+  <select id="g" aria-label="Grupo"><option value="">Todos los grupos</option></select>
+  <button id="t" type="button" aria-pressed="false">Tema: claro</button>
+</header>
+<main id="list"></main>
+<script>
+(function () {
+  var list = document.getElementById('list'), q = document.getElementById('q'), g = document.getElementById('g'), t = document.getElementById('t');
+  var theme = 'light';
+  function inject(frame) {
+    var d = frame.contentDocument; if (!d) return;
+    d.documentElement.setAttribute('data-theme', theme);
+    if (!d.getElementById('vdp-injected')) {
+      var mark = d.createElement('meta'); mark.id = 'vdp-injected'; d.head.appendChild(mark);
+      ['../../css/tokens.css', '../../css/components.css'].forEach(function (href) {
+        var l = d.createElement('link'); l.rel = 'stylesheet'; l.href = href; d.head.appendChild(l);
+      });
+      var s = d.createElement('script'); s.src = '../../preview/vdp-preview.js';
+      s.onload = function () { frame.contentWindow.VDP.enhance(d); size(frame); };
+      d.head.appendChild(s);
+    }
+    setTimeout(function () { size(frame); }, 300);
+    try { new frame.contentWindow.ResizeObserver(function () { size(frame); }).observe(d.body); } catch (e) {}
+    if (d.fonts) d.fonts.ready.then(function () { size(frame); });
+  }
+  function size(frame) { try { frame.style.height = (frame.contentDocument.documentElement.scrollHeight + 4) + 'px'; } catch (e) {} }
+  fetch('../artifact/manifest.json').then(function (r) { return r.json(); }).then(function (m) {
+    var groups = [];
+    m.components.forEach(function (c) {
+      if (groups.indexOf(c.group) < 0) { groups.push(c.group); var o = document.createElement('option'); o.value = o.textContent = c.group; g.appendChild(o); }
+      var sec = document.createElement('section'); sec.dataset.name = c.name.toLowerCase(); sec.dataset.group = c.group;
+      sec.innerHTML = '<h2>' + c.name + ' <span>' + c.group + '</span><a href="../components/' + c.name + '/README.md">README</a></h2>';
+      var f = document.createElement('iframe'); f.title = c.name; f.loading = 'lazy'; f.src = '../components/' + c.name + '/preview.html';
+      f.addEventListener('load', function () { inject(f); });
+      sec.appendChild(f); list.appendChild(sec);
+    });
+  }).catch(function () { list.innerHTML = '<p class="err">No se pudo leer ../artifact/manifest.json. Sirve el repositorio con un servidor local (ver README.md).</p>'; });
+  function filter() {
+    var s = q.value.toLowerCase(), gv = g.value;
+    Array.prototype.forEach.call(list.children, function (sec) { sec.hidden = (s && sec.dataset.name.indexOf(s) < 0) || (gv && sec.dataset.group !== gv); });
+  }
+  q.addEventListener('input', filter); g.addEventListener('change', filter);
+  t.addEventListener('click', function () {
+    theme = theme === 'light' ? 'dark' : 'light'; document.documentElement.setAttribute('data-theme', theme);
+    t.textContent = 'Tema: ' + (theme === 'light' ? 'claro' : 'oscuro'); t.setAttribute('aria-pressed', theme === 'dark');
+    Array.prototype.forEach.call(document.querySelectorAll('iframe'), function (f) { try { f.contentDocument.documentElement.setAttribute('data-theme', theme); } catch (e) {} });
+  });
+})();
+</script>
+</body>
+</html>

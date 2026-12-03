@@ -1,0 +1,53 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VDP System</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--background); color:var(--foreground); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; }
+  .art svg { display:block; width:480px; height:288px; }
+  .ink { fill:var(--primary); }
+  .blue { fill:var(--bubble-primary); }
+  .tint { fill:var(--chart-1); }
+  .quiet { fill:var(--muted); }
+  .line { fill:none; stroke:var(--border); stroke-width:var(--border-width); }
+  .r-xl { rx:var(--radius-xl); } .r-lg { rx:var(--radius-lg); } .r-3xl { rx:var(--radius-3xl); } .r-4xl { rx:var(--radius-4xl); }
+  .pill { rx:16px; }
+  .words { position:absolute; left:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .name { margin:0; font-size:104px; line-height:.95; font-weight:600; letter-spacing:-.03em; color:var(--foreground); }
+  .tag { margin:var(--space-2) 0 0 4px; font-size:14px; line-height:20px; color:var(--muted-foreground); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      primary (neutral 900) 176×208 slab bled off the top, the identity block · bubble-primary 208×88 bubble, the one hue · chart-1 tint 96×96 · muted 112×64 · ≈40% of the right half
+  arrangement a modular UI grid on space-4 gutters: one tall ink slab with satellites, the blue bubble bleeding off the right edge
+  pattern     tiles cut by the radius scale, from "components organised by their real API, 32px controls": a 2-row strip of control-height pills (32px tall, rounded-full) and two merged two-wide tiles, like a button group
+  scales      sides in space-4 multiples; controls control-default 32; corners radius-xl (slab), radius-3xl (bubble), radius-lg (tiles), pills half of 32
+-->
+<rect class="ink r-xl" x="48" y="-16" width="176" height="208" rx="14"/>
+<rect class="blue r-3xl" x="240" y="32" width="256" height="88" rx="22"/>
+<rect class="tint r-lg" x="240" y="136" width="96" height="96" rx="10"/>
+<rect class="quiet r-lg" x="352" y="136" width="144" height="96" rx="10"/>
+<rect class="quiet pill" x="48" y="208" width="112" height="32" rx="16"/>
+<rect class="ink pill" x="176" y="208" width="48" height="32" rx="16"/>
+<rect class="blue pill" x="48" y="256" width="64" height="32" rx="16"/>
+<rect class="quiet pill" x="128" y="256" width="96" height="32" rx="16"/>
+<rect class="ink r-lg" x="240" y="248" width="112" height="40" rx="10"/>
+<rect class="tint r-lg" x="368" y="248" width="128" height="40" rx="10"/>
+</svg>
+</div>
+<div class="words">
+  <p class="name">VDP<br>System</p>
+  <p class="tag">shadcn/ui, rebuilt to match the code.</p>
+</div>
+</div>
+</body>
+</html>

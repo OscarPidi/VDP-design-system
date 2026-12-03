@@ -1,0 +1,35 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores y herramientas locales
+.vscode/
+.idea/
+*.swp
+*~
+.claude/settings.local.json
+
+# Dependencias y builds
+node_modules/
+dist/
+build/
+.cache/
+*.log
+npm-debug.log*
+
+# Credenciales y entorno
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# Temporales del proceso de extracción de Figma
+source/figma/**/doc.json
+source/figma/**/canvas.fig
+source/figma/**/images/
+*.tmp
+tmp/
+test-results/
+*.png.tmp

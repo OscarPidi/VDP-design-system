@@ -1,0 +1,17 @@
+<!-- @dsCard group="Navigation" height=260 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Menubar — preview</title>
+<style>html,body{margin:0;background:var(--background);} body{padding:16px;}</style></head>
+<body>
+<div class="vdp">
+<div class="menubar" role="menubar" data-vdp="menubar">
+  <div class="pop-host" data-vdp="popup"><button class="mb-trigger" data-vdp-trigger aria-haspopup="menu">File</button><div class="pop menu" role="menu" data-vdp="menu" style="width:200px"><button class="mi" role="menuitem">New Tab<span class="sc">⌘T</span></button><button class="mi" role="menuitem">New Window<span class="sc">⌘N</span></button><button class="mi" role="menuitem" disabled>New Incognito Window</button><div class="sep" style="height:1px;margin:4px -4px"></div><button class="mi" role="menuitem">Print…<span class="sc">⌘P</span></button></div></div>
+  <div class="pop-host" data-vdp="popup"><button class="mb-trigger" data-vdp-trigger aria-haspopup="menu">Edit</button><div class="pop menu" role="menu" data-vdp="menu" style="width:200px"><button class="mi" role="menuitem">Undo<span class="sc">⌘Z</span></button><button class="mi" role="menuitem">Redo<span class="sc">⇧⌘Z</span></button><div class="sep" style="height:1px;margin:4px -4px"></div><button class="mi" role="menuitem">Cut</button><button class="mi" role="menuitem">Copy</button><button class="mi" role="menuitem">Paste</button></div></div>
+  <div class="pop-host" data-vdp="popup"><button class="mb-trigger" data-vdp-trigger aria-haspopup="menu">View</button><div class="pop menu" role="menu" data-vdp="menu" style="width:220px"><button class="mi" role="menuitemcheckbox" aria-checked="false">Always Show Bookmarks Bar</button><button class="mi" role="menuitemcheckbox" aria-checked="true">Always Show Full URLs</button><div class="sep" style="height:1px;margin:4px -4px"></div><button class="mi" role="menuitem">Reload<span class="sc">⌘R</span></button></div></div>
+  <div class="pop-host" data-vdp="popup"><button class="mb-trigger" data-vdp-trigger aria-haspopup="menu">Profiles</button><div class="pop menu" role="menu" data-vdp="menu" style="width:180px"><button class="mi" role="menuitemradio" aria-checked="false">Andy</button><button class="mi" role="menuitemradio" aria-checked="true">Benoit</button><button class="mi" role="menuitemradio" aria-checked="false">Luis</button></div></div>
+</div><div class="muted-text" style="font-size:12px;margin-top:8px" data-vdp-out aria-live="polite"></div>
+</div>
+<script>window.VDP && VDP.enhance(document);</script>
+</body>
+</html>
